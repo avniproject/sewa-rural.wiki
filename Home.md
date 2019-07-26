@@ -1,10 +1,10 @@
 # Reports
 
-**1.** [School Going Children](https://github.com/OpenCHS/ddm/wiki#work-completion-status---silt-removal)
+**1.** [School Going Children](https://github.com/OpenCHS/sewa-rural/wiki#school-going-children)
 
-**2.** [Exit Reason](https://github.com/OpenCHS/ddm/wiki#work-completion-status--working-hours)
+**2.** [Exit Reason](https://github.com/OpenCHS/sewa-rural/wiki/Home/wiki#exit-reason)
 
-**3.** [Enrolled vs Exited](https://github.com/OpenCHS/ddm/wiki#summary-of-issues)
+**3.** [Enrolled vs Exited](https://github.com/OpenCHS/sewa-rural/wiki/Home/wiki#enrolled-vs-exited)
 
 
 ## School Going Children
