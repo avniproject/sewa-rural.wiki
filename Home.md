@@ -6,6 +6,12 @@
 
 **3.** [Enrolled vs Exited](https://github.com/OpenCHS/sewa-rural/wiki/Home/wiki#enrolled-vs-exited)
 
+**4.** [School dropout followup and readmission](https://github.com/OpenCHS/sewa-rural/wiki/Home/wiki#school-dropout-followup-and-readmission)
+
+**5.** [Chronic Sickness](https://github.com/OpenCHS/sewa-rural/wiki/Home/_wiki#chronic-sickness)
+
+**6.** [Attendance in each fixed visit](https://github.com/OpenCHS/sewa-rural/wiki/Home/_wiki#attendance-in-each-fixed-visit)
+
 
 ## School Going Children
 
@@ -74,3 +80,78 @@ Get the count of students currently in the program and total exited out of total
 |:--------|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|
 |In program|females who are enrolled in program in selected date range / total registered women|
 |Exited in this period|females who exited in selected date range/ total women who are still in program for the selected range|
+
+
+
+## School dropout followup and readmission
+
+**Criteria / Logic for data:**
+
+Count how many home visit followup were required for a child to join school.
+
+**Title of Report in Metabase:** [School dropout followup and readmission](https://reporting.openchs.org/question/474)
+
+**Columns (along with logic for columns except the basic ones):**
+
+
+> Note :  Only basic information in filled in the table fields as other fields can be inferred from the one which are filled.
+
+|rowid|All Female|All Male|All Other|All Total|Boarding Female|Boarding Male|Boarding Other|Boarding Total|School Female|School Male|School Other|School Total|Village Female|Village Male|Village Other|Village Total|
+|:--------|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|
+|Adolescents who came back after one visit|females who joined the school after first home follow up visit / total dropped out women|
+|Adolescents who came back after two visit|females who joined the school after two home follow up visit / total dropped out women|
+|Adolescents who came back after three visit|
+|Adolescents who came back after 4 visit|
+|Adolescents who came back after 5 visit|
+|Did not come back|
+
+
+
+## Chronic Sickness
+
+**Criteria / Logic for data:**
+
+Out of total enrolled who all are sick.
+
+**Title of Report in Metabase:** [Chronic Sickness](https://reporting.openchs.org/question/472)
+
+**Columns (along with logic for columns except the basic ones):**
+
+
+> Note :  Only basic information in filled in the table fields as other fields can be inferred from the one which are filled.
+
+|rowid|All Female|All Male|All Other|All Total|Boarding Female|Boarding Male|Boarding Other|Boarding Total|School Female|School Male|School Other|School Total|Village Female|Village Male|Village Other|Village Total|
+|:--------|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|
+|Heart problem|females who have heart problem / total non exited enrolled women|
+|Kidney problem|
+|Other Problem|
+|Convulsion|
+|Taking treatment regularly|
+|Fever|
+|Cough-cold|
+|Jaundice|
+|Abdominal pain|
+|Diarrhoea|
+|Other Sickness|
+|Hospitalization|
+
+
+
+##  Attendance in each fixed visit
+
+**Criteria / Logic for data:**
+
+Count the number of each annual and quarterly visits
+
+**Title of Report in Metabase:** [Attendance in each fixed visit](https://reporting.openchs.org/question/473)
+
+**Columns (along with logic for columns except the basic ones):**
+
+
+> Note :  Only basic information in filled in the table fields as other fields can be inferred from the one which are filled.
+
+|rowid|All Female|All Male|All Other|All Total|Boarding Female|Boarding Male|Boarding Other|Boarding Total|School Female|School Male|School Other|School Total|Village Female|Village Male|Village Other|Village Total|
+|:--------|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|
+|Enrolment|total females enrolled|
+|Annual Visit 1| total females who had Annual visit for the first year / total females enrolled |
+|Quarterly Visit 1|total females who had Quarterly Visit 1 for the first year / total females enrolled|
