@@ -57,14 +57,15 @@ Get the count of different exit reasons based on the total exited count.
 |Pregnancy|
 |Lost to follow-up|
 
-
-
-
 ## Enrolled vs Exited
 
 **Criteria / Logic for data:**
 
 Get the count of students currently in the program and total exited out of total registered individuals.
+
+Definition of In Program - Currently enrolled - Children who are in the program in the selected period
+
+Definition of Exited in this period - Exited: Children who left the program in that period
 
 **Title of Report in Metabase:** [Enrolled vs Exited](https://reporting.openchs.org/question/470)
 
