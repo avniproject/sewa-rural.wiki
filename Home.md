@@ -36,9 +36,6 @@ Calculate the number of student studying in different standard based on the tota
 |Standard 10|females in std 10/ total non exited enrolled|
 
 
-
-
-
 ## Exit Reason
 
 **Criteria / Logic for data:**
@@ -111,7 +108,7 @@ Count how many home visit followup were required for a child to join school.
 
 **Criteria / Logic for data:**
 
-Out of total enrolled who all are sick.
+Out of total enrolled who all have the given conditions. 
 
 **Title of Report in Metabase:** [Chronic Sickness](https://reporting.openchs.org/question/472)
 
@@ -122,18 +119,18 @@ Out of total enrolled who all are sick.
 
 |rowid|All Female|All Male|All Other|All Total|Boarding Female|Boarding Male|Boarding Other|Boarding Total|School Female|School Male|School Other|School Total|Village Female|Village Male|Village Other|Village Total|
 |:--------|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|
-|Heart problem|females who have heart problem / total non exited enrolled women|
-|Kidney problem|
-|Other Problem|
-|Convulsion|
-|Taking treatment regularly|
-|Fever|
-|Cough-cold|
-|Jaundice|
-|Abdominal pain|
-|Diarrhoea|
-|Other Sickness|
-|Hospitalization|
+|Heart problem|females who have heart problem / total non exited enrolled women| Heart Problem Indicator is taken from the latest Annual Visit | 
+|Kidney problem| females who have Kidney problem / total non exited enrolled women| Kidney Problem Indicator is taken from the latest Annual Visit |
+|Other Problem| females who have Other problem / total non exited enrolled women| Other Problem Indicator is taken from the latest Annual Visit |
+|Convulsion| females who have Convulsion / total non exited enrolled women| Convulsion Indicator is taken from the latest Annual Visit |
+|Taking treatment regularly| females who are taking the treatment regularly / total non exited enrolled women| Taking treatment Indicator is taken from the latest Chronic sickness Followup form |
+|Fever| females who have Fever / total non exited enrolled women| Fever Indicator is taken from the latest Quarterly Visit |
+|Cough-cold| females who have Cough-Cold / total non exited enrolled women| Cough-Cold Indicator is taken from the latest Quarterly Visit |
+|Jaundice| females who have Jaundice / total non exited enrolled women| Jaundice Indicator is taken from the latest Quarterly Visit |
+|Abdominal pain| females who have Abdominal-Pain / total non exited enrolled women| Abdominal-Pain Indicator is taken from the latest Quarterly Visit |
+|Diarrhoea| females who have Diarrhoea / total non exited enrolled women| Diarrhoea Indicator is taken from the latest Quarterly Visit |
+|Other Sickness| females who have Other Sickness / total non exited enrolled women| Other Sickness Indicator is taken from the latest Quarterly Visit |
+|Hospitalization| females who were Hospitalized / total non exited enrolled women| Hospitalization Indicator is taken from the latest Quarterly Visit |
 
 
 
