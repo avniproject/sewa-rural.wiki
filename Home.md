@@ -101,7 +101,7 @@ Count how many dropout followup visit were required for a child to join school. 
 |Adolescents who came back after three visit|
 |Adolescents who came back after 4 visit|
 |Adolescents who came back after 5 visit|
-|Did not come back|
+|Did not come back| females who have not joined the school after `n` number of follow up dropout visits / total dropped out Adolescent female | 
 
 
 
