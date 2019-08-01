@@ -85,7 +85,7 @@ Definition of Exited in this period - Exited: Children who left the program in t
 
 **Criteria / Logic for data:**
 
-Count how many home visit followup were required for a child to join school.
+Count how many dropout followup visit were required for a child to join school. This report is based on `Dropout Followup Visit` and not `Dropout Home Visit`.
 
 **Title of Report in Metabase:** [School dropout followup and readmission](https://reporting.openchs.org/question/474)
 
