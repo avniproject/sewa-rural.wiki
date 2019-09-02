@@ -5,4 +5,11 @@ Visit schedule works as follow:
 |Annual Visit|||||
 |Quaterly Visit|||||
 |Dropout Home Visit|||||
-|Dropout followup Home visit|||||
+|Dropout followup visit|||||
+|Addiction Followup|||||
+|Severe Malnutriotion Followup|||||
+|Moderate Anemia Followup|||||
+|Severe Anemia Followup|||||
+|Menstrual Disorder Followup|||||
+|Chronic Sickness Followup|||||
+|Sickle cell Followup|||||
