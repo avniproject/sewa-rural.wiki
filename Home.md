@@ -12,45 +12,45 @@
 
 **6.** [Attendance in each fixed visit](https://github.com/OpenCHS/sewa-rural/wiki/Home/_wiki#attendance-in-each-fixed-visit)
 
-**7.** Vulnerability Visit
+**7.** [Vulnerability Visit](https://github.com/OpenCHS/sewa-rural/wiki#vulnerability-visit)
 
-**8.** List of Location
+**8.** [List of Locations](https://github.com/OpenCHS/sewa-rural/wiki#list-of-location)
 
-**9.** Menstrual Disorder
+**9.** [Menstrual Disorder](https://github.com/OpenCHS/sewa-rural/wiki#menstrual-disorder)
 
-**10.** Menstrual Hygiene Practices
+**10.** [Menstrual Hygiene Practices](https://github.com/OpenCHS/sewa-rural/wiki#menstrual-hygiene-practices)
 
-**11.** Prevalence of Anemia
+**11.** [Prevalence of Anemia](https://github.com/OpenCHS/sewa-rural/wiki#prevalence-of-anemia)
 
-**12.** Prevalence of Malnutrition
+**12.** [Prevalence of Malnutrition](https://github.com/OpenCHS/sewa-rural/wiki#prevalence-of-malnutrition)
 
-**13.** Reasons for school dropout
+**13.** [Reasons for school dropout](https://github.com/OpenCHS/sewa-rural/wiki#reasons-for-school-dropout)
 
-**14.** Signs of RTI and early pregnancy
+**14.** [Signs of RTI and early pregnancy](https://github.com/OpenCHS/sewa-rural/wiki#signs-of-rti-and-early-pregnancy)
 
-**15.** Socio-demographic - Age
+**15.** [Socio-demographic - Age](https://github.com/OpenCHS/sewa-rural/wiki#socio-demographic---age)
 
-**16.** Socio-demographic-Caste
+**16.** [Socio-demographic-Caste](https://github.com/OpenCHS/sewa-rural/wiki#socio-demographic-caste)
 
-**17.** Socio-demographic-Ration Card
+**17.** [Socio-demographic-Ration Card](https://github.com/OpenCHS/sewa-rural/wiki#socio-demographic-ration-card)
 
-**18.** Socio-demographic-Religion
+**18.** [Socio-demographic-Religion](https://github.com/OpenCHS/sewa-rural/wiki#socio-demographic-religion)
 
-**19.** Socio-demographic- Standards 8,9,10
+**19.** [Socio-demographic- Standards 8,9,10](https://github.com/OpenCHS/sewa-rural/wiki#socio-demographic--standards-8910)
 
-**20.** Standard completed before dropping out of school
+**20.** [Standard completed before dropping out of school](https://github.com/OpenCHS/sewa-rural/wiki#standard-completed-before-dropping-out-of-school)
 
-**21.** Status of parents and stay
+**21.** [Status of parents and stay](https://github.com/OpenCHS/sewa-rural/wiki#status-of-parents-and-stay)
 
-**22.** IFA distribution & Consumption (MildAnemia)
+**22.** [IFA distribution & Consumption (MildAnemia)](https://github.com/OpenCHS/sewa-rural/wiki#ifa-distribution--consumption-mildanemia)
 
-**23.** IFA distribution & Consumption (ModerateAnemia)
+**23.** [IFA distribution & Consumption (ModerateAnemia)](https://github.com/OpenCHS/sewa-rural/wiki#ifa-distribution--consumption-moderateanemia)
 
-**24.** IFA distribution & Consumption (NormalAnemia)
+**24.** [IFA distribution & Consumption (NormalAnemia)](https://github.com/OpenCHS/sewa-rural/wiki#ifa-distribution--consumption-normalanemia)
 
-**25.** IFA distribution & Consumption (SevereAnemia)
+**25.** [IFA distribution & Consumption (SevereAnemia)](https://github.com/OpenCHS/sewa-rural/wiki#ifa-distribution--consumption-severeanemia)
 
-**26.** Counselling Services
+**26.** [Counselling Services](https://github.com/OpenCHS/sewa-rural/wiki#counselling-services)
 
 ## School Going Children
 
