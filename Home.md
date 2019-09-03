@@ -12,8 +12,6 @@
 
 **6.** [Attendance in each fixed visit](https://github.com/OpenCHS/sewa-rural/wiki/Home/_wiki#attendance-in-each-fixed-visit)
 
-Counselling Services
-
 **7.** Vulnerability Visit
 
 **8.** List of Location
@@ -52,6 +50,8 @@ Counselling Services
 
 **25.** IFA distribution & Consumption (SevereAnemia)
 
+**26.** Counselling Services
+
 ## School Going Children
 
 **Criteria / Logic for data:**
@@ -63,7 +63,6 @@ Calculate the number of student studying in different standard based on the tota
 **Columns (along with logic for columns except the basic ones):**
 
 > Note :  Only basic information in filled in the table fields as other fields can be inferred from the one which are filled.
-
 
 |rowid|All Female|All Male|All Other|All Total|Boarding Female|Boarding Male|Boarding Other|Boarding Total|School Female|School Male|School Other|School Total|Village Female|Village Male|Village Other|Village Total|
 |:--------|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|
@@ -109,15 +108,12 @@ Definition of Exited in this period - Exited: Children who left the program in t
 
 **Columns (along with logic for columns except the basic ones):**
 
-
 > Note :  Only basic information in filled in the table fields as other fields can be inferred from the one which are filled.
 
 |rowid|All Female|All Male|All Other|All Total|Boarding Female|Boarding Male|Boarding Other|Boarding Total|School Female|School Male|School Other|School Total|Village Female|Village Male|Village Other|Village Total|
 |:--------|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|
 |In program|females who are enrolled in program in selected date range / total registered women|
 |Exited in this period|females who exited in selected date range/ total women who are still in program for the selected range|
-
-
 
 ## School dropout followup and readmission
 
@@ -128,7 +124,6 @@ Count how many dropout followup visit were required for a child to join school. 
 **Title of Report in Metabase:** [School dropout followup and readmission](https://reporting.openchs.org/question/474)
 
 **Columns (along with logic for columns except the basic ones):**
-
 
 > Note :  Only basic information in filled in the table fields as other fields can be inferred from the one which are filled.
 
@@ -141,8 +136,6 @@ Count how many dropout followup visit were required for a child to join school. 
 |Adolescents who came back after 5 visit|
 |Did not come back| females who have not joined the school after `n` number of follow up dropout visits / total dropped out Adolescent female | 
 
-
-
 ## Chronic Sickness
 
 **Criteria / Logic for data:**
@@ -152,7 +145,6 @@ Out of total enrolled who all have the given conditions.
 **Title of Report in Metabase:** [Chronic Sickness](https://reporting.openchs.org/question/472)
 
 **Columns (along with logic for columns except the basic ones):**
-
 
 > Note :  Only basic information in filled in the table fields as other fields can be inferred from the one which are filled.
 
@@ -171,8 +163,6 @@ Out of total enrolled who all have the given conditions.
 |Other Sickness| females who have Other Sickness / total non exited enrolled women| Other Sickness Indicator is taken from the latest Quarterly Visit |
 |Hospitalization| females who were Hospitalized / total non exited enrolled women| Hospitalization Indicator is taken from the latest Quarterly Visit |
 
-
-
 ##  Attendance in each fixed visit
 
 **Criteria / Logic for data:**
@@ -182,7 +172,6 @@ Count the number of each annual and quarterly visits
 **Title of Report in Metabase:** [Attendance in each fixed visit](https://reporting.openchs.org/question/473)
 
 **Columns (along with logic for columns except the basic ones):**
-
 
 > Note :  Only basic information in filled in the table fields as other fields can be inferred from the one which are filled.
 
@@ -202,42 +191,198 @@ Count the number of each annual and quarterly visits
 
 **Filters:**
 
-## Counselling Services
-
 ## Vulnerability Visit
+
+**Criteria / Logic for data:**
+
+**Title of Report in Metabase:** 
+
+**Columns (along with logic for columns except the basic ones):**
+
+**Filters:**
 
 ## List of Location
 
+**Criteria / Logic for data:**
+
+**Title of Report in Metabase:** 
+
 ## Menstrual Disorder
+
+**Criteria / Logic for data:**
+
+**Title of Report in Metabase:** 
+
+**Columns (along with logic for columns except the basic ones):**
+
+**Filters:**
 
 ## Menstrual Hygiene Practices
 
+**Criteria / Logic for data:**
+
+**Title of Report in Metabase:** 
+
+**Columns (along with logic for columns except the basic ones):**
+
+**Filters:**
+
 ## Prevalence of Anemia
+
+**Criteria / Logic for data:**
+
+**Title of Report in Metabase:** 
+
+**Columns (along with logic for columns except the basic ones):**
+
+**Filters:**
 
 ## Prevalence of Malnutrition
 
+**Criteria / Logic for data:**
+
+**Title of Report in Metabase:** 
+
+**Columns (along with logic for columns except the basic ones):**
+
+**Filters:**
+
 ## Reasons for school dropout
+
+**Criteria / Logic for data:**
+
+**Title of Report in Metabase:** 
+
+**Columns (along with logic for columns except the basic ones):**
+
+**Filters:**
 
 ## Signs of RTI and early pregnancy
 
+**Criteria / Logic for data:**
+
+**Title of Report in Metabase:** 
+
+**Columns (along with logic for columns except the basic ones):**
+
+**Filters:**
+
 ## Socio-demographic - Age
+
+**Criteria / Logic for data:**
+
+**Title of Report in Metabase:** 
+
+**Columns (along with logic for columns except the basic ones):**
+
+**Filters:**
 
 ## Socio-demographic-Caste
 
+**Criteria / Logic for data:**
+
+**Title of Report in Metabase:** 
+
+**Columns (along with logic for columns except the basic ones):**
+
+**Filters:**
+
 ## Socio-demographic-Ration Card
+
+**Criteria / Logic for data:**
+
+**Title of Report in Metabase:** 
+
+**Columns (along with logic for columns except the basic ones):**
+
+**Filters:**
 
 ## Socio-demographic-Religion
 
+**Criteria / Logic for data:**
+
+**Title of Report in Metabase:** 
+
+**Columns (along with logic for columns except the basic ones):**
+
+**Filters:**
+
 ## Socio-demographic- Standards 8,9,10
+
+**Criteria / Logic for data:**
+
+**Title of Report in Metabase:** 
+
+**Columns (along with logic for columns except the basic ones):**
+
+**Filters:**
 
 ## Standard completed before dropping out of school
 
+**Criteria / Logic for data:**
+
+**Title of Report in Metabase:** 
+
+**Columns (along with logic for columns except the basic ones):**
+
+**Filters:**
+
 ## Status of parents and stay
+
+**Criteria / Logic for data:**
+
+**Title of Report in Metabase:** 
+
+**Columns (along with logic for columns except the basic ones):**
+
+**Filters:**
 
 ## IFA distribution & Consumption (MildAnemia)
 
+**Criteria / Logic for data:**
+
+**Title of Report in Metabase:** 
+
+**Columns (along with logic for columns except the basic ones):**
+
+**Filters:**
+
 ## IFA distribution & Consumption (ModerateAnemia)
+
+**Criteria / Logic for data:**
+
+**Title of Report in Metabase:** 
+
+**Columns (along with logic for columns except the basic ones):**
+
+**Filters:**
 
 ## IFA distribution & Consumption (NormalAnemia)
 
+**Criteria / Logic for data:**
+
+**Title of Report in Metabase:** 
+
+**Columns (along with logic for columns except the basic ones):**
+
+**Filters:**
+
 ## IFA distribution & Consumption (SevereAnemia)
+
+**Criteria / Logic for data:**
+
+**Title of Report in Metabase:** 
+
+**Columns (along with logic for columns except the basic ones):**
+
+**Filters:**
+
+## Counselling Services
+
+**Criteria / Logic for data:**
+
+**Title of Report in Metabase:** 
+
+**Columns (along with logic for columns except the basic ones):**
+
+**Filters:**
