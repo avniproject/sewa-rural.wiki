@@ -12,6 +12,55 @@
 
 **6.** [Attendance in each fixed visit](https://github.com/OpenCHS/sewa-rural/wiki/Home/_wiki#attendance-in-each-fixed-visit)
 
+**7.**
+
+**8.**
+
+**9.**
+
+**10.**
+
+**11.**
+
+**12.**
+
+**13.**
+
+**14.**
+
+**15.**
+
+**16.**
+
+**17.**
+
+**18.**
+
+**19.**
+
+**20.**
+
+**21.**
+
+**22.**
+
+**23.**
+
+**24.**
+
+**25.**
+
+**26.**
+
+**27.**
+
+**28.**
+
+**29.**
+
+**30.**
+
+**31.**
 
 ## School Going Children
 
@@ -34,7 +83,6 @@ Calculate the number of student studying in different standard based on the tota
 |Standard 8|females in std 8/ total non exited enrolled|
 |Standard 9|females in std 9/ total non exited enrolled|
 |Standard 10|females in std 10/ total non exited enrolled|
-
 
 ## Exit Reason
 
@@ -153,3 +201,45 @@ Count the number of each annual and quarterly visits
 |Enrolment|total females enrolled|
 |Annual Visit 1| total females who had Annual visit for the first year / total females enrolled |
 |Quarterly Visit 1|total females who had Quarterly Visit 1 for the first year / total females enrolled|
+
+## Status of service delivery
+
+**Criteria / Logic for data:**
+
+**Title of Report in Metabase:** 
+
+**Columns (along with logic for columns except the basic ones):**
+
+**Filters:**
+
+## Counselling Services
+
+## Vulnerability Visit
+
+## List of Location
+
+## Menstrual Disorder
+
+## Menstrual Hygiene Practices
+
+## Prevalence of Anemia
+
+## Prevalence of Malnutrition
+
+## Reasons for school dropout
+
+## Signs of RTI and early pregnancy
+
+## Socio-demographic - Age
+
+## Socio-demographic-Caste
+
+## Socio-demographic-Ration Card
+
+## Socio-demographic-Religion
+
+## Socio-demographic- Standards 8,9,10
+
+## Standard completed before dropping out of school
+
+## Status of parents and stay
