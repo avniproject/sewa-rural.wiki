@@ -381,8 +381,17 @@ Count the number of each annual and quarterly visits
 
 **Criteria / Logic for data:**
 
-**Title of Report in Metabase:** 
+**Title of Report in Metabase:** [Counselling Services](https://reporting.openchs.org/question/524)
 
 **Columns (along with logic for columns except the basic ones):**
 
+|Column|Description|
+|------|-----------|
+|Vulnerabilities||
+|Number of Adolescents counselled for||
+
 **Filters:**
+
+Start date and End date:
+
+Area:
