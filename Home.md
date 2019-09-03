@@ -12,55 +12,45 @@
 
 **6.** [Attendance in each fixed visit](https://github.com/OpenCHS/sewa-rural/wiki/Home/_wiki#attendance-in-each-fixed-visit)
 
-**7.**
+Counselling Services
 
-**8.**
+**7.** Vulnerability Visit
 
-**9.**
+**8.** List of Location
 
-**10.**
+**9.** Menstrual Disorder
 
-**11.**
+**10.** Menstrual Hygiene Practices
 
-**12.**
+**11.** Prevalence of Anemia
 
-**13.**
+**12.** Prevalence of Malnutrition
 
-**14.**
+**13.** Reasons for school dropout
 
-**15.**
+**14.** Signs of RTI and early pregnancy
 
-**16.**
+**15.** Socio-demographic - Age
 
-**17.**
+**16.** Socio-demographic-Caste
 
-**18.**
+**17.** Socio-demographic-Ration Card
 
-**19.**
+**18.** Socio-demographic-Religion
 
-**20.**
+**19.** Socio-demographic- Standards 8,9,10
 
-**21.**
+**20.** Standard completed before dropping out of school
 
-**22.**
+**21.** Status of parents and stay
 
-**23.**
+**22.** IFA distribution & Consumption (MildAnemia)
 
-**24.**
+**23.** IFA distribution & Consumption (ModerateAnemia)
 
-**25.**
+**24.** IFA distribution & Consumption (NormalAnemia)
 
-**26.**
-
-**27.**
-
-**28.**
-
-**29.**
-
-**30.**
-
-**31.**
+**25.** IFA distribution & Consumption (SevereAnemia)
 
 ## School Going Children
 
@@ -243,3 +233,11 @@ Count the number of each annual and quarterly visits
 ## Standard completed before dropping out of school
 
 ## Status of parents and stay
+
+## IFA distribution & Consumption (MildAnemia)
+
+## IFA distribution & Consumption (ModerateAnemia)
+
+## IFA distribution & Consumption (NormalAnemia)
+
+## IFA distribution & Consumption (SevereAnemia)
