@@ -52,13 +52,13 @@
 
 **26.** [Counselling Services](https://github.com/OpenCHS/sewa-rural/wiki#counselling-services)
 
-**27.** Iron Tablets
+**27.** [Iron Tablets](https://github.com/OpenCHS/sewa-rural/wiki#iron-tablets)
 
-**28.** Prevalence of Sickle Cell Anemia
+**28.** [Prevalence of Sickle Cell Anemia](https://github.com/OpenCHS/sewa-rural/wiki#prevalence-of-sickle-cell-anemia)
 
-**29.** Prevalence of SUbstance misuse
+**29.** [Prevalence of Substance misuse](https://github.com/OpenCHS/sewa-rural/wiki#prevalence-of-substance-misuse)
 
-**30.** Status of service delivery
+**30.** [Status of service delivery](https://github.com/OpenCHS/sewa-rural/wiki#status-of-service-delivery-1)
 
 ## School Going Children
 
