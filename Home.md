@@ -179,7 +179,7 @@ Count how many dropout followup visits were required for a child to join the sch
 |Village Female|(Number of females from the village who rejoined the school after(1/2/3/4/5) home follow up visit `Or` have not joined the school after `n` number of follow up dropout visits) / total dropped out Females from village|
 |Village Male|(Number of males from the village who rejoined the school after(1/2/3/4/5) home follow up visit `Or` have not joined the school after `n` number of follow up dropout visits) / total dropped out males from village|
 |Village Other|(Number of others from the village who rejoined the school after(1/2/3/4/5) home follow up visit `Or` have not joined the school after `n` number of follow up dropout visits) / total dropped out others from village|
-|Village Total||(Number of Adolescents from the village who rejoined the school after(1/2/3/4/5) home follow up visit `Or` have not joined the school after `n` number of follow up dropout visits) / total dropped out Adolescents from village|
+|Village Total|(Number of Adolescents from the village who rejoined the school after(1/2/3/4/5) home follow up visit `Or` have not joined the school after `n` number of follow up dropout visits) / total dropped out Adolescents from village|
 
 ## Chronic Sickness
 
@@ -212,19 +212,31 @@ Out of total enrolled who all have the given conditions.
 
 **Criteria / Logic for data:**
 
-Count the number of each annual and quarterly visits
+Count the number of each annual and quarterly visits of enrolled adolescents.
 
 **Title of Report in Metabase:** [Attendance in each fixed visit](https://reporting.openchs.org/question/473)
 
 **Columns (along with logic for columns except the basic ones):**
 
-> Note :  Only basic information in filled in the table fields as other fields can be inferred from the one which are filled.
+|Column|Enrollment|Annual Visit(1/2/3...n) `OR` Quarterly Visit (1/2/3...n)|
+|:--------|--|
+|All Female|Number of females enrolled | Number of females who had Annual Visit(1/2/3...n) `or` Quarterly Visit (1/2/3...n)/ total females enrolled|
+|All Male|Number of males enrolled | Number of males who had Annual Visit(1/2/3...n) `or` Quarterly Visit (1/2/3...n)/ total males enrolled|
+|All Other|Number of others enrolled | Number of others who had Annual Visit(1/2/3...n) `or` Quarterly Visit (1/2/3...n)/ total others enrolled|
+|All Total|Number of Adolescents enrolled | Number of Adolescents who had Annual Visit(1/2/3...n) `or` Quarterly Visit (1/2/3...n)/ total Adolescents enrolled|
+|Boarding Female|Number of females enrolled from boarding| Number of females from boarding who had Annual Visit(1/2/3...n) `or` Quarterly Visit (1/2/3...n)/ total females enrolled from boarding|
+|Boarding Male|Number of males enrolled from boarding| Number of males from boarding who had Annual Visit(1/2/3...n) `or` Quarterly Visit (1/2/3...n)/ total males enrolled from boarding|
+|Boarding Other|Number of others enrolled from boarding| Number of others from boarding who had Annual Visit(1/2/3...n) `or` Quarterly Visit (1/2/3...n)/ total others enrolled from boarding|
+|Boarding Total|Number of Adolescents enrolled from boarding| Number of Adolescents from boarding who had Annual Visit(1/2/3...n) `or` Quarterly Visit (1/2/3...n)/ total Adolescents enrolled from boarding|
+|School Female|Number of females enrolled from school| Number of females from school who had Annual Visit(1/2/3...n) `or` Quarterly Visit (1/2/3...n)/ total females enrolled from school|
+|School Male|Number of males enrolled from school| Number of males from school who had Annual Visit(1/2/3...n) `or` Quarterly Visit (1/2/3...n)/ total males enrolled from school|
+|School Other|Number of others enrolled from school| Number of others from school who had Annual Visit(1/2/3...n) `or` Quarterly Visit (1/2/3...n)/ total others enrolled from school|
+|School Total|Number of Adolescents enrolled from school| Number of Adolescents from school who had Annual Visit(1/2/3...n) `or` Quarterly Visit (1/2/3...n)/ total Adolescents enrolled from school|
+|Village Female|Number of females enrolled from Village| Number of females from Village who had Annual Visit(1/2/3...n) `or` Quarterly Visit (1/2/3...n)/ total females enrolled from Village|
+|Village Male|Number of males enrolled from Village| Number of males from Village who had Annual Visit(1/2/3...n) `or` Quarterly Visit (1/2/3...n)/ total males enrolled from Village|
+|Village Other|Number of others enrolled from Village| Number of others from Village who had Annual Visit(1/2/3...n) `or` Quarterly Visit (1/2/3...n)/ total others enrolled from Village|
+|Village Total|Number of Adolescents enrolled from Village| Number of adolescents from Village who had Annual Visit(1/2/3...n) `or` Quarterly Visit (1/2/3...n)/ total adolescents enrolled from Village|
 
-|rowid|All Female|All Male|All Other|All Total|Boarding Female|Boarding Male|Boarding Other|Boarding Total|School Female|School Male|School Other|School Total|Village Female|Village Male|Village Other|Village Total|
-|:--------|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|
-|Enrolment|total females enrolled|
-|Annual Visit 1| total females who had Annual visit for the first year / total females enrolled |
-|Quarterly Visit 1|total females who had Quarterly Visit 1 for the first year / total females enrolled|
 
 ## Status of service delivery
 
