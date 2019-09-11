@@ -156,22 +156,30 @@ All Female|(Number of Females who are enrolled in the program in selected date r
 
 **Criteria / Logic for data:**
 
-Count how many dropout followup visit were required for a child to join school. This report is based on `Dropout Followup Visit` and not `Dropout Home Visit`.
+Count how many dropout followup visits were required for a child to join the school. This report is based on `Dropout Followup Visit` and not `Dropout Home Visit`. This does not include exited Adolescents.
 
 **Title of Report in Metabase:** [School dropout followup and readmission](https://reporting.openchs.org/question/474)
 
 **Columns (along with logic for columns except the basic ones):**
 
-> Note :  Only basic information in filled in the table fields as other fields can be inferred from the one which are filled.
-
-|rowid|All Female|All Male|All Other|All Total|Boarding Female|Boarding Male|Boarding Other|Boarding Total|School Female|School Male|School Other|School Total|Village Female|Village Male|Village Other|Village Total|
-|:--------|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|
-|Adolescents who came back after one visit|females who joined the school after first home follow up visit / total dropped out women|
-|Adolescents who came back after two visit|females who joined the school after two home follow up visit / total dropped out women|
-|Adolescents who came back after three visit|
-|Adolescents who came back after 4 visit|
-|Adolescents who came back after 5 visit|
-|Did not come back| females who have not joined the school after `n` number of follow up dropout visits / total dropped out Adolescent female | 
+|Column|Description
+|:--------|--|
+|All Female|(Number of females who rejoined the school after(1/2/3/4/5) home follow up visit `Or` have not joined the school after `n` number of follow up dropout visits) / total dropped out Female|
+|All Male|(Number of males who rejoined the school after(1/2/3/4/5) home follow up visit `Or` have not joined the school after `n` number of follow up dropout visits) / total dropped out male|
+|All Other|(Number of others who rejoined the school after(1/2/3/4/5) home follow up visit `Or` have not joined the school after `n` number of follow up dropout visits) / total dropped out others|
+|All Total|(Number of Adolescents who rejoined the school after(1/2/3/4/5) home follow up visit `Or` have not joined the school after `n` number of follow up dropout visits) / total dropped out Adolescents|
+|Boarding Female|(Number of females from boarding who rejoined the school after(1/2/3/4/5) home follow up visit `Or` have not joined the school after `n` number of follow up dropout visits) / total dropped out Female from boarding|
+|Boarding Male|(Number of males from boarding who rejoined the school after(1/2/3/4/5) home follow up visit `Or` have not joined the school after `n` number of follow up dropout visits) / total dropped out male from boarding|
+|Boarding Other|(Number of others from boarding who rejoined the school after(1/2/3/4/5) home follow up visit `Or` have not joined the school after `n` number of follow up dropout visits) / total dropped out others from boarding|
+|Boarding Total|(Number of Adolescents from boarding who rejoined the school after(1/2/3/4/5) home follow up visit `Or` have not joined the school after `n` number of follow up dropout visits) / total dropped out Adolescents from boarding|
+|School Female|(Number of females from schools who rejoined the school after(1/2/3/4/5) home follow up visit `Or` have not joined the school after `n` number of follow up dropout visits) / total dropped out Female from school|
+|School Male|(Number of males from schools who rejoined the school after(1/2/3/4/5) home follow up visit `Or` have not joined the school after `n` number of follow up dropout visits) / total dropped out males from school|
+|School Other|(Number of others from schools who rejoined the school after(1/2/3/4/5) home follow up visit `Or` have not joined the school after `n` number of follow up dropout visits) / total dropped out others from school|
+|School Total|(Number of Adolescents from schools who rejoined the school after(1/2/3/4/5) home follow up visit `Or` have not joined the school after `n` number of follow up dropout visits) / total dropped out Adolescents from school|
+|Village Female|(Number of females from the village who rejoined the school after(1/2/3/4/5) home follow up visit `Or` have not joined the school after `n` number of follow up dropout visits) / total dropped out Females from village|
+|Village Male|(Number of males from the village who rejoined the school after(1/2/3/4/5) home follow up visit `Or` have not joined the school after `n` number of follow up dropout visits) / total dropped out males from village|
+|Village Other|(Number of others from the village who rejoined the school after(1/2/3/4/5) home follow up visit `Or` have not joined the school after `n` number of follow up dropout visits) / total dropped out others from village|
+|Village Total||(Number of Adolescents from the village who rejoined the school after(1/2/3/4/5) home follow up visit `Or` have not joined the school after `n` number of follow up dropout visits) / total dropped out Adolescents from village|
 
 ## Chronic Sickness
 
