@@ -219,7 +219,7 @@ Count the number of each annual and quarterly visits of enrolled adolescents.
 **Columns (along with logic for columns except the basic ones):**
 
 |Column|Enrollment|Annual Visit(1/2/3...n) `OR` Quarterly Visit (1/2/3...n)|
-|:--------|--|
+|:--------|--|---|
 |All Female|Number of females enrolled | Number of females who had Annual Visit(1/2/3...n) `or` Quarterly Visit (1/2/3...n)/ total females enrolled|
 |All Male|Number of males enrolled | Number of males who had Annual Visit(1/2/3...n) `or` Quarterly Visit (1/2/3...n)/ total males enrolled|
 |All Other|Number of others enrolled | Number of others who had Annual Visit(1/2/3...n) `or` Quarterly Visit (1/2/3...n)/ total others enrolled|
