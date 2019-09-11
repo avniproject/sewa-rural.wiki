@@ -134,22 +134,22 @@ Definition of Exited in this period - Exited: Children who left the program in t
 
 |Column|In program|Exited in this period|
 |:--------|--|--|
-All Female|(Number of Females who are enrolled in the program in selected date range/total registered female)|(Number of females who exited in selected date range/total females who are still in program for the selected range)|
-|All Male|(Number of males who are enrolled in the program in selected date range/total registered Adolescent)|(Number of males who exited in selected date range/ total males who are still in program for the selected range)|
-|All Other|||
-|All Total|||
-|Boarding Female|||
-|Boarding Male|||
-|Boarding Other|||
-|Boarding Total|||
-|School Female|||
-|School Male|||
-|School Other|||
-|School Total|||
-|Village Female|||
-|Village Male|||
-|Village Other|||
-|Village Total|||
+All Female|(Number of Females who are enrolled in the program in selected date range/total registered female)|(Number of females who exited in selected date range/total females who are in the program for the selected range)|
+|All Male|(Number of males who are enrolled in the program in selected date range/total registered male)|(Number of males who exited in selected date range/ total males who are in the program for the selected range)|
+|All Other|(Number of others who are enrolled in the program in selected date range/total registered others)|(Number of others who exited in selected date range/ total others who are in the program for the selected range)|
+|All Total|(Number of Adolescents who are enrolled in the program in selected date range/total registered Adolescent)|(Number of Adolescents who exited in selected date range/ total Adolescents who are in the program for the selected range)|
+|Boarding Female|(Number of females who are from the boarding and enrolled in the program in selected date range/total registered females from boarding)|(Number of females who exited in the selected date range from boarding/ total females who are in the program for the selected range from the boarding)|
+|Boarding Male|(Number of males who are from the boarding and enrolled in the program in selected date range/total registered males from boarding)|(Number of males who exited in the selected date range from boarding/ total males who are in the program for the selected range from the boarding)|
+|Boarding Other|(Number of others who are from the boarding and enrolled in the program in selected date range/total registered others from boarding)|(Number of others who exited in the selected date range from boarding/ total others who are in the program for the selected range from the boarding)|
+|Boarding Total|(Number of Adolescents who are from the boarding and enrolled in the program in selected date range/total registered Adolescents from boarding)|(Number of Adolescents who exited in the selected date range from boarding/ total Adolescents who are in the program for the selected range from the boarding)|
+|School Female|(Number of females who are from the school and enrolled in the program in selected date range/total registered females from school)|(Number of females who exited in the selected date range from school/ total females who are in the program for the selected range from the school)|
+|School Male|(Number of males who are from the school and enrolled in the program in selected date range/total registered males from school)|(Number of males who exited in the selected date range from school/ total males who are in the program for the selected range from the school)|
+|School Other|(Number of others who are from the school and enrolled in the program in selected date range/total registered others from school)|(Number of others who exited in the selected date range from school/ total others who are in the program for the selected range from the school)|
+|School Total|(Number of adolescents who are from the school and enrolled in the program in selected date range/total registered adolescents from school)|(Number of adolescents who exited in the selected date range from school/ total adolescents who are in the program for the selected range from the school)|
+|Village Female|(Number of females who are from the village and enrolled in the program in selected date range/total registered females from the village)|(Number of females who exited in the selected date range from village/ total females who are in the program for the selected range from the village)|
+|Village Male|(Number of males who are from the village and enrolled in the program in selected date range/total registered males from the village)|(Number of males who exited in the selected date range from the village/ total males who are in the program for the selected range from the village)|
+|Village Other|(Number of others who are from the village and enrolled in the program in selected date range/total registered others from the village)|(Number of others who exited in the selected date range from the village/ total others who are in the program for the selected range from the village)|
+|Village Total|(Number of adolescent who are from the village and enrolled in the program in selected date range/total registered adolescents from the village)|(Number of adolescents who exited in the selected date range from the village/ total adolescents who are in the program for the selected range from the village)|
 
 
 ## School dropout followup and readmission
