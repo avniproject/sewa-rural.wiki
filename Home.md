@@ -72,14 +72,24 @@ Calculate the number of student studying in different standard based on the tota
 
 > Note :  Only basic information in filled in the table fields as other fields can be inferred from the one which are filled.
 
-|rowid|All Female|All Male|All Other|All Total|Boarding Female|Boarding Male|Boarding Other|Boarding Total|School Female|School Male|School Other|School Total|Village Female|Village Male|Village Other|Village Total|
-|:--------|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|
-|Standard 5|females in std 5/ total non exited enrolled|
-|Standard 6|females in std 6/ total non exited enrolled|
-|Standard 7|females in std 7/ total non exited enrolled|
-|Standard 8|females in std 8/ total non exited enrolled|
-|Standard 9|females in std 9/ total non exited enrolled|
-|Standard 10|females in std 10/ total non exited enrolled|
+|Column|Description|
+|:--------|--|
+|All Female|Number of all the females in std (5/6/7/8/9/10)/ total non exited females enrolled|
+|All Male|Number of all the Males in std (5/6/7/8/9/10)/ total non exited Males enrolled|
+|All Other|Number of all the Other adolescents in std (5/6/7/8/9/10)/ total non exited Other Adolescents enrolled|
+|All Total|Number of All the adolescents in std (5/6/7/8/9/10)/ total non exited Adolescents enrolled|
+|Boarding Female|Number of females enrolled in Boarding school in std (5/6/7/8/9/10)/ total non exited females enrolled from boarding school|
+|Boarding Male|Number of Males enrolled in Boarding school in std (5/6/7/8/9/10)/ total non exited male enrolled from boarding school|
+|Boarding Other| Number of other enrolled in Boarding school in std (5/6/7/8/9/10)/ total non exited other enrolled from boarding school|
+|Boarding Total| Number of Adolescents enrolled in Boarding school in std (5/6/7/8/9/10)/ total non exited Adolescent enrolled from boarding school|
+|School Female|Number of females enrolled in school in std (5/6/7/8/9/10)/ total non exited female enrolled from school|
+|School Male| Number of males enrolled in school in std (5/6/7/8/9/10)/ total non exited males enrolled from school|
+|School Other| Number of other enrolled in school in std (5/6/7/8/9/10)/ total non exited other enrolled from school|
+|School Total| Number of Adolescents enrolled in school in std (5/6/7/8/9/10)/ total non exited Adolescent enrolled from school|
+|Village Female|Number of females enrolled in Village in std (5/6/7/8/9/10)/ total non exited female enrolled from Village|
+|Village Male|Number of males enrolled in Village in std (5/6/7/8/9/10)/ total non exited males enrolled from Village|
+|Village Other|Number of others enrolled in Village in std (5/6/7/8/9/10)/ total non exited others enrolled from Village|
+|Village Total|Number of Adolescents enrolled in Village in std (5/6/7/8/9/10)/ total non exited Adolescents enrolled from Village|
 
 ## Exit Reason
 
@@ -91,16 +101,27 @@ Get the count of different exit reasons based on the total exited count.
 
 **Columns (along with logic for columns except the basic ones):**
 
-> Note :  Only basic information in filled in the table fields as other fields can be inferred from the one which are filled.
+> Note: Only basic information is filled in the table fields as other fields can be inferred from the one which is filled.
 
-|rowid|All Female|All Male|All Other|All Total|Boarding Female|Boarding Male|Boarding Other|Boarding Total|School Female|School Male|School Other|School Total|Village Female|Village Male|Village Other|Village Total|
-|:--------|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|
-|Age more than 20 years|females whoes exit reason was this/ total female exited|
-|Death|
-|Migration|
-|Marriage|
-|Pregnancy|
-|Lost to follow-up|
+|Column|Description|
+|:--------|--|
+|All Female|females whose exit reason was (Age more than 20 years/Death/Migration/Marriage/Pregnancy/Lost to follow-up)/ total female exited|
+|All Male|
+|All Other|
+|All Total|
+|Boarding Female|
+|Boarding Male|
+|Boarding Other|
+|Boarding Total|
+|School Female|
+|School Male|
+|School Other|
+|School Total|
+|Village Female|
+|Village Male|
+|Village Other|
+|Village Total|
+
 
 ## Enrolled vs Exited
 
