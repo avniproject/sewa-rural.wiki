@@ -70,8 +70,6 @@ Calculate the number of student studying in different standard based on the tota
 
 **Columns (along with logic for columns except the basic ones):**
 
-> Note :  Only basic information in filled in the table fields as other fields can be inferred from the one which are filled.
-
 |Column|Description|
 |:--------|--|
 |All Female|Number of all the females in std (5/6/7/8/9/10)/ total non exited females enrolled|
@@ -101,8 +99,6 @@ Get the count of different exit reasons based on the total exited count.
 
 **Columns (along with logic for columns except the basic ones):**
 
-> Note: Only basic information is filled in the table fields as other fields can be inferred from the one which is filled.
-
 |Column|Description|
 |:--------|--|
 |All Female|Number of females whose exit reason was (Age more than 20 years/Death/Migration/Marriage/Pregnancy/Lost to follow-up)/ total female exited|
@@ -122,7 +118,6 @@ Get the count of different exit reasons based on the total exited count.
 |Village Other|Number of Others from Village whose exit reason was (Age more than 20 years/Death/Migration/Marriage/Pregnancy/Lost to follow-up)/ total Village Others exited|
 |Village Total|Number of Adolescent from Village whose exit reason was (Age more than 20 years/Death/Migration/Marriage/Pregnancy/Lost to follow-up)/ total Village Adolescent exited|
 
-
 ## Enrolled vs Exited
 
 **Criteria / Logic for data:**
@@ -137,26 +132,24 @@ Definition of Exited in this period - Exited: Children who left the program in t
 
 **Columns (along with logic for columns except the basic ones):**
 
-> Note :  Only basic information in filled in the table fields as other fields can be inferred from the one which are filled.
-
 |Column|In program|Exited in this period|
 |:--------|--|--|
-All Female|females who are enrolled in program in selected date range / total registered women|females who exited in selected date range/ total women who are still in program for the selected range|
-|All Male
-|All Other
-|All Total
-|Boarding Female
-|Boarding Male
-|Boarding Other
-|Boarding Total
-|School Female
-|School Male
-|School Other
-|School Total
-|Village Female
-|Village Male
-|Village Other
-|Village Total|
+All Female|(Number of Females who are enrolled in the program in selected date range/total registered female)|(Number of females who exited in selected date range/total females who are still in program for the selected range)|
+|All Male|(Number of males who are enrolled in the program in selected date range/total registered Adolescent)|(Number of males who exited in selected date range/ total males who are still in program for the selected range)|
+|All Other|||
+|All Total|||
+|Boarding Female|||
+|Boarding Male|||
+|Boarding Other|||
+|Boarding Total|||
+|School Female|||
+|School Male|||
+|School Other|||
+|School Total|||
+|Village Female|||
+|Village Male|||
+|Village Other|||
+|Village Total|||
 
 
 ## School dropout followup and readmission
