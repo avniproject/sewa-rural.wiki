@@ -139,10 +139,25 @@ Definition of Exited in this period - Exited: Children who left the program in t
 
 > Note :  Only basic information in filled in the table fields as other fields can be inferred from the one which are filled.
 
-|rowid|All Female|All Male|All Other|All Total|Boarding Female|Boarding Male|Boarding Other|Boarding Total|School Female|School Male|School Other|School Total|Village Female|Village Male|Village Other|Village Total|
-|:--------|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|
-|In program|females who are enrolled in program in selected date range / total registered women|
-|Exited in this period|females who exited in selected date range/ total women who are still in program for the selected range|
+|Column|In program|Exited in this period|
+|:--------|--|--|
+All Female|females who are enrolled in program in selected date range / total registered women|females who exited in selected date range/ total women who are still in program for the selected range|
+|All Male
+|All Other
+|All Total
+|Boarding Female
+|Boarding Male
+|Boarding Other
+|Boarding Total
+|School Female
+|School Male
+|School Other
+|School Total
+|Village Female
+|Village Male
+|Village Other
+|Village Total|
+
 
 ## School dropout followup and readmission
 
