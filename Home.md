@@ -52,6 +52,14 @@
 
 **26.** [Counselling Services](https://github.com/OpenCHS/sewa-rural/wiki#counselling-services)
 
+**27.** Iron Tablets
+
+**28.** Prevalence of Sickle Cell Anemia
+
+**29.** Prevalence of SUbstance misuse
+
+**30.** Status of service delivery
+
 ## School Going Children
 
 **Criteria / Logic for data:**
@@ -395,3 +403,64 @@ Count the number of each annual and quarterly visits
 Start date and End date:
 
 Area:
+
+## Iron Tablets
+
+**Criteria / Logic for data:**
+
+**Title of Report in Metabase:** [Iron Tablets](https://reporting.openchs.org/question/465)
+
+**Columns (along with logic for columns except the basic ones):**
+
+|Column|Description|
+|------|-----------|
+|||
+|||
+
+**Filters:**
+
+## Prevalence of Sickle Cell Anemia
+
+**Criteria / Logic for data:**
+
+**Title of Report in Metabase:** [Prevalence of Sickle Cell Anemia](https://reporting.openchs.org/question/525)
+
+**Columns (along with logic for columns except the basic ones):**
+
+|Column|Description|
+|------|-----------|
+|||
+|||
+
+**Filters:**
+
+
+## Prevalence of Substance Misuse
+
+**Criteria / Logic for data:**
+
+**Title of Report in Metabase:** [Prevalence of Substance Misuse](https://reporting.openchs.org/question/497)
+
+**Columns (along with logic for columns except the basic ones):**
+
+|Column|Description|
+|------|-----------|
+|||
+|||
+
+**Filters:**
+
+## Status of Service Delivery
+
+**Criteria / Logic for data:**
+
+**Title of Report in Metabase:** [Status of Service Delivery](https://reporting.openchs.org/question/463)
+
+**Columns (along with logic for columns except the basic ones):**
+
+|Column|Description|
+|------|-----------|
+|||
+|||
+
+**Filters:**
