@@ -110,17 +110,17 @@ Get the count of different exit reasons based on the total exited count.
 |All Other|Number of Others whose exit reason was (Age more than 20 years/Death/Migration/Marriage/Pregnancy/Lost to follow-up)/ total Other exited|
 |All Total|Number of total Adolescent whose exit reason was (Age more than 20 years/Death/Migration/Marriage/Pregnancy/Lost to follow-up)/ total Adolescent exited|
 |Boarding Female|Number of Females from boarding whose exit reason was (Age more than 20 years/Death/Migration/Marriage/Pregnancy/Lost to follow-up)/ total boarding female exited|
-|Boarding Male|
-|Boarding Other|
-|Boarding Total|
-|School Female|
-|School Male|
-|School Other|
-|School Total|
-|Village Female|
-|Village Male|
-|Village Other|
-|Village Total|
+|Boarding Male|Number of males from boarding whose exit reason was (Age more than 20 years/Death/Migration/Marriage/Pregnancy/Lost to follow-up)/ total boarding males exited|
+|Boarding Other|Number of Others from boarding whose exit reason was (Age more than 20 years/Death/Migration/Marriage/Pregnancy/Lost to follow-up)/ total boarding others exited|
+|Boarding Total| Number of Adolescent from boarding whose exit reason was (Age more than 20 years/Death/Migration/Marriage/Pregnancy/Lost to follow-up)/ total boarding Adolescent exited|
+|School Female|Number of Females from School whose exit reason was (Age more than 20 years/Death/Migration/Marriage/Pregnancy/Lost to follow-up)/ total school female exited|
+|School Male|Number of Male from School whose exit reason was (Age more than 20 years/Death/Migration/Marriage/Pregnancy/Lost to follow-up)/ total school Male exited|
+|School Other|Number of Other from School whose exit reason was (Age more than 20 years/Death/Migration/Marriage/Pregnancy/Lost to follow-up)/ total school Other exited|
+|School Total|Number of Adolescent from School whose exit reason was (Age more than 20 years/Death/Migration/Marriage/Pregnancy/Lost to follow-up)/ total school Adolescent exited|
+|Village Female|Number of Females from Village whose exit reason was (Age more than 20 years/Death/Migration/Marriage/Pregnancy/Lost to follow-up)/ total Village female exited|
+|Village Male|Number of Males from Village whose exit reason was (Age more than 20 years/Death/Migration/Marriage/Pregnancy/Lost to follow-up)/ total Village males exited|
+|Village Other|Number of Others from Village whose exit reason was (Age more than 20 years/Death/Migration/Marriage/Pregnancy/Lost to follow-up)/ total Village Others exited|
+|Village Total|Number of Adolescent from Village whose exit reason was (Age more than 20 years/Death/Migration/Marriage/Pregnancy/Lost to follow-up)/ total Village Adolescent exited|
 
 
 ## Enrolled vs Exited
