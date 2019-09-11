@@ -105,11 +105,11 @@ Get the count of different exit reasons based on the total exited count.
 
 |Column|Description|
 |:--------|--|
-|All Female|females whose exit reason was (Age more than 20 years/Death/Migration/Marriage/Pregnancy/Lost to follow-up)/ total female exited|
-|All Male|
-|All Other|
-|All Total|
-|Boarding Female|
+|All Female|Number of females whose exit reason was (Age more than 20 years/Death/Migration/Marriage/Pregnancy/Lost to follow-up)/ total female exited|
+|All Male|Number of males whose exit reason was (Age more than 20 years/Death/Migration/Marriage/Lost to follow-up)/ total male exited|
+|All Other|Number of Others whose exit reason was (Age more than 20 years/Death/Migration/Marriage/Pregnancy/Lost to follow-up)/ total Other exited|
+|All Total|Number of total Adolescent whose exit reason was (Age more than 20 years/Death/Migration/Marriage/Pregnancy/Lost to follow-up)/ total Adolescent exited|
+|Boarding Female|Number of Females from boarding whose exit reason was (Age more than 20 years/Death/Migration/Marriage/Pregnancy/Lost to follow-up)/ total boarding female exited|
 |Boarding Male|
 |Boarding Other|
 |Boarding Total|
