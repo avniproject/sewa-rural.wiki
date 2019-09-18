@@ -244,7 +244,21 @@ Count the number of each annual and quarterly visits of enrolled adolescents.
 
 **Title of Report in Metabase:** 
 
+[Status of Service Delivery](https://reporting.openchs.org/question/463)
+
 **Columns (along with logic for columns except the basic ones):**
+
+|Row|Logic|
+|:---|:---|
+|Total Adolescents Registered|Total Registered Adolescents in the system that are non-voided. The numbers will be calculated based on the column Male/Female/All Adolescent/School Male/Boarding Male/Village Male/Village Female/School Female/Boarding Female etc.|
+|Total Adolescents Enrolled|Total Number of non-voided Adolescents currently enrolled in the system. The numbers will be calculated based on the column Male/Female/All Adolescent/School Male/Boarding Male/Village Male/Village Female/School Female/Boarding Female etc.|
+|Total Adolescents With Problems||
+|Total Adolescents Referred||
+|Total Adolescents needed Counselling||
+|Total Adolescents Counselled||
+|Total Adolescents Dropped Out||
+|Total Adolescents With a Dropout Home Visit||
+|Total Adolescents Started Going to School Again||
 
 **Filters:**
 
