@@ -248,23 +248,13 @@ Count the number of each annual and quarterly visits of enrolled adolescents.
 
 **Filters:**
 
-## List of Location
+## 8. List of Location
 
 **Criteria / Logic for data:**
 
 **Title of Report in Metabase:** 
 
-## Menstrual Disorder
-
-**Criteria / Logic for data:**
-
-**Title of Report in Metabase:** 
-
-**Columns (along with logic for columns except the basic ones):**
-
-**Filters:**
-
-## Menstrual Hygiene Practices
+## 9. Menstrual Disorder
 
 **Criteria / Logic for data:**
 
@@ -274,7 +264,7 @@ Count the number of each annual and quarterly visits of enrolled adolescents.
 
 **Filters:**
 
-## Prevalence of Anemia
+## 10. Menstrual Hygiene Practices
 
 **Criteria / Logic for data:**
 
@@ -284,7 +274,7 @@ Count the number of each annual and quarterly visits of enrolled adolescents.
 
 **Filters:**
 
-## Prevalence of Malnutrition
+## 11. Prevalence of Anemia
 
 **Criteria / Logic for data:**
 
@@ -294,7 +284,7 @@ Count the number of each annual and quarterly visits of enrolled adolescents.
 
 **Filters:**
 
-## Reasons for school dropout
+## 12. Prevalence of Malnutrition
 
 **Criteria / Logic for data:**
 
@@ -304,7 +294,7 @@ Count the number of each annual and quarterly visits of enrolled adolescents.
 
 **Filters:**
 
-## Signs of RTI and early pregnancy
+## 13. Reasons for school dropout
 
 **Criteria / Logic for data:**
 
@@ -314,7 +304,7 @@ Count the number of each annual and quarterly visits of enrolled adolescents.
 
 **Filters:**
 
-## Socio-demographic - Age
+## 14. Signs of RTI and early pregnancy
 
 **Criteria / Logic for data:**
 
@@ -324,7 +314,7 @@ Count the number of each annual and quarterly visits of enrolled adolescents.
 
 **Filters:**
 
-## Socio-demographic-Caste
+## 15. Socio-demographic - Age
 
 **Criteria / Logic for data:**
 
@@ -334,7 +324,7 @@ Count the number of each annual and quarterly visits of enrolled adolescents.
 
 **Filters:**
 
-## Socio-demographic-Ration Card
+## 16. Socio-demographic-Caste
 
 **Criteria / Logic for data:**
 
@@ -344,7 +334,7 @@ Count the number of each annual and quarterly visits of enrolled adolescents.
 
 **Filters:**
 
-## Socio-demographic-Religion
+## 17. Socio-demographic-Ration Card
 
 **Criteria / Logic for data:**
 
@@ -354,7 +344,7 @@ Count the number of each annual and quarterly visits of enrolled adolescents.
 
 **Filters:**
 
-## Socio-demographic- Standards 8,9,10
+## 18. Socio-demographic-Religion
 
 **Criteria / Logic for data:**
 
@@ -364,7 +354,7 @@ Count the number of each annual and quarterly visits of enrolled adolescents.
 
 **Filters:**
 
-## Standard completed before dropping out of school
+## 19. Socio-demographic- Standards 8,9,10
 
 **Criteria / Logic for data:**
 
@@ -374,7 +364,7 @@ Count the number of each annual and quarterly visits of enrolled adolescents.
 
 **Filters:**
 
-## Status of parents and stay
+## 20. Standard completed before dropping out of school
 
 **Criteria / Logic for data:**
 
@@ -384,7 +374,7 @@ Count the number of each annual and quarterly visits of enrolled adolescents.
 
 **Filters:**
 
-## IFA distribution & Consumption (MildAnemia)
+## 21. Status of parents and stay
 
 **Criteria / Logic for data:**
 
@@ -394,7 +384,7 @@ Count the number of each annual and quarterly visits of enrolled adolescents.
 
 **Filters:**
 
-## IFA distribution & Consumption (ModerateAnemia)
+## 22. IFA distribution & Consumption (MildAnemia)
 
 **Criteria / Logic for data:**
 
@@ -404,7 +394,7 @@ Count the number of each annual and quarterly visits of enrolled adolescents.
 
 **Filters:**
 
-## IFA distribution & Consumption (NormalAnemia)
+## 23. IFA distribution & Consumption (ModerateAnemia)
 
 **Criteria / Logic for data:**
 
@@ -414,7 +404,7 @@ Count the number of each annual and quarterly visits of enrolled adolescents.
 
 **Filters:**
 
-## IFA distribution & Consumption (SevereAnemia)
+## 24. IFA distribution & Consumption (NormalAnemia)
 
 **Criteria / Logic for data:**
 
@@ -424,7 +414,17 @@ Count the number of each annual and quarterly visits of enrolled adolescents.
 
 **Filters:**
 
-## Counselling Services
+## 25. IFA distribution & Consumption (SevereAnemia)
+
+**Criteria / Logic for data:**
+
+**Title of Report in Metabase:** 
+
+**Columns (along with logic for columns except the basic ones):**
+
+**Filters:**
+
+## 26. Counselling Services
 
 **Criteria / Logic for data:**
 
@@ -443,7 +443,7 @@ Start date and End date:
 
 Area:
 
-## Iron Tablets
+## 27. Iron Tablets
 
 **Criteria / Logic for data:**
 
@@ -458,7 +458,7 @@ Area:
 
 **Filters:**
 
-## Prevalence of Sickle Cell Anemia
+## 28. Prevalence of Sickle Cell Anemia
 
 **Criteria / Logic for data:**
 
@@ -474,7 +474,7 @@ Area:
 **Filters:**
 
 
-## Prevalence of Substance Misuse
+## 29. Prevalence of Substance Misuse
 
 **Criteria / Logic for data:**
 
