@@ -260,7 +260,9 @@ This report shows the number of vulnerability visit happens for the children enr
 |Chronic Sickness|Number of Vulnerability visit happens for Chronic sickness vulnerability|
 
 **Filters:**
+
 Enrolment Start Date and Enrolment End Date: Date filter on enrolment date
+
 Area: Area of Individual
 
 ## 8. List of Location
@@ -275,21 +277,41 @@ This shows all the locations under Sewa Rural Organisation
 
 **Criteria / Logic for data:**
 
-**Title of Report in Metabase:** 
 
-**Columns (along with logic for columns except the basic ones):**
+**Title of Report in Metabase:** [Menstrual Disorder](https://reporting.openchs.org/question/467)
+
+**Columns (along with logic for columns except for the basic ones):**
+
+|||
+|||
+|||
+|||
+|||
+|||
 
 **Filters:**
+
+Start Date and End Date: Enrolment start date  
+
+Area:
 
 ## 10. Menstrual Hygiene Practices
 
 **Criteria / Logic for data:**
 
-**Title of Report in Metabase:** 
+**Title of Report in Metabase:** [Menstrual Hygiene Practices](https://reporting.openchs.org/question/492)
 
-**Columns (along with logic for columns except the basic ones):**
+**Columns (along with logic for columns except for the basic ones):**
+
+|||
+|||
+|||
+|||
+|||
 
 **Filters:**
+
+Start Date and End Date:
 
 ## 11. Prevalence of Anemia
 
