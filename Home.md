@@ -76,7 +76,7 @@ Calculate the number of student studying in different standard based on the tota
 |All Male|Number of all the Males in std (5/6/7/8/9/10)/ total non exited Males enrolled|
 |All Other|Number of all the Other adolescents in std (5/6/7/8/9/10)/ total non exited Other Adolescents enrolled|
 |All Total|Number of All the adolescents in std (5/6/7/8/9/10)/ total non exited Adolescents enrolled|
-|Boarding Female|Number of females enrolled in Boarding school in std (5/6/7/8/9/10)/ total non exited females enrolled from boarding school|
+|Boarding Female|number of females enrolled in Boarding school in std (5/6/7/8/9/10)/ total non exited females enrolled from boarding school|
 |Boarding Male|Number of Males enrolled in Boarding school in std (5/6/7/8/9/10)/ total non exited male enrolled from boarding school|
 |Boarding Other| Number of other enrolled in Boarding school in std (5/6/7/8/9/10)/ total non exited other enrolled from boarding school|
 |Boarding Total| Number of Adolescents enrolled in Boarding school in std (5/6/7/8/9/10)/ total non exited Adolescent enrolled from boarding school|
@@ -242,11 +242,28 @@ Count the number of each annual and quarterly visits of enrolled adolescents.
 
 **Criteria / Logic for data:**
 
-**Title of Report in Metabase:** 
+This report shows the number of vulnerability visit happens for the children enrolled in the selected time period.
 
-**Columns (along with logic for columns except the basic ones):**
+**Title of Report in Metabase:**  
+
+[Vulnerability Visit](https://reporting.openchs.org/question/523)
+
+**Columns (along with logic for columns except for the basic ones):**
+
+|Row|Description|
+|:--------|-----|
+|Sickle Cell Disease|Number of Vulnerability visit happens for Sickle cell vulnerability|
+|Severe Anemia|Number of Vulnerability visit happens for Severe Anemia vulnerability|
+|Moderate Anemia|Number of Vulnerability visit happens for Moderate Anemia vulnerability|
+|Menstrual absenteeism|Number of Vulnerability visit happens for Menstrual absenteeism vulnerability|
+|School Dropout|Number of visits happened for school dropout|
+|Addiction (Self)|Number of visits happen for Self Addiction|
+|Severe Malnutrition|Number of Vulnerability visit happens for Severe malnutrition vulnerability|
+|Chronic Sickness|Number of Vulnerability visit happens for Chronic sickness vulnerability|
 
 **Filters:**
+Enrolment Start Date and Enrolment End Date: Date filter on enrolment date
+Area: Area of Individual
 
 ## 8. List of Location
 
