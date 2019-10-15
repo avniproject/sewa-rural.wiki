@@ -60,7 +60,7 @@
 
 **30.** [Status of service delivery](https://github.com/OpenCHS/sewa-rural/wiki#status-of-service-delivery-1)
 
-## School Going Children
+## 1. School Going Children
 
 **Criteria / Logic for data:**
 
@@ -89,7 +89,7 @@ Calculate the number of student studying in different standard based on the tota
 |Village Other|Number of others enrolled in Village in std (5/6/7/8/9/10)/ total non exited others enrolled from Village|
 |Village Total|Number of Adolescents enrolled in Village in std (5/6/7/8/9/10)/ total non exited Adolescents enrolled from Village|
 
-## Exit Reason
+## 2. Exit Reason
 
 **Criteria / Logic for data:**
 
@@ -118,7 +118,7 @@ Get the count of different exit reasons based on the total exited count.
 |Village Other|Number of Others from Village whose exit reason was (Age more than 20 years/Death/Migration/Marriage/Pregnancy/Lost to follow-up)/ total Village Others exited|
 |Village Total|Number of Adolescent from Village whose exit reason was (Age more than 20 years/Death/Migration/Marriage/Pregnancy/Lost to follow-up)/ total Village Adolescent exited|
 
-## Enrolled vs Exited
+## 3. Enrolled vs Exited
 
 **Criteria / Logic for data:**
 
@@ -152,7 +152,7 @@ All Female|(Number of Females who are enrolled in the program in selected date r
 |Village Total|(Number of adolescent who are from the village and enrolled in the program in selected date range/total registered adolescents from the village)|(Number of adolescents who exited in the selected date range from the village/ total adolescents who are in the program for the selected range from the village)|
 
 
-## School dropout followup and readmission
+## 4. School dropout followup and readmission
 
 **Criteria / Logic for data:**
 
@@ -181,7 +181,7 @@ Count how many dropout followup visits were required for a child to join the sch
 |Village Other|(Number of others from the village who rejoined the school after(1/2/3/4/5) home follow up visit `Or` have not joined the school after `n` number of follow up dropout visits) / total dropped out others from village|
 |Village Total|(Number of Adolescents from the village who rejoined the school after(1/2/3/4/5) home follow up visit `Or` have not joined the school after `n` number of follow up dropout visits) / total dropped out Adolescents from village|
 
-## Chronic Sickness
+## 5. Chronic Sickness
 
 **Criteria / Logic for data:**
 
@@ -208,7 +208,7 @@ Out of total enrolled who all have the given conditions.
 |Other Sickness| females who have Other Sickness / total non exited enrolled women| Other Sickness Indicator is taken from the latest Quarterly Visit |
 |Hospitalization| females who were Hospitalized / total non exited enrolled women| Hospitalization Indicator is taken from the latest Quarterly Visit |
 
-##  Attendance in each fixed visit
+##  6. Attendance in each fixed visit
 
 **Criteria / Logic for data:**
 
@@ -238,31 +238,7 @@ Count the number of each annual and quarterly visits of enrolled adolescents.
 |Village Total|Number of Adolescents enrolled from Village| Number of adolescents from Village who had Annual Visit(1/2/3...n) `or` Quarterly Visit (1/2/3...n)/ total adolescents enrolled from Village|
 
 
-## Status of service delivery
-
-**Criteria / Logic for data:**
-
-**Title of Report in Metabase:** 
-
-[Status of Service Delivery](https://reporting.openchs.org/question/463)
-
-**Columns (along with logic for columns except the basic ones):**
-
-|Row|Logic|
-|:---|:---|
-|Total Adolescents Registered|Total Registered Adolescents in the system that are non-voided. The numbers will be calculated based on the column Male/Female/All Adolescent/School Male/Boarding Male/Village Male/Village Female/School Female/Boarding Female etc.|
-|Total Adolescents Enrolled|Total Number of non-voided Adolescents currently enrolled in the system. The numbers will be calculated based on the column Male/Female/All Adolescent/School Male/Boarding Male/Village Male/Village Female/School Female/Boarding Female etc.|
-|Total Adolescents With Problems||
-|Total Adolescents Referred||
-|Total Adolescents needed Counselling||
-|Total Adolescents Counselled||
-|Total Adolescents Dropped Out||
-|Total Adolescents With a Dropout Home Visit||
-|Total Adolescents Started Going to School Again||
-
-**Filters:**
-
-## Vulnerability Visit
+## 7. Vulnerability Visit
 
 **Criteria / Logic for data:**
 
@@ -513,22 +489,26 @@ Area:
 
 **Filters:**
 
-## Status of Service Delivery
+## 30. Status of service delivery
 
 **Criteria / Logic for data:**
 
-**Title of Report in Metabase:** [Status of Service Delivery](https://reporting.openchs.org/question/463)
+**Title of Report in Metabase:** 
+
+[Status of Service Delivery](https://reporting.openchs.org/question/463)
 
 **Columns (along with logic for columns except for the basic ones):**
 
-|Column|Description|
-|------|-----------|
-|Total Adolescents Registered||
-|Total Adolescents Enrolled||
-|Total Adolescent with Problems||
-|Total Adolescent Referred||
-|Total Adolescent Dropped Out||
-|Total Adolescent with a dropout Home Visit||
+|Row|Logic|
+|:---|:---|
+|Total Adolescents Registered|Total Registered Adolescents in the system that are non-voided. The numbers will be calculated based on the column Male/Female/All Adolescent/School Male/Boarding Male/Village Male/Village Female/School Female/Boarding Female etc.|
+|Total Adolescents Enrolled|Total Number of non-voided Adolescents currently enrolled in the system. The numbers will be calculated based on the column Male/Female/All Adolescent/School Male/Boarding Male/Village Male/Village Female/School Female/Boarding Female etc.|
+|Total Adolescents With Problems||
+|Total Adolescents Referred||
+|Total Adolescents needed Counselling||
+|Total Adolescents Counselled||
+|Total Adolescents Dropped Out||
+|Total Adolescents With a Dropout Home Visit||
 |Total Adolescents Started Going to School Again||
 
 **Filters:**
