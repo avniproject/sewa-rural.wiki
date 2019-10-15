@@ -244,9 +244,7 @@ Count the number of each annual and quarterly visits of enrolled adolescents.
 
 This report shows the number of vulnerability visit happens for the children enrolled in the selected time period.
 
-**Title of Report in Metabase:**  
-
-[Vulnerability Visit](https://reporting.openchs.org/question/523)
+**Title of Report in Metabase:**  [Vulnerability Visit](https://reporting.openchs.org/question/523)
 
 **Columns (along with logic for columns except for the basic ones):**
 
@@ -269,7 +267,9 @@ Area: Area of Individual
 
 **Criteria / Logic for data:**
 
-**Title of Report in Metabase:** 
+This shows all the locations under Sewa Rural Organisation
+
+**Title of Report in Metabase:**  [List of Locations](https://reporting.openchs.org/question/521)
 
 ## 9. Menstrual Disorder
 
