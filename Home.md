@@ -519,11 +519,17 @@ Area:
 
 **Title of Report in Metabase:** [Status of Service Delivery](https://reporting.openchs.org/question/463)
 
-**Columns (along with logic for columns except the basic ones):**
+**Columns (along with logic for columns except for the basic ones):**
 
 |Column|Description|
 |------|-----------|
-|||
-|||
+|Total Adolescents Registered||
+|Total Adolescents Enrolled||
+|Total Adolescent with Problems||
+|Total Adolescent Referred||
+|Total Adolescent Dropped Out||
+|Total Adolescent with a dropout Home Visit||
+|Total Adolescents Started Going to School Again||
 
 **Filters:**
+Start Date and End Date: 
