@@ -277,17 +277,22 @@ This shows all the locations under Sewa Rural Organisation
 
 **Criteria / Logic for data:**
 
+Any kind of menstrual disorder faced by Adolescent that are enrolled in a selected time period.
 
 **Title of Report in Metabase:** [Menstrual Disorder](https://reporting.openchs.org/question/467)
 
 **Columns (along with logic for columns except for the basic ones):**
 
-|||
-|||
-|||
-|||
-|||
-|||
+|Row|Description|
+|Menstrual Started||
+|Menstrual Disorder||
+|Headache||
+|Heavy Bleeding||
+|Lower Abdominal Pain||
+|Abnormal Discharge||
+|Backache||
+|Leg Pain||
+|Nausea and Vomiting||
 
 **Filters:**
 
@@ -299,15 +304,19 @@ Area:
 
 **Criteria / Logic for data:**
 
+This report provides the number of adolescent following various menstrual hygiene practices.
+ 
 **Title of Report in Metabase:** [Menstrual Hygiene Practices](https://reporting.openchs.org/question/492)
 
 **Columns (along with logic for columns except for the basic ones):**
 
-|||
-|||
-|||
-|||
-|||
+|Row|Description|
+|Old Cloth||
+|Sanitary Pad||
+|Falalin||
+|Kit Pad||
+|MHM Kit Provided?||
+|MHM Kit Used||
 
 **Filters:**
 
