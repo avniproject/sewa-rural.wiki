@@ -284,6 +284,7 @@ Any kind of menstrual disorder faced by Adolescent that are enrolled in a select
 **Columns (along with logic for columns except for the basic ones):**
 
 |Row|Description|
+|:--------|-----|
 |Menstrual Started||
 |Menstrual Disorder||
 |Headache||
@@ -311,6 +312,7 @@ This report provides the number of adolescent following various menstrual hygien
 **Columns (along with logic for columns except for the basic ones):**
 
 |Row|Description|
+|:--------|-----|
 |Old Cloth||
 |Sanitary Pad||
 |Falalin||
@@ -328,9 +330,22 @@ Start Date and End Date:
 
 **Title of Report in Metabase:** 
 
-**Columns (along with logic for columns except the basic ones):**
+**Columns (along with logic for columns except for the basic ones):**
+
+|Row|Description|
+|:--------|-----|
+|<7||
+|7.1-10.0||
+|10.1-11.9||
+|12||
+|12.1-13.0||
+|>13||
 
 **Filters:**
+
+Start Date and End Date:
+
+Area:
 
 ## 12. Prevalence of Malnutrition
 
@@ -338,9 +353,19 @@ Start Date and End Date:
 
 **Title of Report in Metabase:** 
 
-**Columns (along with logic for columns except the basic ones):**
+**Columns (along with logic for columns except for the basic ones):**
+
+|Row|Description|
+|:--------|-----|
+|Severely Malnourished||
+|||
+|||
+|||
+|||
 
 **Filters:**
+
+Start Date and End Date:
 
 ## 13. Reasons for school dropout
 
