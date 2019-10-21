@@ -151,6 +151,10 @@ All Female|(Number of Females who are enrolled in the program in selected date r
 |Village Other|(Number of others who are from the village and enrolled in the program in selected date range/total registered others from the village)|(Number of others who exited in the selected date range from the village/ total others who are in the program for the selected range from the village)|
 |Village Total|(Number of adolescent who are from the village and enrolled in the program in selected date range/total registered adolescents from the village)|(Number of adolescents who exited in the selected date range from the village/ total adolescents who are in the program for the selected range from the village)|
 
+**Filters**:
+
+Start Date and End Date: If the start date and end date is selected, it will show the Adolescent that are in 
+the Program for the given period and the number of Adolescents that are exited in the selected time period.
 
 ## 4. School dropout followup and readmission
 
@@ -237,6 +241,20 @@ Count the number of each annual and quarterly visits of enrolled adolescents.
 |Village Other|Number of others enrolled from Village| Number of others from Village who had Annual Visit(1/2/3...n) `or` Quarterly Visit (1/2/3...n)/ total others enrolled from Village|
 |Village Total|Number of Adolescents enrolled from Village| Number of adolescents from Village who had Annual Visit(1/2/3...n) `or` Quarterly Visit (1/2/3...n)/ total adolescents enrolled from Village|
 
+**Filters:**
+
+Anaemia Status: It gives the option to filter by Anaemia status of Adolescent. For eg: Mild, Normal, Severe etc.
+
+School Going: It gives the option to filter by whether the adolescent is in the school or dropped out of school.
+
+Sickle Test Result: It gives the option to filter by the sickle cell test result. For eg: Disease, Trait, Negative.
+
+Addiction Details: It gives the option to filter the Adolescent by type of addiction (if Adolescent has any addiction).
+
+Menstrual Disorder: It gives the option to filter the Adolescent by Menstrual Disorder. For eg: Backache, Headache, Heavy Bleeding etc.
+
+Chronic Sickness: It gives the option to filter the Adolescent by chronic sickness. For Eg: Heart Problem, Kidney Problem etc. 
+
 
 ## 7. Vulnerability Visit
 
@@ -263,7 +281,7 @@ This report shows the number of vulnerability visit happens for the children enr
 
 Enrolment Start Date and Enrolment End Date: Date filter on enrolment date
 
-Area: Area of Individual
+Area: Area of Individual (This is a text search option)
 
 ## 8. List of Location
 
@@ -283,23 +301,23 @@ Any kind of menstrual disorder faced by Adolescent that are enrolled in a select
 
 **Columns (along with logic for columns except for the basic ones):**
 
-|Row|Description|
-|:--------|-----|
-|Menstrual Started||
-|Menstrual Disorder||
-|Headache||
-|Heavy Bleeding||
-|Lower Abdominal Pain||
-|Abnormal Discharge||
-|Backache||
-|Leg Pain||
-|Nausea and Vomiting||
+|Row|Count Logic|% Logic|
+|:--------|-----|-------|
+|Menstrual Started|Number of females started Menstruating till date (if Start and end date are not selected) or Number of females started menstruating that are enrolled in the given time period (if Start and end date is selected). The numbers from School, Village and Boarding|Number of females started menstruating/Total female enrolled*100|
+|Menstrual Disorder|Number of females with Menstrual disorder as of now (if Start and end date are not selected) or Number of females with the menstrual disorder that are enrolled in the given time period (if Start and end date are selected). The numbers from School, Village and Boarding|Number of females with a menstrual disorder/Total female menstrual started*100|
+|Headache|Number of females with headache as of now (if Start and end date are not selected) or Number of females with the headache that are enrolled in the given time period (if Start and end date are selected). The numbers from School, Village and Boarding|Number of females with a headache/Total female with menstrual disorder*100|
+|Heavy Bleeding|Number of females with Heavy bleeding as of now (if Start and end date are not selected) or Number of females with the heavy bleeding that are enrolled in the given time period (if Start and end date are selected). The numbers from School, Village and Boarding|Number of females with a heavy bleeding/Total female with menstrual disorder*100|
+|Lower Abdominal Pain|Number of females with lower abdominal pain as of now (if Start and end date are not selected) or Number of females with the lower abdominal pain that are enrolled in the given time period (if Start and end date are selected). The numbers from School, Village and Boarding|Number of females with a lower abdominal pain/Total female with menstrual disorder*100|
+|Abnormal Discharge|Number of females with Abnormal Discharge as of now (if Start and end date are not selected) or Number of females with the Abnormal Discharge that are enrolled in the given time period (if Start and end date are selected). The numbers from School, Village and Boarding|Number of females with Abnormal discharge/Total female with menstrual disorder*100|
+|Backache|Number of females with Backache as of now (if Start and end date are not selected) or Number of females with the backache that are enrolled in the given time period (if Start and end date are selected). The numbers from School, Village and Boarding|Number of females with a backache/Total female with menstrual disorder*100|
+|Leg Pain|Number of females with the leg pain as of now (if Start and end date are not selected) or Number of females with the leg pain that are enrolled in the given time period (if Start and end date are selected). The numbers from School, Village and Boarding|Number of females with a leg pain/Total female with menstrual disorder*100|
+|Nausea and Vomiting|Number of females with Nausea and Vomiting as of now (if Start and end date are not selected) or Number of females with the Nausea and Vomiting that are enrolled in the given time period (if Start and end date are selected). The numbers from School, Village and Boarding|Number of females with a Nausea and Vomiting/Total female with menstrual disorder*100|
 
 **Filters:**
 
-Start Date and End Date: Enrolment start date  
+Start Date and End Date: This filter applies on Enrolment date (Enrolment start and End date)
 
-Area:
+Area: Area of Individual (This is a text search option)
 
 ## 10. Menstrual Hygiene Practices
 
@@ -311,24 +329,24 @@ This report provides the number of adolescent following various menstrual hygien
 
 **Columns (along with logic for columns except for the basic ones):**
 
-|Row|Description|
-|:--------|-----|
-|Old Cloth||
-|Sanitary Pad||
-|Falalin||
-|Kit Pad||
-|MHM Kit Provided?||
-|MHM Kit Used||
+|Row|Count Logic|% Logic|
+|:--------|-----|-------|
+|Old Cloth|Number of females using the old cloth as of now (if Start and end date are not selected) or Number of females using the old cloth that are enrolled in the given time period (if Start and end date are selected). The numbers from School, Village and Boarding|Number of females using the old cloth/Total female with menstrual started*100|
+|Sanitary Pad|Number of females using Sanitary Pads as of now (if Start and end date are not selected) or Number of females using the Sanitary Pads that are enrolled in the given time period (if Start and end date are selected). The numbers from School, Village and Boarding|Number of females using Sanitary Pads/Total female with menstrual started*100|
+|Falalin|Number of females using Falalin as of now (if Start and end date are not selected) or Number of females using the Falalin that are enrolled in the given time period (if Start and end date are selected). The numbers from School, Village and Boarding|Number of females using Falalin/Total female with menstrual started*100|
+|Kit Pad|Number of females using Kit Pads as of now (if Start and end date are not selected) or Number of females using the Kit Pads that are enrolled in the given time period (if Start and end date are selected). The numbers from School, Village and Boarding|Number of females using Kit Pads/Total female with menstrual started*100|
+|MHM Kit Provided?|||
+|MHM Kit Used|||
 
 **Filters:**
 
-Start Date and End Date:
+Start Date and End Date: This filter applies on Enrolment date (Enrolment start and End date)
 
 ## 11. Prevalence of Anemia
 
 **Criteria / Logic for data:**
 
-**Title of Report in Metabase:** 
+**Title of Report in Metabase:** [Prevalence of Anemia](https://reporting.openchs.org/question/490)
 
 **Columns (along with logic for columns except for the basic ones):**
 
@@ -343,15 +361,15 @@ Start Date and End Date:
 
 **Filters:**
 
-Start Date and End Date:
+Start Date and End Date: This filter applies on Enrolment date (Enrolment start and End date)
 
-Area:
+Area: Area of Individual (This is a text search option)
 
 ## 12. Prevalence of Malnutrition
 
 **Criteria / Logic for data:**
 
-**Title of Report in Metabase:** 
+**Title of Report in Metabase:** [Prevalence of Malnutrition](https://reporting.openchs.org/question/491)
 
 **Columns (along with logic for columns except for the basic ones):**
 
@@ -365,15 +383,15 @@ Area:
 
 **Filters:**
 
-Start Date and End Date:
+Start Date and End Date: This filter applies on Enrolment date (Enrolment start and End date)
 
 ## 13. Reasons for school dropout
 
 **Criteria / Logic for data:**
 
-**Title of Report in Metabase:** 
+**Title of Report in Metabase:**  [Reasons for School dropout](https://reporting.openchs.org/question/493)
 
-**Columns (along with logic for columns except the basic ones):**
+*Columns (along with logic for columns except the basic ones):**
 
 **Filters:**
 
