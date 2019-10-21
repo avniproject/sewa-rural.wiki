@@ -7,10 +7,10 @@ Visit schedule works as follow:
 |Midline Visit|It is an unplanned visit|NA|NA|Nothing|
 |Dropout Home Visit|Immediately as child Identified as Dropout in Annual or Quarterly Visit|15 days||Nothing|
 |Dropout followup visit|After 7 days of Dropout Home Visit. Schedule the visit 5 times or stop scheduling if the child has rejoined the school in between| 10 Days|Schedule Next followup visit as per schedule|Nothing|
-|Addiction Followup|Ist Visit - Immediately after vulnerability identified <br/> Subsequent visit - On same date every month next month onwards until the vulnerability is cured.||||
-|Severe Malnutrition Followup|Ist Visit - Immediately after vulnerability identified <br/> Subsequent visit - On same date every month next month onwards until the vulnerability is cured.||||
-|Moderate Anemia Followup|Ist Visit - Immediately after vulnerability identified <br/> Subsequent visit - On same date every month next month onwards until the vulnerability is cured.||||
-|Severe Anemia Followup|Ist Visit - Immediately after vulnerability identified <br/> Subsequent visit - On same date every month next month onwards until the vulnerability is cured.||||
-|Menstrual Disorder Followup|Ist Visit - Immediately after vulnerability identified <br/> Subsequent visit - On same date every month next month onwards until the vulnerability is cured.||||
-|Chronic Sickness Followup|Ist Visit - Immediately after vulnerability identified <br/> Subsequent visit - On same date every month next month onwards until the vulnerability is cured.||||
-|Sickle cell Followup|Ist Visit - Immediately after vulnerability identified <br/> Subsequent visit - On same date every month next month onwards ||||
+|Addiction Followup|Ist Visit - Immediately after vulnerability identified <br/> Subsequent visit - On same date every month next month onwards until the vulnerability is cured||Schedule Next followup visit as per schedule||
+|Severe Malnutrition Followup|Ist Visit - Immediately after vulnerability identified <br/> Subsequent visit - On same date every month next month onwards until the vulnerability is cured||Schedule Next followup visit as per schedule||
+|Moderate Anemia Followup|Ist Visit - Immediately after vulnerability identified <br/> Subsequent visit - On same date every month next month onwards until the vulnerability is cured||Schedule Next followup visit as per schedule||
+|Severe Anemia Followup|Ist Visit - Immediately after vulnerability identified <br/> Subsequent visit - On same date every month next month onwards until the vulnerability is cured||Schedule Next followup visit as per schedule||
+|Menstrual Disorder Followup|Ist Visit - Immediately after vulnerability identified <br/> Subsequent visit - On same date every month next month onwards until the vulnerability is cured||Schedule Next followup visit as per schedule||
+|Chronic Sickness Followup|Ist Visit - Immediately after vulnerability identified <br/> Subsequent visit - On same date every month next month onwards until the vulnerability is cured.||Schedule Next followup visit as per schedule||
+|Sickle cell Followup|Ist Visit - Immediately after vulnerability identified <br/> Subsequent visit - On same date every month next month onwards ||Schedule Next followup visit as per schedule||
