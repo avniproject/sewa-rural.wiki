@@ -155,6 +155,7 @@ All Female|(Number of Females who are enrolled in the program in selected date r
 
 Start Date and End Date: If the start date and end date is selected, it will show the Adolescent that are in 
 the Program for the given period and the number of Adolescents that are exited in the selected time period.
+If start date is not given we are considering it to be '1900-01-01'. If end date is not given we are considering it to be today.
 
 ## 4. School dropout followup and readmission
 
