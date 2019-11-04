@@ -52,13 +52,11 @@
 
 **26.** [Counselling Services](https://github.com/OpenCHS/sewa-rural/wiki#counselling-services)
 
-**27.** [Iron Tablets](https://github.com/OpenCHS/sewa-rural/wiki#iron-tablets)
+**27.** [Prevalence of Sickle Cell Anemia](https://github.com/OpenCHS/sewa-rural/wiki#prevalence-of-sickle-cell-anemia)
 
-**28.** [Prevalence of Sickle Cell Anemia](https://github.com/OpenCHS/sewa-rural/wiki#prevalence-of-sickle-cell-anemia)
+**28.** [Prevalence of Substance misuse](https://github.com/OpenCHS/sewa-rural/wiki#prevalence-of-substance-misuse)
 
-**29.** [Prevalence of Substance misuse](https://github.com/OpenCHS/sewa-rural/wiki#prevalence-of-substance-misuse)
-
-**30.** [Status of service delivery](https://github.com/OpenCHS/sewa-rural/wiki#status-of-service-delivery-1)
+**29.** [Status of service delivery](https://github.com/OpenCHS/sewa-rural/wiki#status-of-service-delivery-1)
 
 ## 1. School Going Children
 
@@ -377,10 +375,10 @@ Area: Area of Individual (This is a text search option)
 |Row|Description|
 |:--------|-----|
 |Severely Malnourished||
-|||
-|||
-|||
-|||
+|Malnourished||
+|Normal||
+|Overweight||
+|Obese||
 
 **Filters:**
 
@@ -394,127 +392,250 @@ Start Date and End Date: This filter applies on Enrolment date (Enrolment start 
 
 *Columns (along with logic for columns except the basic ones):**
 
+|Row|Description|
+|:--------|-----|
+|Adolescent who discontinued Education||
+|Not interested in studies||
+|Poor Economic Condition||
+|Domestic Work||
+|Migration||
+|Marriage||
+|No School in village||
+|Study Completed||
+|Other Reason||
+
 **Filters:**
+
+No filters.
 
 ## 14. Signs of RTI and early pregnancy
 
 **Criteria / Logic for data:**
 
-**Title of Report in Metabase:** 
+**Title of Report in Metabase:** [Sign of RTI and early pregnancy](https://reporting.openchs.org/question/526)
 
 **Columns (along with logic for columns except the basic ones):**
 
+|Row|Description|
+|:--------|-----|
+|Sexually Active||
+|Multiple Partner||
+|Unprotected Sex||
+|Burning Micturition ||
+|Ulcer over Genetalia ||
+|Abnormal discharge from vagina/penis||
+
 **Filters:**
+
+Start date and End Date:
 
 ## 15. Socio-demographic - Age
 
 **Criteria / Logic for data:**
 
-**Title of Report in Metabase:** 
+**Title of Report in Metabase:** [Socio-demographic - Age](https://reporting.openchs.org/question/530)
 
 **Columns (along with logic for columns except the basic ones):**
 
+|Row|Description|
+|:--------|-----|
+|Age 10-14||
+|Age 15-19||
+
 **Filters:**
 
-## 16. Socio-demographic-Caste
+Start Date and End Date:
+
+## 16. Socio demographic-Caste
 
 **Criteria / Logic for data:**
 
-**Title of Report in Metabase:** 
+**Title of Report in Metabase:**  [Socio demographic-Caste](https://reporting.openchs.org/question/531)
 
 **Columns (along with logic for columns except the basic ones):**
 
+|Row|Description|
+|:--------|-----|
+|Caste ST||
+|Caste SC||
+|Caste OBC||
+|Caste General||
+
 **Filters:**
 
-## 17. Socio-demographic-Ration Card
+Start date and End Date
+
+## 17. Socio demographic-Ration Card
 
 **Criteria / Logic for data:**
 
-**Title of Report in Metabase:** 
+**Title of Report in Metabase:** [Socio demographic-Ration Card](https://reporting.openchs.org/question/532)
 
 **Columns (along with logic for columns except the basic ones):**
 
+|Row|Description|
+|:--------|-----|
+|APL||
+|BPL||
+|Antyodaya||
+|No||
+
 **Filters:**
 
-## 18. Socio-demographic-Religion
+Start Date and End Date:
+
+## 18. Socio demographic-Religion
 
 **Criteria / Logic for data:**
 
-**Title of Report in Metabase:** 
+**Title of Report in Metabase:** [Socio demographic-Religion](https://reporting.openchs.org/question/533)
 
 **Columns (along with logic for columns except the basic ones):**
 
+|Row|Description|
+|:--------|-----|
+|Christian||
+|Hindu||
+|Jain||
+|Muslim||
+|Other||
+|Sikh||
+
 **Filters:**
 
-## 19. Socio-demographic- Standards 8,9,10
+Start Date and End Date:
+
+## 19. Socio demographic- Standards 8,9,10
 
 **Criteria / Logic for data:**
 
-**Title of Report in Metabase:** 
+**Title of Report in Metabase:** [Socio demographic- Standards 8,9,10](https://reporting.openchs.org/question/527)
 
 **Columns (along with logic for columns except the basic ones):**
 
+|Row|Description|
+|:--------|-----|
+|8||
+|9||
+|10||
+
 **Filters:**
+
+Start Date and End Date:
 
 ## 20. Standard completed before dropping out of school
 
 **Criteria / Logic for data:**
 
-**Title of Report in Metabase:** 
+**Title of Report in Metabase:** [Standard completed before dropping out of school](https://reporting.openchs.org/question/528)
 
 **Columns (along with logic for columns except the basic ones):**
 
+|Row|Description|
+|:--------|-----|
+|<7||
+|7||
+|8||
+|9||
+|10||
+|11||
+|12||
+
 **Filters:**
+
+Start Date and End Date:
 
 ## 21. Status of parents and stay
 
 **Criteria / Logic for data:**
 
-**Title of Report in Metabase:** 
+**Title of Report in Metabase:** [Status of parents and Stay](https://reporting.openchs.org/question/529)
 
 **Columns (along with logic for columns except the basic ones):**
 
+|Row|Description|
+|:--------|-----|
+|Either only mother or father alive||
+|Both parents expired||
+|Stayinh with Parents||
+|Staying in Hostel||
+|Staying with Relatives||
+
 **Filters:**
+
+Start date and End Date:
 
 ## 22. IFA distribution & Consumption (MildAnemia)
 
 **Criteria / Logic for data:**
 
-**Title of Report in Metabase:** 
+**Title of Report in Metabase:** [IFA distribution & Consumption (MildAnemia)](https://reporting.openchs.org/question/489)
 
 **Columns (along with logic for columns except the basic ones):**
 
+|Row|Description|
+|:--------|-----|
+|Received||
+|Consumed||
+|Albendazole Tablets Received||
+
 **Filters:**
+
+No Filters.
 
 ## 23. IFA distribution & Consumption (ModerateAnemia)
 
 **Criteria / Logic for data:**
 
-**Title of Report in Metabase:** 
+**Title of Report in Metabase:** [IFA distribution & Consumption (ModerateAnemia)](https://reporting.openchs.org/question/488)
 
 **Columns (along with logic for columns except the basic ones):**
 
+|Row|Description|
+|:--------|-----|
+|Received||
+|Consumed||
+|Albendazole Tablets Received||
+
 **Filters:**
+
+No filters.
 
 ## 24. IFA distribution & Consumption (NormalAnemia)
 
 **Criteria / Logic for data:**
 
-**Title of Report in Metabase:** 
+**Title of Report in Metabase:** [IFA distribution & Consumption (NormalAnemia)](https://reporting.openchs.org/question/487)
 
 **Columns (along with logic for columns except the basic ones):**
 
+|Row|Description|
+|:--------|-----|
+|Received||
+|Consumed||
+|Albendazole Tablets Received||
+
 **Filters:**
+
+No Filter.
 
 ## 25. IFA distribution & Consumption (SevereAnemia)
 
 **Criteria / Logic for data:**
 
-**Title of Report in Metabase:** 
+**Title of Report in Metabase:** [IFA distribution & Consumption (SevereAnemia)](https://reporting.openchs.org/question/486)
 
 **Columns (along with logic for columns except the basic ones):**
 
+|Row|Description|
+|:--------|-----|
+|Received||
+|Consumed||
+|Albendazole Tablets Received||
+
 **Filters:**
+
+No Filter.
 
 ## 26. Counselling Services
 
@@ -526,8 +647,14 @@ Start Date and End Date: This filter applies on Enrolment date (Enrolment start 
 
 |Column|Description|
 |------|-----------|
-|Vulnerabilities||
-|Number of Adolescents counselled for||
+|Sickle cell disease||
+|Severe Anemia||
+|Moderate Anemia||
+|Menstrual absenteeism||
+|School Dropout||
+|Addiction (Self)||
+|Severe Malnutrition||
+|Chronic Sickness||
 
 **Filters:**
 
@@ -535,22 +662,7 @@ Start date and End date:
 
 Area:
 
-## 27. Iron Tablets
-
-**Criteria / Logic for data:**
-
-**Title of Report in Metabase:** [Iron Tablets](https://reporting.openchs.org/question/465)
-
-**Columns (along with logic for columns except the basic ones):**
-
-|Column|Description|
-|------|-----------|
-|||
-|||
-
-**Filters:**
-
-## 28. Prevalence of Sickle Cell Anemia
+## 27. Prevalence of Sickle Cell Anemia
 
 **Criteria / Logic for data:**
 
@@ -560,13 +672,20 @@ Area:
 
 |Column|Description|
 |------|-----------|
-|||
-|||
+|Test Done||
+|Negative||
+|Trait||
+|Disease||
+|Counselling Done||
+|Referred||
 
 **Filters:**
 
+Start date and End Date:
 
-## 29. Prevalence of Substance Misuse
+Area:
+
+## 28. Prevalence of Substance Misuse
 
 **Criteria / Logic for data:**
 
@@ -574,14 +693,20 @@ Area:
 
 **Columns (along with logic for columns except the basic ones):**
 
-|Column|Description|
+|Row|Description|
 |------|-----------|
-|||
-|||
+|Adolescents Addicted to Tobacco||
+|Adolescents Addicted to Alcohol||
+|Adolescents quited Tobacco||
+|Adolescents quited Alcohol||
 
 **Filters:**
 
-## 30. Status of service delivery
+Start Date and End Date:
+
+Area:
+
+## 29. Status of service delivery
 
 **Criteria / Logic for data:**
 
