@@ -353,12 +353,12 @@ This report shows the various anaemia status of kids.
 
 |Row|Description|
 |:--------|-----|
-|<7||
-|7.1-10.0||
-|10.1-11.9||
-|12||
-|12.1-13.0||
-|>13||
+|<7|Number of Adolescent with HB <7 recorded in the last visit|
+|7.1-10.0|Number of Adolescent with HB 7.1-10.0 recorded in the last visit|
+|10.1-11.9|Number of Adolescent with HB 10.1-11.9 recorded in the last visit|
+|12|Number of Adolescent with HB 12 recorded in the last visit|
+|12.1-13.0|Number of Adolescent with HB 12.1-13.0 recorded in the last visit|
+|>13|Number of Adolescent with HB >13 recorded in the last visit|
 
 **Filters:**
 
@@ -370,17 +370,19 @@ Area: Area of Individual (This is a text search option)
 
 **Criteria / Logic for data:**
 
+This report shows the various Malnutrition status of kids.
+
 **Title of Report in Metabase:** [Prevalence of Malnutrition](https://reporting.openchs.org/question/491)
 
 **Columns (along with logic for columns except for the basic ones):**
 
 |Row|Description|
 |:--------|-----|
-|Severely Malnourished||
-|Malnourished||
-|Normal||
-|Overweight||
-|Obese||
+|Severely Malnourished|Number of Adolescent with Severely Malnourished recorded in the last visit|
+|Malnourished|Number of Adolescent with Malnourished recorded in the last visit|
+|Normal|Number of Adolescent with Normal Nutrition recorded in the last visit|
+|Overweight|Number of Adolescent recorded Overweight in the last visit|
+|Obese|Number of Adolescent recorded Obese in the last visit|
 
 **Filters:**
 
@@ -390,21 +392,23 @@ Start Date and End Date: This filter applies on Enrolment date (Enrolment start 
 
 **Criteria / Logic for data:**
 
+This report shows the number of Adolescents who left school for various reasons. 
+
 **Title of Report in Metabase:**  [Reasons for School dropout](https://reporting.openchs.org/question/493)
 
 *Columns (along with logic for columns except the basic ones):**
 
 |Row|Description|
 |:--------|-----|
-|Adolescent who discontinued Education||
-|Not interested in studies||
-|Poor Economic Condition||
-|Domestic Work||
-|Migration||
-|Marriage||
-|No School in village||
-|Study Completed||
-|Other Reason||
+|Adolescent who discontinued Education|Number of Adolescent who discontinued their education|
+|Not interested in studies|Number of Adolescents who left the school because they were not interested in studies|
+|Poor Economic Condition|Number of Adolescents who left the school because they were from poor economic condition|
+|Domestic Work|Number of Adolescents who left the school because they were involved in domestic woek|
+|Migration|Number of Adolescent who left the school because they migrated to different location|
+|Marriage|Number of Adolescent who left the school because they got married|
+|No School in village|Number of Adolescents who left the school because there were no schools in village|
+|Study Completed|Number of Adolescent who left the school because they completed not their study|
+|Other Reason|Number of Adolescents who left the school because of other than the above reasons|
 
 **Filters:**
 
@@ -414,26 +418,30 @@ No filters.
 
 **Criteria / Logic for data:**
 
+this report shows the adolescents have any kind of sexual problem or vulnerable for any sexual problem. 
+
 **Title of Report in Metabase:** [Sign of RTI and early pregnancy](https://reporting.openchs.org/question/526)
 
 **Columns (along with logic for columns except the basic ones):**
 
 |Row|Description|
 |:--------|-----|
-|Sexually Active||
-|Multiple Partner||
-|Unprotected Sex||
-|Burning Micturition ||
-|Ulcer over Genetalia ||
-|Abnormal discharge from vagina/penis||
+|Sexually Active|Number of Adolescents who are sexually active|
+|Multiple Partner|Number of Adolescents who are sexually active with multiple partners|
+|Unprotected Sex|Number of Adolescents who are having unprotected sex|
+|Burning Micturition |Number of Adolescents who are having burning mucation|
+|Ulcer over Genetalia |Number of Adolescents who have ulcer over Genetalia|
+|Abnormal discharge from vagina/penis|Number of Adolescents who are having abnormal discharge from vagina/penis|
 
 **Filters:**
 
-Start date and End Date:
+Start date and End Date: The filter is on the Enrolment Date. (It filters the data between the selected enrolment dates)
 
 ## 15. Socio-demographic - Age
 
 **Criteria / Logic for data:**
+
+
 
 **Title of Report in Metabase:** [Socio-demographic - Age](https://reporting.openchs.org/question/530)
 
@@ -446,7 +454,7 @@ Start date and End Date:
 
 **Filters:**
 
-Start Date and End Date:
+Start Date and End Date: The filter is on the Enrolment Date. (It filters the data between the selected enrolment dates) 
 
 ## 16. Socio demographic-Caste
 
@@ -465,7 +473,7 @@ Start Date and End Date:
 
 **Filters:**
 
-Start date and End Date
+Start date and End Date: The filter is on the Enrolment Date. (It filters the data between the selected enrolment dates)
 
 ## 17. Socio demographic-Ration Card
 
@@ -484,7 +492,7 @@ Start date and End Date
 
 **Filters:**
 
-Start Date and End Date:
+Start Date and End Date: The filter is on the Enrolment Date. (It filters the data between the selected enrolment dates)
 
 ## 18. Socio demographic-Religion
 
@@ -505,7 +513,7 @@ Start Date and End Date:
 
 **Filters:**
 
-Start Date and End Date:
+Start Date and End Date: The filter is on the Enrolment Date. (It filters the data between the selected enrolment dates)
 
 ## 19. Socio demographic- Standards 8,9,10
 
@@ -523,7 +531,7 @@ Start Date and End Date:
 
 **Filters:**
 
-Start Date and End Date:
+Start Date and End Date: The filter is on the Enrolment Date. (It filters the data between the selected enrolment dates)
 
 ## 20. Standard completed before dropping out of school
 
@@ -545,7 +553,7 @@ Start Date and End Date:
 
 **Filters:**
 
-Start Date and End Date:
+Start Date and End Date: The filter is on the Enrolment Date. (It filters the data between the selected enrolment dates)
 
 ## 21. Status of parents and stay
 
@@ -565,7 +573,7 @@ Start Date and End Date:
 
 **Filters:**
 
-Start date and End Date:
+Start date and End Date: The filter is on the Enrolment Date. (It filters the data between the selected enrolment dates)
 
 ## 22. IFA distribution & Consumption (MildAnemia)
 
@@ -660,7 +668,7 @@ No Filter.
 
 **Filters:**
 
-Start date and End date:
+Start date and End date: The filter is on the Enrolment Date. (It filters the data between the selected enrolment dates)
 
 Area:
 
@@ -683,9 +691,9 @@ Area:
 
 **Filters:**
 
-Start date and End Date:
+Start date and End Date: The filter is on the Enrolment Date. (It filters the data between the selected enrolment dates)
 
-Area:
+Area: User can select the area and the data will be shown only for those areas.
 
 ## 28. Prevalence of Substance Misuse
 
@@ -704,9 +712,9 @@ Area:
 
 **Filters:**
 
-Start Date and End Date:
+Start Date and End Date: The filter is on the Enrolment Date. (It filters the data between the selected enrolment dates)
 
-Area:
+Area: User can select the area and the data will be shown only for those areas.
 
 ## 29. Status of service delivery
 
@@ -731,4 +739,4 @@ Area:
 |Total Adolescents Started Going to School Again||
 
 **Filters:**
-Start Date and End Date: 
+Start Date and End Date: The filter is on the Enrolment Date. (It filters the data between the selected enrolment dates)
