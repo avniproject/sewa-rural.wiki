@@ -345,6 +345,8 @@ Start Date and End Date: This filter applies on Enrolment date (Enrolment start 
 
 **Criteria / Logic for data:**
 
+This report shows the various anaemia status of kids.
+
 **Title of Report in Metabase:** [Prevalence of Anemia](https://reporting.openchs.org/question/490)
 
 **Columns (along with logic for columns except for the basic ones):**
