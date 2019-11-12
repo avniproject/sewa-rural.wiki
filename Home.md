@@ -730,13 +730,11 @@ Area: User can select the area and the data will be shown only for those areas.
 |:---|:---|
 |Total Adolescents Registered|Total Registered Adolescents in the system that are non-voided. The numbers will be calculated based on the column Male/Female/All Adolescent/School Male/Boarding Male/Village Male/Village Female/School Female/Boarding Female etc.|
 |Total Adolescents Enrolled|Total Number of non-voided Adolescents currently enrolled in the system. The numbers will be calculated based on the column Male/Female/All Adolescent/School Male/Boarding Male/Village Male/Village Female/School Female/Boarding Female etc.|
-|Total Adolescents With Problems||
-|Total Adolescents Referred||
-|Total Adolescents needed Counselling||
-|Total Adolescents Counselled||
-|Total Adolescents Dropped Out||
-|Total Adolescents With a Dropout Home Visit||
-|Total Adolescents Started Going to School Again||
+|Total Adolescents With Problems|Total number of Adolescent currently enrolled in the system and have any kind of Vulnerability. For eg: Menstrual Disorder, Chronic Disease etc. The numbers will be calculated based on the column Male/Female/All Adolescent/School Male/Boarding Male/Village Male/Village Female/School Female/Boarding Female etc.|
+|Total Adolescents Referred|Total number of Adolescent currently enrolled in the system and got referred through the system. i.e. the Question- Referral Done is answered as YES. The numbers will be calculated based on the column Male/Female/All Adolescent/School Male/Boarding Male/Village Male/Village Female/School Female/Boarding Female etc.|
+|Total Adolescents Dropped Out|Total number of Adolescent currently enrolled in the system and Dropped Out of school. It takes the data from the latest visit (Annnua or Quarterly Visit). The numbers will be calculated based on the column Male/Female/All Adolescent/School Male/Boarding Male/Village Male/Village Female/School Female/Boarding Female etc.|
+|Total Adolescents With a Dropout Home Visit|Total number of Adolescent currently enrolled in the system and Dropped Out of school and for these kids Home Visit for dropout is done. The numbers will be calculated based on the column Male/Female/All Adolescent/School Male/Boarding Male/Village Male/Village Female/School Female/Boarding Female etc.|
+|Total Adolescents Started Going to School Again|Total number of Adolescent currently enrolled in the system and Dropped Out of school and again started going to school after the intervention. The numbers will be calculated based on the column Male/Female/All Adolescent/School Male/Boarding Male/Village Male/Village Female/School Female/Boarding Female etc.|
 
 **Filters:**
 Start Date and End Date: The filter is on the Enrolment Date. (It filters the data between the selected enrolment dates)
