@@ -651,9 +651,11 @@ No Filter.
 
 **Criteria / Logic for data:**
 
+This report counts the number of Adolescents with various Vulnerability who got counselled for vulnerability. The answer to Question - Counselling Done is YES.
+
 **Title of Report in Metabase:** [Counselling Services](https://reporting.openchs.org/question/524)
 
-**Columns (along with logic for columns except the basic ones):**
+**Columns (along with logic for columns except for the basic ones):**
 
 |Column|Description|
 |------|-----------|
