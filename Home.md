@@ -579,73 +579,82 @@ Start date and End Date: The filter is on the Enrolment Date. (It filters the da
 
 **Criteria / Logic for data:**
 
+In this report, we are showing the Number of Adolescents who have mild Anemia and received the IFA Vs How many of them are consuming the IFA. The numbers include Adolescents who have mild Anemia (HB >=10.1 or <=11.9).
+
 **Title of Report in Metabase:** [IFA distribution & Consumption (MildAnemia)](https://reporting.openchs.org/question/489)
 
-**Columns (along with logic for columns except the basic ones):**
+**Columns (along with logic for columns except for the basic ones):**
 
 |Row|Indicator|Percentage|
 |:--------|-----|--------|
-|Received||(Total Adolescent with Mild Anemia Received the IFA/Total non-exited Adolescent Enrolled in the program)*100|
-|Consumed|||
-|Albendazole Tablets Received|||
+|Adolescents who Received IFA|Total Adolescents who have mild Anemia and received the IFA that are enrolled between the selected time range. The numbers from School, Village and Boarding|(Total Adolescent with Mild Anemia Received the IFA/Total non-exited Adolescent Enrolled in the program)*100|
+|Adolescents who Consumed IFA|Total Adolescents who have mild Anemia and consumed the IFA out of the total number who have received the IFA. The numbers from School, Village and Boarding|(Total Adolescent with Mild Anemia consumed the IFA/Total Adolescents received the IFA)*100|
+|Albendazole Tablets Received|Total Number of Adolescents who have mild Anemia and received the Albendazole tablets that are enrolled between the selected time range|(Total Adolescents who have mild Anemia and Received the Albendazole/Total non-exited Adolescent Enrolled in the program)*100|
 
 **Filters:**
 
-No Filters.
+Start Date and End Date: This is applied to the Enrolment date of Adolescent in the program.
+
 
 ## 23. IFA distribution & Consumption (ModerateAnemia)
 
 **Criteria / Logic for data:**
 
+In this report, we are showing the Number of Adolescents who have moderate Anemia and received the IFA Vs How many of them are consuming the IFA. The numbers include Adolescents who have moderate Anemia (HB >=7.1 OR <=10).
+
 **Title of Report in Metabase:** [IFA distribution & Consumption (ModerateAnemia)](https://reporting.openchs.org/question/488)
 
 **Columns (along with logic for columns except the basic ones):**
 
-|Row|Description|
-|:--------|-----|
-|Received||
-|Consumed||
-|Albendazole Tablets Received||
+|Row|Description|Percentage Logic|
+|:--------|-----|---------|
+|Adolescents who Received IFA|Total Adolescents who have moderate Anemia and received the IFA that are enrolled between the selected time range. The numbers from School, Village and Boarding|(Total Adolescent with moderate Anemia Received the IFA/Total non-exited Adolescent Enrolled in the program)*100|
+|Adolescents who Consumed IFA|Total Adolescents who have moderate Anemia and consumed the IFA out of the total number who have received the IFA. The numbers from School, Village and Boarding.|(Total Adolescent with moderate Anemia consumed the IFA/Total Adolescents received the IFA)*100|
+|Albendazole Tablets Received|Total Number of Adolescents who have moderate Anemia and received the Albendazole tablets that are enrolled between the selected time range|(Total Adolescents who have moderate Anemia and Received the Albendazole/Total non-exited Adolescents Enrolled in the program)*100|
 
 **Filters:**
 
-No filters.
+Start Date and End Date: This is applied to the Enrolment date of Adolescent in the program.
 
 ## 24. IFA distribution & Consumption (NormalAnemia)
 
 **Criteria / Logic for data:**
 
+In this report, we are showing the Number of Adolescents who have Normal HB and received the IFA Vs How many of them are consuming the IFA. The numbers include Adolescents who have Normal HB (HB >=12).
+
 **Title of Report in Metabase:** [IFA distribution & Consumption (NormalAnemia)](https://reporting.openchs.org/question/487)
 
 **Columns (along with logic for columns except the basic ones):**
 
-|Row|Description|
-|:--------|-----|
-|Received||
-|Consumed||
-|Albendazole Tablets Received||
+|Row|Indicator|Percentage|
+|:--------|-----|--------|
+|Adolescents who Received IFA|Total Adolescents who have Normal HB and received the IFA that are enrolled between the selected time range. The numbers from School, Village and Boarding|(Total Adolescent with Normal HB Received the IFA/Total non-exited Adolescent Enrolled in the program)*100|
+|Adolescents who Consumed IFA|Total Adolescents who have Normal HB and consumed the IFA out of the total number who have received the IFA. The numbers from School, Village and Boarding|(Total Adolescent with Normal HB consumed the IFA/Total Adolescents received the IFA)*100|
+|Albendazole Tablets Received|Total Number of Adolescents who have Normal HB and received the Albendazole tablets that are enrolled between the selected time range|(Total Adolescents who have Normal HB and Received the Albendazole/Total non-exited Adolescent Enrolled in the program)*100|
 
 **Filters:**
 
-No Filter.
+Start Date and End Date: This is applied to the Enrolment date of Adolescent in the program.
 
 ## 25. IFA distribution & Consumption (SevereAnemia)
 
 **Criteria / Logic for data:**
 
+In this report, we are showing the Number of Adolescents who have Severe Anemia and received the IFA Vs How many of them are consuming the IFA. The numbers include Adolescents who have Severe Anemia(HB <=7).
+
 **Title of Report in Metabase:** [IFA distribution & Consumption (SevereAnemia)](https://reporting.openchs.org/question/486)
 
 **Columns (along with logic for columns except the basic ones):**
 
-|Row|Description|
-|:--------|-----|
-|Received||
-|Consumed||
-|Albendazole Tablets Received||
+|Row|Indicator|Percentage|
+|:--------|-----|--------|
+|Adolescents who Received IFA|Total Adolescents who have Severe Anemia and received the IFA that are enrolled between the selected time range. The numbers from School, Village and Boarding|(Total Adolescent with Severe Anemia Received the IFA/Total non-exited Adolescent Enrolled in the program)*100|
+|Adolescents who Consumed IFA|Total Adolescents who have Severe Anemia and consumed the IFA out of the total number who have received the IFA. The numbers from School, Village and Boarding|(Total Adolescent with Severe Anemia consumed the IFA/Total Adolescents received the IFA)*100|
+|Albendazole Tablets Received|Total Number of Adolescents who have Severe Anemia and received the Albendazole tablets that are enrolled between the selected time range|(Total Adolescents who have Severe Anemia and Received the Albendazole/Total non-exited Adolescent Enrolled in the program)*100|
 
 **Filters:**
 
-No Filter.
+Start Date and End Date: This is applied to the Enrolment date of Adolescent in the program.
 
 ## 26. Counselling Services
 
