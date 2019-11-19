@@ -595,6 +595,8 @@ In this report, we are showing the Number of Adolescents who have mild Anemia an
 
 Start Date and End Date: This is applied to the Enrolment date of Adolescent in the program.
 
+**NOTE:** If any filter is not applied, it will show all the numbers and per current date.
+
 
 ## 23. IFA distribution & Consumption (ModerateAnemia)
 
@@ -615,6 +617,7 @@ In this report, we are showing the Number of Adolescents who have moderate Anemi
 **Filters:**
 
 Start Date and End Date: This is applied to the Enrolment date of Adolescent in the program.
+**NOTE:** If any filter is not applied, it will show all the numbers and per current date.
 
 ## 24. IFA distribution & Consumption (NormalAnemia)
 
@@ -624,7 +627,7 @@ In this report, we are showing the Number of Adolescents who have Normal HB and 
 
 **Title of Report in Metabase:** [IFA distribution & Consumption (NormalAnemia)](https://reporting.openchs.org/question/487)
 
-**Columns (along with logic for columns except the basic ones):**
+**Columns (along with logic for columns except for the basic ones):**
 
 |Row|Indicator|Percentage|
 |:--------|-----|--------|
@@ -636,6 +639,8 @@ In this report, we are showing the Number of Adolescents who have Normal HB and 
 
 Start Date and End Date: This is applied to the Enrolment date of Adolescent in the program.
 
+**NOTE:** If any filter is not applied, it will show all the numbers and per current date.
+
 ## 25. IFA distribution & Consumption (SevereAnemia)
 
 **Criteria / Logic for data:**
@@ -644,7 +649,7 @@ In this report, we are showing the Number of Adolescents who have Severe Anemia 
 
 **Title of Report in Metabase:** [IFA distribution & Consumption (SevereAnemia)](https://reporting.openchs.org/question/486)
 
-**Columns (along with logic for columns except the basic ones):**
+**Columns (along with logic for columns except for the basic ones):**
 
 |Row|Indicator|Percentage|
 |:--------|-----|--------|
@@ -655,6 +660,8 @@ In this report, we are showing the Number of Adolescents who have Severe Anemia 
 **Filters:**
 
 Start Date and End Date: This is applied to the Enrolment date of Adolescent in the program.
+
+**NOTE:** If any filter is not applied, it will show all the numbers and per current date.
 
 ## 26. Counselling Services
 
