@@ -583,11 +583,11 @@ Start date and End Date: The filter is on the Enrolment Date. (It filters the da
 
 **Columns (along with logic for columns except the basic ones):**
 
-|Row|Description|
-|:--------|-----|
-|Received||
-|Consumed||
-|Albendazole Tablets Received||
+|Row|Indicator|Percentage|
+|:--------|-----|--------|
+|Received||(Total Adolescent with Mild Anemia Received the IFA/Total non-exited Adolescent Enrolled in the program)*100|
+|Consumed|||
+|Albendazole Tablets Received|||
 
 **Filters:**
 
