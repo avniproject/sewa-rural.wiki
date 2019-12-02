@@ -17,3 +17,6 @@ Visit schedule works as follow:
 
 ##### Important Points - 
 - For scheduling of any followup or a regular visit, logic takes the scheduled date of previous date not encounter date.
+#### For example - A visit is scheduled on 11-July-2019. and the next visit needs to be scheduled after 1 month.
+- If the user misses this visit, User should cancel the visit on 11-July-2019 and this cancellation will schedule a new visit on 11-Aug-2019. 
+- If User did not cancel this visit and this visit was done on 12-September-2019. The next visit will be scheduled on 11-Aug-2019. User needs to cancel the August visit and the cancellation will schedule a visit on 11-Sep-2019. Again cancel that visit and a new visit will be scheduled on 11-Oct-2019. Now, user can do the encounter in October 2019.
