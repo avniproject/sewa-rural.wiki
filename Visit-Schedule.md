@@ -14,3 +14,6 @@ Visit schedule works as follow:
 |Menstrual Disorder Followup|Ist Visit - Immediately after vulnerability identified <br/> Subsequent visit - On same date every month next month onwards until the vulnerability is cured|15 Days|Schedule Next followup visit as per schedule|Nothing|
 |Chronic Sickness Followup|Ist Visit - Immediately after vulnerability identified <br/> Subsequent visit - On same date every month next month onwards until the vulnerability is cured.|15 Days|Schedule Next followup visit as per schedule|Nothing|
 |Sickle cell Followup|Ist Visit - Immediately after vulnerability identified <br/> Subsequent visit - On same date every month next month onwards |15 Days|Schedule Next followup visit as per schedule|Nothing|
+
+##### Important Points - 
+- For scheduling of any followup or a regular visit, logic takes the scheduled date of previous date not encounter date.
