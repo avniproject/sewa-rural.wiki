@@ -334,8 +334,8 @@ This report provides the number of adolescent following various menstrual hygien
 |Sanitary Pad|Number of females using Sanitary Pads as of now (if Start and end date are not selected) or Number of females using the Sanitary Pads that are enrolled in the given time period (if Start and end date are selected). The numbers from School, Village and Boarding|Number of females using Sanitary Pads/Total female with menstrual started*100|
 |Falalin|Number of females using Falalin as of now (if Start and end date are not selected) or Number of females using the Falalin that are enrolled in the given time period (if Start and end date are selected). The numbers from School, Village and Boarding|Number of females using Falalin/Total female with menstrual started*100|
 |Kit Pad|Number of females using Kit Pads as of now (if Start and end date are not selected) or Number of females using the Kit Pads that are enrolled in the given time period (if Start and end date are selected). The numbers from School, Village and Boarding|Number of females using Kit Pads/Total female with menstrual started*100|
-|MHM Kit Provided?|||
-|MHM Kit Used|||
+|MHM Kit Provided?|Number of female Adolescents who received the MHM kit. The numbers from School, Village and Boarding|Number of females received MHM Kit/Total female enrolled in the system*100|
+|MHM Kit Used|Number of female Adolescents who are using MHM Kit out of who received the MHM kit and menstruation started. The numbers from School, Village and Boarding|Number of females using MHM Kit/Total female menstruating and received the kit*100|
 
 **Filters:**
 
