@@ -668,6 +668,7 @@ Start Date and End Date: This is applied to the Enrolment date of Adolescent in 
 **Criteria / Logic for data:**
 
 This report counts the number of Adolescents with various Vulnerability who got counselled for vulnerability. The answer to Question - Counselling Done is YES.
+If the date filter is applied, it will show only the cases that were enrolled in the program in the selected time range
 
 **Title of Report in Metabase:** [Counselling Services](https://reporting.openchs.org/question/524)
 
@@ -675,24 +676,27 @@ This report counts the number of Adolescents with various Vulnerability who got 
 
 |Column|Description|
 |------|-----------|
-|Sickle cell disease||
-|Severe Anemia||
-|Moderate Anemia||
-|Menstrual absenteeism||
-|School Dropout||
-|Addiction (Self)||
-|Severe Malnutrition||
-|Chronic Sickness||
+|Sickle cell disease|Number of Adolescents who have sickle cell disease and got the counselling regarding that.|
+|Severe Anemia|Number of Adolescents who have Severe Anemia and got the counselling regarding that.|
+|Moderate Anemia|Number of Adolescents who have Moderate Anemia and got the counselling regarding that.|
+|Menstrual absenteeism|Number of Adolescents with Menstrual absenteeism and got the counselling regarding that.|
+|School Dropout|Number of School dropout Adolescents who got the counselling regarding that.|
+|Addiction (Self)|Number of Adolescents some kind of Addiction (Tobacco/Alcohol) and got the counselling regarding that.|
+|Severe Malnutrition|Number of Adolescents who are severe malnutrition and got the counselling regarding that.|
+|Chronic Sickness|Number of Adolescents who have any kind of chronic sickness and got the counselling regarding that.|
 
 **Filters:**
 
-Start date and End date: The filter is on the Enrolment Date. (It filters the data between the selected enrolment dates)
+Enrolment Start date and Enrolment End date: The filter is on the Enrolment Date. (It filters the data between the selected enrolment dates)
 
-Area:
+Area: filter by area in the system
 
 ## 27. Prevalence of Sickle Cell Anemia
 
 **Criteria / Logic for data:**
+
+This report shows the number of Adolescents for them the Sickle test is done and the result of sickle cell test.
+If the date filter is applied, it will show the data of Adolescent who were enrolled in the selected time period. 
 
 **Title of Report in Metabase:** [Prevalence of Sickle Cell Anemia](https://reporting.openchs.org/question/525)
 
@@ -700,12 +704,12 @@ Area:
 
 |Column|Description|
 |------|-----------|
-|Test Done||
-|Negative||
-|Trait||
-|Disease||
-|Counselling Done||
-|Referred||
+|Test Done|For how many Adolescents Sickle cell test is done.|
+|Negative|How many Adolescents have Negative sickle cell|
+|Trait|How many Adolescents have sickle cell trait|
+|Disease|How many Adolescents have sickle cell disease|
+|Counselling Done|For how many Adolescents counselling is done for sickle cell disease|
+|Referred|How many adolescents are referred with sickle cell disease|
 
 **Filters:**
 
@@ -717,16 +721,18 @@ Area: User can select the area and the data will be shown only for those areas.
 
 **Criteria / Logic for data:**
 
+This report shows the number of Adolescents with any type of Addiction and how many have quitted addiction after they were enrolled in the system.
+
 **Title of Report in Metabase:** [Prevalence of Substance Misuse](https://reporting.openchs.org/question/497)
 
 **Columns (along with logic for columns except the basic ones):**
 
 |Row|Description|
 |------|-----------|
-|Adolescents Addicted to Tobacco||
-|Adolescents Addicted to Alcohol||
-|Adolescents quited Tobacco||
-|Adolescents quited Alcohol||
+|Adolescents Addicted to Tobacco|Number of Adolescents who are addicted to Tobacco|
+|Adolescents Addicted to Alcohol|Number of Adolescents who are addicted to Alcohol|
+|Adolescents quited Tobacco|Number of Adolescents who have quitted Tobacco|
+|Adolescents quited Alcohol|Number of Adolescents who have quitted Tobacco|
 
 **Filters:**
 
