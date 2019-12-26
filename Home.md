@@ -429,11 +429,11 @@ This report shows all the currently enrolled Adolescent(in the selected date ran
 
 |Row|Description|
 |:--------|-----|
-|Caste ST||
-|Caste SC||
-|Caste OBC||
-|Caste General||
-|Total||
+|Caste ST|Total Adolescents who belong to ST caste category that are enrolled between the selected time range. The numbers from School, Village and Boarding|
+|Caste SC|Total Adolescents who belong to SC caste category that are enrolled between the selected time range. The numbers from School, Village and Boarding|
+|Caste OBC|Total Adolescents who belong to OBC caste category that are enrolled between the selected time range. The numbers from School, Village and Boarding|
+|Caste General|Total Adolescents who belong to General caste category that are enrolled between the selected time range. The numbers from School, Village and Boarding|
+|Total|Total Adolescents Enrolled|
 
 **Filters:**
 
@@ -451,10 +451,12 @@ This report shows all the currently enrolled Adolescent(in the selected date ran
 
 |Row|Description|
 |:--------|-----|
-|APL||
-|BPL||
-|Antyodaya||
-|No||
+|APL|Total Adolescents having APL card that are enrolled between the selected time range. The numbers from School, Village and Boarding|
+|BPL|Total Adolescents having BPL card that are enrolled between the selected time range. The numbers from School, Village and Boarding|
+|Antyodaya|Total Adolescents having Antyodaya card that are enrolled between the selected time range. The numbers from School, Village and Boarding|
+|No|Total Adolescents having no ration card that are enrolled between the selected time range. The numbers from School, Village and Boarding|
+|Data not Available|Total Adolescents for them we do not have ration card info and were enrolled between the selected time range. The numbers from School, Village and Boarding|
+|Total|Total Enrolled Adolescents|
 
 **Filters:**
 
@@ -472,12 +474,12 @@ This report shows all the currently enrolled Adolescent(in the selected date ran
 
 |Row|Description|
 |:--------|-----|
-|Christian||
-|Hindu||
-|Jain||
-|Muslim||
-|Other||
-|Sikh||
+|Christian|Total Adolescents belong to the Christian religion that are enrolled between the selected time range. The numbers from School, Village and Boarding|
+|Hindu|Total Adolescents belong to Hindu Religion that are enrolled between the selected time range. The numbers from School, Village and Boarding|
+|Jain|Total Adolescents belong to Jain Religion that are enrolled between the selected time range. The numbers from School, Village and Boarding|
+|Muslim|Total Adolescents belong to Muslim Religion that are enrolled between the selected time range. The numbers from School, Village and Boarding|
+|Other|Total Adolescents belong to Other Religion that are enrolled between the selected time range. The numbers from School, Village and Boarding|
+|Sikh|Total Adolescents belong to Sikh Religion that are enrolled between the selected time range. The numbers from School, Village and Boarding|
 
 **Filters:**
 
@@ -488,19 +490,21 @@ Start Date and End Date: The filter is on the Enrolment Date. (It filters the da
 
 **Criteria / Logic for data:**
 
+This report shows the distribution, in which standard Adolescents left the school.
+
 **Title of Report in Metabase:** [Standard completed before dropping out of school](https://reporting.openchs.org/question/528)
 
 **Columns (along with logic for columns except the basic ones):**
 
 |Row|Description|
 |:--------|-----|
-|<7||
-|7||
-|8||
-|9||
-|10||
-|11||
-|12||
+|<7|Number of Adolescents left school before 7th standard. The numbers from School, Village and Boarding.|
+|7|Number of Adolescents left school in 7th standard. The numbers from School, Village and Boarding.|
+|8|Number of Adolescents left school in 8th standard. The numbers from School, Village and Boarding.|
+|9|Number of Adolescents left school in 9th standard. The numbers from School, Village and Boarding.|
+|10|Number of Adolescents left school in 10th standard. The numbers from School, Village and Boarding.|
+|11|Number of Adolescents left school in 11th standard. The numbers from School, Village and Boarding.|
+|12|Number of Adolescents left school in 12th standard. The numbers from School, Village and Boarding.|
 
 **Filters:**
 
@@ -510,17 +514,19 @@ Start Date and End Date: The filter is on the Enrolment Date. (It filters the da
 
 **Criteria / Logic for data:**
 
+This report shows how many Adolescents staying with parents, relatives or in the hostel.
+
 **Title of Report in Metabase:** [Status of parents and Stay](https://reporting.openchs.org/question/529)
 
 **Columns (along with logic for columns except the basic ones):**
 
 |Row|Description|
 |:--------|-----|
-|Either only mother or father alive||
-|Both parents expired||
-|Stayinh with Parents||
-|Staying in Hostel||
-|Staying with Relatives||
+|Either only mother or father alive|Number of Adolescents whose only one parent is alive. The numbers from School, Village and Boarding.|
+|Both parents expired|Number of Adolescents whose both the parents are dead. The numbers from School, Village and Boarding.|
+|Stayinh with Parents|Number of Adolescents who are staying with their parents. The numbers from School, Village and Boarding.|
+|Staying in Hostel|Number of Adolescents who are staying in the Hostel. The numbers from School, Village and Boarding.|
+|Staying with Relatives|Number of Adolescents who are staying with their relatives. The numbers from School, Village and Boarding.|
 
 **Filters:**
 
