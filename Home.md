@@ -400,7 +400,7 @@ Start date and End Date: The filter is on the Enrolment Date. (It filters the da
 
 **Criteria / Logic for data:**
 
-
+This report shows all the currently enrolled Adolescent(in the selected date range) in the different age range.
 
 **Title of Report in Metabase:** [Socio-demographic - Age](https://reporting.openchs.org/question/530)
 
@@ -408,8 +408,12 @@ Start date and End Date: The filter is on the Enrolment Date. (It filters the da
 
 |Row|Description|
 |:--------|-----|
-|Age 10-14||
-|Age 15-19||
+|Age Less than 10|Total Adolescents who are less than 10 years of age that are enrolled between the selected time range. The numbers from School, Village and Boarding|
+|Age from 10 to 13||
+|Age from 14 to 17||
+|Age from 18 to 21||
+|Age Above 21||
+|Total||
 
 **Filters:**
 
