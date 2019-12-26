@@ -1,7 +1,12 @@
 #### Purpose of these Reports:
 
+These reports are built to see the overall progress of Adolescents during the program. Each report is a report with the various indicators and line list attached to it.
+
+1. Prevalence of Anemia - This report shows how the HB of an Adolescent is changing from Baseline to end line of each year with the line list of Adolescents
 
 #### How the reports are calculated:
+
+
 
 **Notes** - 
 
@@ -16,3 +21,5 @@
 
 
 #### Criteria/Logic of the Report:
+
+#### Indicators: 
