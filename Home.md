@@ -4,59 +4,57 @@
 
 **2.** [Exit Reason](https://github.com/OpenCHS/sewa-rural/wiki/Home/wiki#exit-reason)
 
-**3.** [Enrolled vs Exited](https://github.com/OpenCHS/sewa-rural/wiki/Home/wiki#enrolled-vs-exited)
+**3.** [School dropout followup and readmission](https://github.com/OpenCHS/sewa-rural/wiki/Home/wiki#school-dropout-followup-and-readmission)
 
-**4.** [School dropout followup and readmission](https://github.com/OpenCHS/sewa-rural/wiki/Home/wiki#school-dropout-followup-and-readmission)
+**4.** [Chronic Sickness](https://github.com/OpenCHS/sewa-rural/wiki/Home/_wiki#chronic-sickness)
 
-**5.** [Chronic Sickness](https://github.com/OpenCHS/sewa-rural/wiki/Home/_wiki#chronic-sickness)
+**5.** [Attendance in each fixed visit](https://github.com/OpenCHS/sewa-rural/wiki/Home/_wiki#attendance-in-each-fixed-visit)
 
-**6.** [Attendance in each fixed visit](https://github.com/OpenCHS/sewa-rural/wiki/Home/_wiki#attendance-in-each-fixed-visit)
+**6.** [Vulnerability Visit](https://github.com/OpenCHS/sewa-rural/wiki#vulnerability-visit)
 
-**7.** [Vulnerability Visit](https://github.com/OpenCHS/sewa-rural/wiki#vulnerability-visit)
+**7.** [List of Locations](https://github.com/OpenCHS/sewa-rural/wiki#list-of-location)
 
-**8.** [List of Locations](https://github.com/OpenCHS/sewa-rural/wiki#list-of-location)
+**8.** [Menstrual Disorder](https://github.com/OpenCHS/sewa-rural/wiki#menstrual-disorder)
 
-**9.** [Menstrual Disorder](https://github.com/OpenCHS/sewa-rural/wiki#menstrual-disorder)
+**9.** [Menstrual Hygiene Practices](https://github.com/OpenCHS/sewa-rural/wiki#menstrual-hygiene-practices)
 
-**10.** [Menstrual Hygiene Practices](https://github.com/OpenCHS/sewa-rural/wiki#menstrual-hygiene-practices)
+**10.** [Prevalence of Anemia](https://github.com/OpenCHS/sewa-rural/wiki#prevalence-of-anemia)
 
-**11.** [Prevalence of Anemia](https://github.com/OpenCHS/sewa-rural/wiki#prevalence-of-anemia)
+**11.** [Prevalence of Malnutrition](https://github.com/OpenCHS/sewa-rural/wiki#prevalence-of-malnutrition)
 
-**12.** [Prevalence of Malnutrition](https://github.com/OpenCHS/sewa-rural/wiki#prevalence-of-malnutrition)
+**12.** [Reasons for school dropout](https://github.com/OpenCHS/sewa-rural/wiki#reasons-for-school-dropout)
 
-**13.** [Reasons for school dropout](https://github.com/OpenCHS/sewa-rural/wiki#reasons-for-school-dropout)
+**13.** [Signs of RTI and early pregnancy](https://github.com/OpenCHS/sewa-rural/wiki#signs-of-rti-and-early-pregnancy)
 
-**14.** [Signs of RTI and early pregnancy](https://github.com/OpenCHS/sewa-rural/wiki#signs-of-rti-and-early-pregnancy)
+**14.** [Socio-demographic - Age](https://github.com/OpenCHS/sewa-rural/wiki#socio-demographic---age)
 
-**15.** [Socio-demographic - Age](https://github.com/OpenCHS/sewa-rural/wiki#socio-demographic---age)
+**15.** [Socio-demographic-Caste](https://github.com/OpenCHS/sewa-rural/wiki#socio-demographic-caste)
 
-**16.** [Socio-demographic-Caste](https://github.com/OpenCHS/sewa-rural/wiki#socio-demographic-caste)
+**16.** [Socio-demographic-Ration Card](https://github.com/OpenCHS/sewa-rural/wiki#socio-demographic-ration-card)
 
-**17.** [Socio-demographic-Ration Card](https://github.com/OpenCHS/sewa-rural/wiki#socio-demographic-ration-card)
+**17.** [Socio-demographic-Religion](https://github.com/OpenCHS/sewa-rural/wiki#socio-demographic-religion)
 
-**18.** [Socio-demographic-Religion](https://github.com/OpenCHS/sewa-rural/wiki#socio-demographic-religion)
+**18.** [Socio-demographic- Standards 8,9,10](https://github.com/OpenCHS/sewa-rural/wiki#socio-demographic--standards-8910)
 
-**19.** [Socio-demographic- Standards 8,9,10](https://github.com/OpenCHS/sewa-rural/wiki#socio-demographic--standards-8910)
+**19.** [Standard completed before dropping out of school](https://github.com/OpenCHS/sewa-rural/wiki#standard-completed-before-dropping-out-of-school)
 
-**20.** [Standard completed before dropping out of school](https://github.com/OpenCHS/sewa-rural/wiki#standard-completed-before-dropping-out-of-school)
+**20.** [Status of parents and stay](https://github.com/OpenCHS/sewa-rural/wiki#status-of-parents-and-stay)
 
-**21.** [Status of parents and stay](https://github.com/OpenCHS/sewa-rural/wiki#status-of-parents-and-stay)
+**21.** [IFA distribution & Consumption (MildAnemia)](https://github.com/OpenCHS/sewa-rural/wiki#ifa-distribution--consumption-mildanemia)
 
-**22.** [IFA distribution & Consumption (MildAnemia)](https://github.com/OpenCHS/sewa-rural/wiki#ifa-distribution--consumption-mildanemia)
+**22.** [IFA distribution & Consumption (ModerateAnemia)](https://github.com/OpenCHS/sewa-rural/wiki#ifa-distribution--consumption-moderateanemia)
 
-**23.** [IFA distribution & Consumption (ModerateAnemia)](https://github.com/OpenCHS/sewa-rural/wiki#ifa-distribution--consumption-moderateanemia)
+**23.** [IFA distribution & Consumption (NormalAnemia)](https://github.com/OpenCHS/sewa-rural/wiki#ifa-distribution--consumption-normalanemia)
 
-**24.** [IFA distribution & Consumption (NormalAnemia)](https://github.com/OpenCHS/sewa-rural/wiki#ifa-distribution--consumption-normalanemia)
+**24.** [IFA distribution & Consumption (SevereAnemia)](https://github.com/OpenCHS/sewa-rural/wiki#ifa-distribution--consumption-severeanemia)
 
-**25.** [IFA distribution & Consumption (SevereAnemia)](https://github.com/OpenCHS/sewa-rural/wiki#ifa-distribution--consumption-severeanemia)
+**25.** [Counselling Services](https://github.com/OpenCHS/sewa-rural/wiki#counselling-services)
 
-**26.** [Counselling Services](https://github.com/OpenCHS/sewa-rural/wiki#counselling-services)
+**26.** [Prevalence of Sickle Cell Anemia](https://github.com/OpenCHS/sewa-rural/wiki#prevalence-of-sickle-cell-anemia)
 
-**27.** [Prevalence of Sickle Cell Anemia](https://github.com/OpenCHS/sewa-rural/wiki#prevalence-of-sickle-cell-anemia)
+**27.** [Prevalence of Substance misuse](https://github.com/OpenCHS/sewa-rural/wiki#prevalence-of-substance-misuse)
 
-**28.** [Prevalence of Substance misuse](https://github.com/OpenCHS/sewa-rural/wiki#prevalence-of-substance-misuse)
-
-**29.** [Status of service delivery](https://github.com/OpenCHS/sewa-rural/wiki#status-of-service-delivery-1)
+**28.** [Status of service delivery](https://github.com/OpenCHS/sewa-rural/wiki#status-of-service-delivery-1)
 
 ## 1. School Going Children
 
@@ -116,46 +114,7 @@ Get the count of different exit reasons based on the total exited count.
 |Village Other|Number of Others from Village whose exit reason was (Age more than 20 years/Death/Migration/Marriage/Pregnancy/Lost to follow-up)/ total Village Others exited|
 |Village Total|Number of Adolescent from Village whose exit reason was (Age more than 20 years/Death/Migration/Marriage/Pregnancy/Lost to follow-up)/ total Village Adolescent exited|
 
-## 3. Enrolled vs Exited
-
-**Criteria / Logic for data:**
-
-Get the count of students currently in the program and total exited out of total registered individuals.
-
-Definition of In Program - Currently enrolled - Children who are in the program in the selected period
-
-Definition of Exited in this period - Exited: Children who left the program in that period
-
-**Title of Report in Metabase:** [Enrolled vs Exited](https://reporting.openchs.org/question/470)
-
-**Columns (along with logic for columns except the basic ones):**
-
-|Column|In program|Exited in this period|
-|:--------|--|--|
-All Female|(Number of Females who are enrolled in the program in selected date range/total registered female)|(Number of females who exited in selected date range/total females who are in the program for the selected range)|
-|All Male|(Number of males who are enrolled in the program in selected date range/total registered male)|(Number of males who exited in selected date range/ total males who are in the program for the selected range)|
-|All Other|(Number of others who are enrolled in the program in selected date range/total registered others)|(Number of others who exited in selected date range/ total others who are in the program for the selected range)|
-|All Total|(Number of Adolescents who are enrolled in the program in selected date range/total registered Adolescent)|(Number of Adolescents who exited in selected date range/ total Adolescents who are in the program for the selected range)|
-|Boarding Female|(Number of females who are from the boarding and enrolled in the program in selected date range/total registered females from boarding)|(Number of females who exited in the selected date range from boarding/ total females who are in the program for the selected range from the boarding)|
-|Boarding Male|(Number of males who are from the boarding and enrolled in the program in selected date range/total registered males from boarding)|(Number of males who exited in the selected date range from boarding/ total males who are in the program for the selected range from the boarding)|
-|Boarding Other|(Number of others who are from the boarding and enrolled in the program in selected date range/total registered others from boarding)|(Number of others who exited in the selected date range from boarding/ total others who are in the program for the selected range from the boarding)|
-|Boarding Total|(Number of Adolescents who are from the boarding and enrolled in the program in selected date range/total registered Adolescents from boarding)|(Number of Adolescents who exited in the selected date range from boarding/ total Adolescents who are in the program for the selected range from the boarding)|
-|School Female|(Number of females who are from the school and enrolled in the program in selected date range/total registered females from school)|(Number of females who exited in the selected date range from school/ total females who are in the program for the selected range from the school)|
-|School Male|(Number of males who are from the school and enrolled in the program in selected date range/total registered males from school)|(Number of males who exited in the selected date range from school/ total males who are in the program for the selected range from the school)|
-|School Other|(Number of others who are from the school and enrolled in the program in selected date range/total registered others from school)|(Number of others who exited in the selected date range from school/ total others who are in the program for the selected range from the school)|
-|School Total|(Number of adolescents who are from the school and enrolled in the program in selected date range/total registered adolescents from school)|(Number of adolescents who exited in the selected date range from school/ total adolescents who are in the program for the selected range from the school)|
-|Village Female|(Number of females who are from the village and enrolled in the program in selected date range/total registered females from the village)|(Number of females who exited in the selected date range from village/ total females who are in the program for the selected range from the village)|
-|Village Male|(Number of males who are from the village and enrolled in the program in selected date range/total registered males from the village)|(Number of males who exited in the selected date range from the village/ total males who are in the program for the selected range from the village)|
-|Village Other|(Number of others who are from the village and enrolled in the program in selected date range/total registered others from the village)|(Number of others who exited in the selected date range from the village/ total others who are in the program for the selected range from the village)|
-|Village Total|(Number of adolescent who are from the village and enrolled in the program in selected date range/total registered adolescents from the village)|(Number of adolescents who exited in the selected date range from the village/ total adolescents who are in the program for the selected range from the village)|
-
-**Filters**:
-
-Start Date and End Date: If the start date and end date is selected, it will show the Adolescent that are in 
-the Program for the given period and the number of Adolescents that are exited in the selected time period.
-If start date is not given we are considering it to be '1900-01-01'. If end date is not given we are considering it to be today.
-
-## 4. School dropout followup and readmission
+## 3. School dropout followup and readmission
 
 **Criteria / Logic for data:**
 
@@ -184,7 +143,7 @@ Count how many dropout followup visits were required for a child to join the sch
 |Village Other|(Number of others from the village who rejoined the school after(1/2/3/4/5) home follow up visit `Or` have not joined the school after `n` number of follow up dropout visits) / total dropped out others from village|
 |Village Total|(Number of Adolescents from the village who rejoined the school after(1/2/3/4/5) home follow up visit `Or` have not joined the school after `n` number of follow up dropout visits) / total dropped out Adolescents from village|
 
-## 5. Chronic Sickness
+## 4. Chronic Sickness
 
 **Criteria / Logic for data:**
 
@@ -211,7 +170,7 @@ Out of total enrolled who all have the given conditions.
 |Other Sickness| females who have Other Sickness / total non exited enrolled women| Other Sickness Indicator is taken from the latest Quarterly Visit |
 |Hospitalization| females who were Hospitalized / total non exited enrolled women| Hospitalization Indicator is taken from the latest Quarterly Visit |
 
-##  6. Attendance in each fixed visit
+##  5. Attendance in each fixed visit
 
 **Criteria / Logic for data:**
 
@@ -255,7 +214,7 @@ Menstrual Disorder: It gives the option to filter the Adolescent by Menstrual Di
 Chronic Sickness: It gives the option to filter the Adolescent by chronic sickness. For Eg: Heart Problem, Kidney Problem etc. 
 
 
-## 7. Vulnerability Visit
+## 6. Vulnerability Visit
 
 **Criteria / Logic for data:**
 
@@ -282,7 +241,7 @@ Enrolment Start Date and Enrolment End Date: Date filter on enrolment date
 
 Area: Area of Individual (This is a text search option)
 
-## 8. List of Location
+## 7. List of Location
 
 **Criteria / Logic for data:**
 
@@ -290,7 +249,7 @@ This shows all the locations under Sewa Rural Organisation
 
 **Title of Report in Metabase:**  [List of Locations](https://reporting.openchs.org/question/521)
 
-## 9. Menstrual Disorder
+## 8. Menstrual Disorder
 
 **Criteria / Logic for data:**
 
@@ -318,7 +277,7 @@ Start Date and End Date: This filter applies on Enrolment date (Enrolment start 
 
 Area: Area of Individual (This is a text search option)
 
-## 10. Menstrual Hygiene Practices
+## 9. Menstrual Hygiene Practices
 
 **Criteria / Logic for data:**
 
@@ -341,7 +300,7 @@ This report provides the number of adolescent following various menstrual hygien
 
 Start Date and End Date: This filter applies on Enrolment date (Enrolment start and End date)
 
-## 11. Prevalence of Anemia
+## 10. Prevalence of Anemia
 
 **Criteria / Logic for data:**
 
@@ -366,7 +325,7 @@ Start Date and End Date: This filter applies on Enrolment date (Enrolment start 
 
 Area: Area of Individual (This is a text search option)
 
-## 12. Prevalence of Malnutrition
+## 11. Prevalence of Malnutrition
 
 **Criteria / Logic for data:**
 
@@ -388,7 +347,7 @@ This report shows the various Malnutrition status of kids.
 
 Start Date and End Date: This filter applies on Enrolment date (Enrolment start and End date)
 
-## 13. Reasons for school dropout
+## 12. Reasons for school dropout
 
 **Criteria / Logic for data:**
 
@@ -414,7 +373,7 @@ This report shows the number of Adolescents who left school for various reasons.
 
 No filters.
 
-## 14. Signs of RTI and early pregnancy
+## 13. Signs of RTI and early pregnancy
 
 **Criteria / Logic for data:**
 
@@ -437,7 +396,7 @@ this report shows the adolescents have any kind of sexual problem or vulnerable 
 
 Start date and End Date: The filter is on the Enrolment Date. (It filters the data between the selected enrolment dates)
 
-## 15. Socio-demographic - Age
+## 14. Socio-demographic - Age
 
 **Criteria / Logic for data:**
 
@@ -456,7 +415,7 @@ Start date and End Date: The filter is on the Enrolment Date. (It filters the da
 
 Start Date and End Date: The filter is on the Enrolment Date. (It filters the data between the selected enrolment dates) 
 
-## 16. Socio demographic-Caste
+## 15. Socio demographic-Caste
 
 **Criteria / Logic for data:**
 
@@ -475,7 +434,7 @@ Start Date and End Date: The filter is on the Enrolment Date. (It filters the da
 
 Start date and End Date: The filter is on the Enrolment Date. (It filters the data between the selected enrolment dates)
 
-## 17. Socio demographic-Ration Card
+## 16. Socio demographic-Ration Card
 
 **Criteria / Logic for data:**
 
@@ -494,7 +453,7 @@ Start date and End Date: The filter is on the Enrolment Date. (It filters the da
 
 Start Date and End Date: The filter is on the Enrolment Date. (It filters the data between the selected enrolment dates)
 
-## 18. Socio demographic-Religion
+## 17. Socio demographic-Religion
 
 **Criteria / Logic for data:**
 
@@ -515,7 +474,7 @@ Start Date and End Date: The filter is on the Enrolment Date. (It filters the da
 
 Start Date and End Date: The filter is on the Enrolment Date. (It filters the data between the selected enrolment dates)
 
-## 19. Socio demographic- Standards 8,9,10
+## 18. Socio demographic- Standards 8,9,10
 
 **Criteria / Logic for data:**
 
@@ -533,7 +492,7 @@ Start Date and End Date: The filter is on the Enrolment Date. (It filters the da
 
 Start Date and End Date: The filter is on the Enrolment Date. (It filters the data between the selected enrolment dates)
 
-## 20. Standard completed before dropping out of school
+## 19. Standard completed before dropping out of school
 
 **Criteria / Logic for data:**
 
@@ -555,7 +514,7 @@ Start Date and End Date: The filter is on the Enrolment Date. (It filters the da
 
 Start Date and End Date: The filter is on the Enrolment Date. (It filters the data between the selected enrolment dates)
 
-## 21. Status of parents and stay
+## 20. Status of parents and stay
 
 **Criteria / Logic for data:**
 
@@ -575,7 +534,7 @@ Start Date and End Date: The filter is on the Enrolment Date. (It filters the da
 
 Start date and End Date: The filter is on the Enrolment Date. (It filters the data between the selected enrolment dates)
 
-## 22. IFA distribution & Consumption (MildAnemia)
+## 21. IFA distribution & Consumption (MildAnemia)
 
 **Criteria / Logic for data:**
 
@@ -598,7 +557,7 @@ Start Date and End Date: This is applied to the Enrolment date of Adolescent in 
 **NOTE:** If any filter is not applied, it will show all the numbers and per current date.
 
 
-## 23. IFA distribution & Consumption (ModerateAnemia)
+## 22. IFA distribution & Consumption (ModerateAnemia)
 
 **Criteria / Logic for data:**
 
@@ -619,7 +578,7 @@ In this report, we are showing the Number of Adolescents who have moderate Anemi
 Start Date and End Date: This is applied to the Enrolment date of Adolescent in the program.
 **NOTE:** If any filter is not applied, it will show all the numbers and per current date.
 
-## 24. IFA distribution & Consumption (NormalAnemia)
+## 23. IFA distribution & Consumption (NormalAnemia)
 
 **Criteria / Logic for data:**
 
@@ -641,7 +600,7 @@ Start Date and End Date: This is applied to the Enrolment date of Adolescent in 
 
 **NOTE:** If any filter is not applied, it will show all the numbers and per current date.
 
-## 25. IFA distribution & Consumption (SevereAnemia)
+## 24. IFA distribution & Consumption (SevereAnemia)
 
 **Criteria / Logic for data:**
 
@@ -663,7 +622,7 @@ Start Date and End Date: This is applied to the Enrolment date of Adolescent in 
 
 **NOTE:** If any filter is not applied, it will show all the numbers and per current date.
 
-## 26. Counselling Services
+## 25. Counselling Services
 
 **Criteria / Logic for data:**
 
@@ -691,7 +650,7 @@ Enrolment Start date and Enrolment End date: The filter is on the Enrolment Date
 
 Area: filter by area in the system
 
-## 27. Prevalence of Sickle Cell Anemia
+## 26. Prevalence of Sickle Cell Anemia
 
 **Criteria / Logic for data:**
 
@@ -717,7 +676,7 @@ Start date and End Date: The filter is on the Enrolment Date. (It filters the da
 
 Area: User can select the area and the data will be shown only for those areas.
 
-## 28. Prevalence of Substance Misuse
+## 27. Prevalence of Substance Misuse
 
 **Criteria / Logic for data:**
 
@@ -740,9 +699,11 @@ Start Date and End Date: The filter is on the Enrolment Date. (It filters the da
 
 Area: User can select the area and the data will be shown only for those areas.
 
-## 29. Status of service delivery
+## 28. Status of service delivery
 
 **Criteria / Logic for data:**
+
+This report provides the overall status of the program. This takes the data from registration, enrollment, Annual, Quarterly and dropout encounters. 
 
 **Title of Report in Metabase:** 
 
@@ -759,6 +720,14 @@ Area: User can select the area and the data will be shown only for those areas.
 |Total Adolescents Dropped Out|Total number of Adolescent currently enrolled in the system and Dropped Out of school. It takes the data from the latest visit (Annnua or Quarterly Visit). The numbers will be calculated based on the column Male/Female/All Adolescent/School Male/Boarding Male/Village Male/Village Female/School Female/Boarding Female etc.|
 |Total Adolescents With a Dropout Home Visit|Total number of Adolescent currently enrolled in the system and Dropped Out of school and for these kids Home Visit for dropout is done. The numbers will be calculated based on the column Male/Female/All Adolescent/School Male/Boarding Male/Village Male/Village Female/School Female/Boarding Female etc.|
 |Total Adolescents Started Going to School Again|Total number of Adolescent currently enrolled in the system and Dropped Out of school and again started going to school after the intervention. The numbers will be calculated based on the column Male/Female/All Adolescent/School Male/Boarding Male/Village Male/Village Female/School Female/Boarding Female etc.|
+|Exited|Total Number of Adolescents exited from the system. The numbers will be calculated based on the column Male/Female/All Adolescent/School Male/Boarding Male/Village Male/Village Female/School Female/Boarding Female etc.|
 
 **Filters:**
-Start Date and End Date: The filter is on the Enrolment Date. (It filters the data between the selected enrolment dates)
+Start Date and End Date: 
+The Filter is on the Registration date. (For Total Adolescents Registered)
+The filter is on the Enrolment Date. (For Total Adolescents Enrolled)
+The filter is on the Annual Visit Date. (For Total Adolescents with problems)
+The filter is on the Annual/Quarterly Visit Date. (For Total Adolescents Referred)
+The filter is on Annual/quarterly Visit. (For Total Adolescents Dropped Out)
+The Filter is on Dropout followup visit. (For Total Adolescents With a Dropout Home Visit and Total Adolescents Started Going to School Again)
+The Filter is on Exit date. (For Exited)
