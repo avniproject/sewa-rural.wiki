@@ -1,11 +1,11 @@
-## Purpose of these Reports:
+#### Purpose of these Reports:
 
 
-## How the reports are calculated:
+#### How the reports are calculated:
 
 **Notes** - 
 
-Following is the list of available reports 
+#### Following is the list of available reports 
 
 **1.** [Prevalence of Anemia with Line List](https://github.com/avniproject/sewa-rural/wiki/Objective-Driven-Reports#1-prevalence-of-anemia-with-line-listing)
 
