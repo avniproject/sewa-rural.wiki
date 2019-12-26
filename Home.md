@@ -724,10 +724,17 @@ This report provides the overall status of the program. This takes the data from
 
 **Filters:**
 Start Date and End Date: 
+
 The Filter is on the Registration date. (For Total Adolescents Registered)
+
 The filter is on the Enrolment Date. (For Total Adolescents Enrolled)
+
 The filter is on the Annual Visit Date. (For Total Adolescents with problems)
+
 The filter is on the Annual/Quarterly Visit Date. (For Total Adolescents Referred)
+
 The filter is on Annual/quarterly Visit. (For Total Adolescents Dropped Out)
+
 The Filter is on Dropout followup visit. (For Total Adolescents With a Dropout Home Visit and Total Adolescents Started Going to School Again)
+
 The Filter is on Exit date. (For Exited)
