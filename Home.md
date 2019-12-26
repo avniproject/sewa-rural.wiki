@@ -34,27 +34,25 @@
 
 **17.** [Socio-demographic-Religion](https://github.com/OpenCHS/sewa-rural/wiki#socio-demographic-religion)
 
-**18.** [Socio-demographic- Standards 8,9,10](https://github.com/OpenCHS/sewa-rural/wiki#socio-demographic--standards-8910)
+**18.** [Standard completed before dropping out of school](https://github.com/OpenCHS/sewa-rural/wiki#standard-completed-before-dropping-out-of-school)
 
-**19.** [Standard completed before dropping out of school](https://github.com/OpenCHS/sewa-rural/wiki#standard-completed-before-dropping-out-of-school)
+**19.** [Status of parents and stay](https://github.com/OpenCHS/sewa-rural/wiki#status-of-parents-and-stay)
 
-**20.** [Status of parents and stay](https://github.com/OpenCHS/sewa-rural/wiki#status-of-parents-and-stay)
+**20.** [IFA distribution & Consumption (MildAnemia)](https://github.com/OpenCHS/sewa-rural/wiki#ifa-distribution--consumption-mildanemia)
 
-**21.** [IFA distribution & Consumption (MildAnemia)](https://github.com/OpenCHS/sewa-rural/wiki#ifa-distribution--consumption-mildanemia)
+**21.** [IFA distribution & Consumption (ModerateAnemia)](https://github.com/OpenCHS/sewa-rural/wiki#ifa-distribution--consumption-moderateanemia)
 
-**22.** [IFA distribution & Consumption (ModerateAnemia)](https://github.com/OpenCHS/sewa-rural/wiki#ifa-distribution--consumption-moderateanemia)
+**22.** [IFA distribution & Consumption (NormalAnemia)](https://github.com/OpenCHS/sewa-rural/wiki#ifa-distribution--consumption-normalanemia)
 
-**23.** [IFA distribution & Consumption (NormalAnemia)](https://github.com/OpenCHS/sewa-rural/wiki#ifa-distribution--consumption-normalanemia)
+**23.** [IFA distribution & Consumption (SevereAnemia)](https://github.com/OpenCHS/sewa-rural/wiki#ifa-distribution--consumption-severeanemia)
 
-**24.** [IFA distribution & Consumption (SevereAnemia)](https://github.com/OpenCHS/sewa-rural/wiki#ifa-distribution--consumption-severeanemia)
+**24.** [Counselling Services](https://github.com/OpenCHS/sewa-rural/wiki#counselling-services)
 
-**25.** [Counselling Services](https://github.com/OpenCHS/sewa-rural/wiki#counselling-services)
+**25.** [Prevalence of Sickle Cell Anemia](https://github.com/OpenCHS/sewa-rural/wiki#prevalence-of-sickle-cell-anemia)
 
-**26.** [Prevalence of Sickle Cell Anemia](https://github.com/OpenCHS/sewa-rural/wiki#prevalence-of-sickle-cell-anemia)
+**26.** [Prevalence of Substance misuse](https://github.com/OpenCHS/sewa-rural/wiki#prevalence-of-substance-misuse)
 
-**27.** [Prevalence of Substance misuse](https://github.com/OpenCHS/sewa-rural/wiki#prevalence-of-substance-misuse)
-
-**28.** [Status of service delivery](https://github.com/OpenCHS/sewa-rural/wiki#status-of-service-delivery-1)
+**27.** [Status of service delivery](https://github.com/OpenCHS/sewa-rural/wiki#status-of-service-delivery-1)
 
 ## 1. School Going Children
 
@@ -409,11 +407,11 @@ This report shows all the currently enrolled Adolescent(in the selected date ran
 |Row|Description|
 |:--------|-----|
 |Age Less than 10|Total Adolescents who are less than 10 years of age that are enrolled between the selected time range. The numbers from School, Village and Boarding|
-|Age from 10 to 13||
-|Age from 14 to 17||
-|Age from 18 to 21||
-|Age Above 21||
-|Total||
+|Age from 10 to 13|Total Adolescents who are from 10 to 13 years of age that are enrolled between the selected time range. The numbers from School, Village and Boarding|
+|Age from 14 to 17|Total Adolescents who are from 14 to 17 years of age that are enrolled between the selected time range. The numbers from School, Village and Boarding|
+|Age from 18 to 21|Total Adolescents who are from 18 to 21 years of age that are enrolled between the selected time range. The numbers from School, Village and Boarding|
+|Age Above 21|Total Adolescents who are Above 21 years of age that are enrolled between the selected time range. The numbers from School, Village and Boarding|
+|Total|Total enrolled Adolescents|
 
 **Filters:**
 
@@ -422,6 +420,8 @@ Start Date and End Date: The filter is on the Enrolment Date. (It filters the da
 ## 15. Socio demographic-Caste
 
 **Criteria / Logic for data:**
+
+This report shows all the currently enrolled Adolescent(in the selected date range) from the different caste group.
 
 **Title of Report in Metabase:**  [Socio demographic-Caste](https://reporting.openchs.org/question/531)
 
@@ -433,6 +433,7 @@ Start Date and End Date: The filter is on the Enrolment Date. (It filters the da
 |Caste SC||
 |Caste OBC||
 |Caste General||
+|Total||
 
 **Filters:**
 
@@ -441,6 +442,8 @@ Start date and End Date: The filter is on the Enrolment Date. (It filters the da
 ## 16. Socio demographic-Ration Card
 
 **Criteria / Logic for data:**
+
+This report shows all the currently enrolled Adolescent(in the selected date range) with BPL or APL or Antyodaya type of Ration Card.
 
 **Title of Report in Metabase:** [Socio demographic-Ration Card](https://reporting.openchs.org/question/532)
 
@@ -461,6 +464,8 @@ Start Date and End Date: The filter is on the Enrolment Date. (It filters the da
 
 **Criteria / Logic for data:**
 
+This report shows all the currently enrolled Adolescent(in the selected date range) from the different religion.
+
 **Title of Report in Metabase:** [Socio demographic-Religion](https://reporting.openchs.org/question/533)
 
 **Columns (along with logic for columns except the basic ones):**
@@ -478,25 +483,8 @@ Start Date and End Date: The filter is on the Enrolment Date. (It filters the da
 
 Start Date and End Date: The filter is on the Enrolment Date. (It filters the data between the selected enrolment dates)
 
-## 18. Socio demographic- Standards 8,9,10
 
-**Criteria / Logic for data:**
-
-**Title of Report in Metabase:** [Socio demographic- Standards 8,9,10](https://reporting.openchs.org/question/527)
-
-**Columns (along with logic for columns except the basic ones):**
-
-|Row|Description|
-|:--------|-----|
-|8||
-|9||
-|10||
-
-**Filters:**
-
-Start Date and End Date: The filter is on the Enrolment Date. (It filters the data between the selected enrolment dates)
-
-## 19. Standard completed before dropping out of school
+## 18. Standard completed before dropping out of school
 
 **Criteria / Logic for data:**
 
@@ -518,7 +506,7 @@ Start Date and End Date: The filter is on the Enrolment Date. (It filters the da
 
 Start Date and End Date: The filter is on the Enrolment Date. (It filters the data between the selected enrolment dates)
 
-## 20. Status of parents and stay
+## 19. Status of parents and stay
 
 **Criteria / Logic for data:**
 
@@ -538,7 +526,7 @@ Start Date and End Date: The filter is on the Enrolment Date. (It filters the da
 
 Start date and End Date: The filter is on the Enrolment Date. (It filters the data between the selected enrolment dates)
 
-## 21. IFA distribution & Consumption (MildAnemia)
+## 20. IFA distribution & Consumption (MildAnemia)
 
 **Criteria / Logic for data:**
 
@@ -561,7 +549,7 @@ Start Date and End Date: This is applied to the Enrolment date of Adolescent in 
 **NOTE:** If any filter is not applied, it will show all the numbers and per current date.
 
 
-## 22. IFA distribution & Consumption (ModerateAnemia)
+## 21. IFA distribution & Consumption (ModerateAnemia)
 
 **Criteria / Logic for data:**
 
@@ -582,7 +570,7 @@ In this report, we are showing the Number of Adolescents who have moderate Anemi
 Start Date and End Date: This is applied to the Enrolment date of Adolescent in the program.
 **NOTE:** If any filter is not applied, it will show all the numbers and per current date.
 
-## 23. IFA distribution & Consumption (NormalAnemia)
+## 22. IFA distribution & Consumption (NormalAnemia)
 
 **Criteria / Logic for data:**
 
@@ -604,7 +592,7 @@ Start Date and End Date: This is applied to the Enrolment date of Adolescent in 
 
 **NOTE:** If any filter is not applied, it will show all the numbers and per current date.
 
-## 24. IFA distribution & Consumption (SevereAnemia)
+## 23. IFA distribution & Consumption (SevereAnemia)
 
 **Criteria / Logic for data:**
 
@@ -626,7 +614,7 @@ Start Date and End Date: This is applied to the Enrolment date of Adolescent in 
 
 **NOTE:** If any filter is not applied, it will show all the numbers and per current date.
 
-## 25. Counselling Services
+## 24. Counselling Services
 
 **Criteria / Logic for data:**
 
@@ -654,7 +642,7 @@ Enrolment Start date and Enrolment End date: The filter is on the Enrolment Date
 
 Area: filter by area in the system
 
-## 26. Prevalence of Sickle Cell Anemia
+## 25. Prevalence of Sickle Cell Anemia
 
 **Criteria / Logic for data:**
 
@@ -680,7 +668,7 @@ Start date and End Date: The filter is on the Enrolment Date. (It filters the da
 
 Area: User can select the area and the data will be shown only for those areas.
 
-## 27. Prevalence of Substance Misuse
+## 26. Prevalence of Substance Misuse
 
 **Criteria / Logic for data:**
 
@@ -703,7 +691,7 @@ Start Date and End Date: The filter is on the Enrolment Date. (It filters the da
 
 Area: User can select the area and the data will be shown only for those areas.
 
-## 28. Status of service delivery
+## 27. Status of service delivery
 
 **Criteria / Logic for data:**
 
