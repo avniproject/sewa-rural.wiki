@@ -6,9 +6,10 @@ These reports are built to see the overall progress of Adolescents during the pr
 
 #### How the reports are calculated:
 
-
-
-**Notes** - 
+1. This report takes the data from 1st `Annual visit as Baseline Visit`. 
+2. `Midline 2019 as Endline 2019` in case Baseline year 2018 is selected.
+3. 2020 onwards Endline visit will be there.
+4. In case of other indicators, the latest monthly followup visits are considered.  
 
 #### Following is the list of available reports 
 
@@ -21,7 +22,6 @@ These reports are built to see the overall progress of Adolescents during the pr
 
 #### Criteria/Logic of the Report:
 
-This report takes the data from 1st `Annual visit as Baseline Visit`, `Midline 2019 as Endline 2019` and `Endline Visit as Endline` 2020 onwards
 
 #### Indicators: 
 
