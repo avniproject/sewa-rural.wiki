@@ -29,11 +29,11 @@ In this report, we also show the number of where HB is not captured or End-line 
 |-------|------|------|
 |Baseline Year|Year of Baseline (selected from Filter)|NA|
 |Baseline Status|Status in Baseline `Severe`/`Moderate`/`Mild`/`Normal`/`HB not done`|NA|
-|Baseline Male/Female/Total|Number of Adolescent in the particular HB status in baseline enconter||
+|Baseline Male/Female/Total|Number of Adolescent in the particular HB status in baseline enconter|(Number of Adolescents with given HB status/Total Baseline done)*100|
 |Baseline Line List|Line list of Adolescent for the particular Indicator|NA|
 |Transitioned to|In the particular Endline year what is the status of Adolescent `Severe`/`Moderate`/`Mild`/`HB not done`/`End-line not done` etc.|NA|
 |Endline Year|This will show the year of End-line encounter|NA|
-|Endline Male/Female/Total|Number of Adolescent in the particular HB status in various end-line enconters||
+|Endline Male/Female/Total|Number of Adolescent in the particular HB status in various end-line enconters|(Number of Adolescents with given HB status/Total Adolescent in that indicator in the baseline)*100|
 |Endline Line List|Line list of Adolescent for the particular Indicator|NA|
 
 #### Filter:
