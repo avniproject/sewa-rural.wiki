@@ -27,6 +27,7 @@ This report shows the HB trend in Adolescents throughout the program. The milest
 #### Indicators: 
 
 |Indicator|Number Calculation|Percentage Calculation|
+|-------|------|------|
 |Baseline Year|Year of Baseline (selected from Filter)||
 |Baseline Status|||
 |Baseline Male/Female/Total|||
