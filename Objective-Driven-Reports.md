@@ -19,7 +19,25 @@ These reports are built to see the overall progress of Adolescents during the pr
 
 ## 1. Prevalence of Anemia with line listing
 
-
 #### Criteria/Logic of the Report:
 
+This report takes the data from 1st `Annual visit as Baseline Visit`, `Midline 2019 as Endline 2019` and `Endline Visit as Endline` 2020 onwards
+
 #### Indicators: 
+
+|Baseline Year||
+|Baseline Status||
+|Baseline Male/Female/Total||
+|Baseline Line List||
+|Transitioned to||
+|Endline Year||
+|Endline Male/Female/Total||
+|Endline Line List||
+
+#### Filter:
+
+Baseline Year:
+
+**Note**:
+- Exit Cases/Void Cases - 
+- Percentage Calculation - 
