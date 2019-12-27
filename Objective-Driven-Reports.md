@@ -20,19 +20,21 @@ These reports are built to see the overall progress of Adolescents during the pr
 
 ## 1. Prevalence of Anemia with line listing
 
-#### Criteria/Logic of the Report:
+#### Definition:
 
+This report shows the HB trend in Adolescents throughout the program. The milestones are Baseline and End line of each year. 
 
 #### Indicators: 
 
-|Baseline Year||
-|Baseline Status||
-|Baseline Male/Female/Total||
-|Baseline Line List||
-|Transitioned to||
-|Endline Year||
-|Endline Male/Female/Total||
-|Endline Line List||
+|Indicator|Number Calculation|Percentage Calculation|
+|Baseline Year|Year of Baseline (selected from Filter)||
+|Baseline Status|||
+|Baseline Male/Female/Total|||
+|Baseline Line List|||
+|Transitioned to|||
+|Endline Year|||
+|Endline Male/Female/Total|||
+|Endline Line List|||
 
 #### Filter:
 
@@ -40,4 +42,4 @@ Baseline Year:
 
 **Note**:
 - Exit Cases/Void Cases - 
-- Percentage Calculation - 
+ 
