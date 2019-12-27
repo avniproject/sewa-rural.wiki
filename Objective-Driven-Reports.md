@@ -2,8 +2,6 @@
 
 These reports are built to see the overall progress of Adolescents during the program. Each report is a report with the various indicators and line list attached to it.
 
-1. **Prevalence of Anemia** - This report shows how the HB of an Adolescent is changing from Baseline to end line of each year with the line list of Adolescents
-
 #### How the reports are calculated:
 
 1. This report takes the data from 1st `Annual visit as Baseline Visit`. 
@@ -17,27 +15,26 @@ These reports are built to see the overall progress of Adolescents during the pr
 
 **2.** Menstrual Hygiene Practices
 
-
 ## 1. Prevalence of Anemia with line listing
 
 #### Definition:
 
-This report shows the HB trend in Adolescents throughout the program. The milestones are Baseline and End line of each year. In baseline status, it shows the number of Adolescents with severe, moderate, mild anemia and normal HB. End-line will be done in the March month of every year for an Adolescent until s/he exits from the program.
+This report shows the HB trend in Adolescents throughout the program. The milestones are Baseline and End line of each year. In baseline status, it shows the number of Adolescents with severe, moderate, mild anaemia and normal HB. End-line will be done in the March month of every year for an Adolescent until s/he exits from the program.
 In End-line status, it shows the HB status captured in each end-line encounter.
 In this report, we also show the number of where HB is not captured or End-line is not done.
 
-#### Indicators: 
+#### Indicators and logic for Indicators: 
 
 |Indicator|Number Calculation|Percentage Calculation|
 |-------|------|------|
-|Baseline Year|Year of Baseline (selected from Filter)||
-|Baseline Status|||
+|Baseline Year|Year of Baseline (selected from Filter)|NA|
+|Baseline Status|Status in Baseline `Severe`/`Mederate`/`Mild`/`Normal`||
 |Baseline Male/Female/Total|||
-|Baseline Line List|||
-|Transitioned to|||
-|Endline Year|||
+|Baseline Line List||NA|
+|Transitioned to||NA|
+|Endline Year||NA|
 |Endline Male/Female/Total|||
-|Endline Line List|||
+|Endline Line List||NA|
 
 #### Filter:
 
