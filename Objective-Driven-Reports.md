@@ -15,6 +15,10 @@ These reports are built to see the overall progress of Adolescents during the pr
 
 **2.** [Menstrual Hygiene Practices with Line List](https://github.com/avniproject/sewa-rural/wiki/Objective-Driven-Reports#1-menstrual-hygiene-practices-with-line-listing)
 
+**3.** School Dropout Ratio with Line Listing
+
+**4.** Line List for Prevalence of Substance Misuse
+
 ## 1. Prevalence of Anemia with line listing
 
 #### Definition:
@@ -53,6 +57,7 @@ The report shows only the Adolescents that are currently in the program. Based o
 #### Definition:
 
 #### Metabase Report: [Mentrual Hygiene Practices with Line List](https://reporting.openchs.org/question/627)
+
 #### Indicators and logic for Indicators: 
 
 |Indicator|Number Calculation|Percentage Calculation|
@@ -64,6 +69,45 @@ The report shows only the Adolescents that are currently in the program. Based o
 Baseline Year: 
 
 By this filter the baseline year can be selected and based on baseline year all the endline year will be shown in the report. for eg: 2019 is selected as the baseline year, then End-line year 1 will be 2020, End-line Year 2 will be 2021 and so on.
+
+**Note**:
+- Exit Cases/Void Cases - 
+
+## 3. School Dropout Ratio with Line Listing
+
+#### Definition:
+
+#### Metabase Report: [School Dropout Ratio with Line Listing](https://reporting.openchs.org/question/630)
+
+#### Indicators and logic for Indicators: 
+
+|Indicator|Number Calculation|Percentage Calculation|
+|-------|------|------|
+||||
+
+#### Filter:
+
+Baseline Year: 
+
+By this filter the baseline year can be selected and based on baseline year all the endline year will be shown in the report. for eg: 2019 is selected as the baseline year, then End-line year 1 will be 2020, End-line Year 2 will be 2021 and so on.
+
+**Note**:
+- Exit Cases/Void Cases - 
+
+## 4. Line List for Prevalence of Substance Misuse
+
+#### Definition:
+
+#### Metabase Report: [Line List for Prevalence of Substance Misuse](https://reporting.openchs.org/question/632)
+
+#### Indicators and logic for Indicators: 
+
+|Indicator|Number Calculation|Percentage Calculation|
+|-------|------|------|
+||||
+
+#### Filter:
+
 
 **Note**:
 - Exit Cases/Void Cases - 
