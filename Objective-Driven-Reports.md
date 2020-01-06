@@ -23,6 +23,8 @@ This report shows the HB trend in Adolescents throughout the program. The milest
 In End-line status, it shows the HB status captured in each end-line encounter.
 In this report, we also show the number of where HB is not captured or End-line is not done.
 
+#### Metabase Report: [Prevalence of Anemia with Line List](https://reporting.openchs.org/question/625)
+
 #### Indicators and logic for Indicators: 
 
 |Indicator|Number Calculation|Percentage Calculation|
@@ -46,11 +48,11 @@ By this filter the baseline year can be selected and based on baseline year all 
 - Exit Cases/Void Cases - 
 The report shows only the Adolescents that are currently in the program. Based on the above example if the Baseline is done in 2019 and in 2020 the Adolescent is exited then s/he will not be counted in the report.
 
-## 2. [Menstrual Hygiene Practices With line listing](https://reporting.openchs.org/question/627)
+## 2. Menstrual Hygiene Practices With line listing
 
 #### Definition:
 
-
+#### Metabase Report: [Mentrual Hygiene Practices with Line List](https://reporting.openchs.org/question/627)
 #### Indicators and logic for Indicators: 
 
 |Indicator|Number Calculation|Percentage Calculation|
