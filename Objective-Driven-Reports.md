@@ -45,3 +45,23 @@ By this filter the baseline year can be selected and based on baseline year all 
 **Note**:
 - Exit Cases/Void Cases - 
 The report shows only the Adolescents that are currently in the program. Based on the above example if the Baseline is done in 2019 and in 2020 the Adolescent is exited then s/he will not be counted in the report.
+
+## 1. Menstrual Hygiene Practices With line listing
+
+#### Definition:
+
+
+#### Indicators and logic for Indicators: 
+
+|Indicator|Number Calculation|Percentage Calculation|
+|-------|------|------|
+||||
+
+#### Filter:
+
+Baseline Year: 
+
+By this filter the baseline year can be selected and based on baseline year all the endline year will be shown in the report. for eg: 2019 is selected as the baseline year, then End-line year 1 will be 2020, End-line Year 2 will be 2021 and so on.
+
+**Note**:
+- Exit Cases/Void Cases - 
