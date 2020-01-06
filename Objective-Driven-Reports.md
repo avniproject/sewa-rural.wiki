@@ -13,7 +13,7 @@ These reports are built to see the overall progress of Adolescents during the pr
 
 **1.** [Prevalence of Anemia with Line List](https://github.com/avniproject/sewa-rural/wiki/Objective-Driven-Reports#1-prevalence-of-anemia-with-line-listing)
 
-**2.** Menstrual Hygiene Practices
+**2.** [Menstrual Hygiene Practices with Line List](https://github.com/avniproject/sewa-rural/wiki/Objective-Driven-Reports#1-menstrual-hygiene-practices-with-line-listing)
 
 ## 1. Prevalence of Anemia with line listing
 
@@ -46,7 +46,7 @@ By this filter the baseline year can be selected and based on baseline year all 
 - Exit Cases/Void Cases - 
 The report shows only the Adolescents that are currently in the program. Based on the above example if the Baseline is done in 2019 and in 2020 the Adolescent is exited then s/he will not be counted in the report.
 
-## 1. Menstrual Hygiene Practices With line listing
+## 2. [Menstrual Hygiene Practices With line listing](https://reporting.openchs.org/question/627)
 
 #### Definition:
 
