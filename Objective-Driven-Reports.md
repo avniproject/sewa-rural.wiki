@@ -17,13 +17,13 @@ These reports are built to see the overall progress of Adolescents during the pr
 
 **3.** [School Dropout Ratio with Line Listing](https://github.com/avniproject/sewa-rural/wiki/Objective-Driven-Reports#3-school-dropout-ratio-with-line-listing)
 
-**4.** Line List for Prevalence of Substance Misuse
+**4.** [Line List for Prevalence of Substance Misuse](https://github.com/avniproject/sewa-rural/wiki/Objective-Driven-Reports#4-line-list-for-prevalence-of-substance-misuse)
 
-**5.** Line list of Adolescent with Menstrual Disorder
+**5.** [Line list of Adolescent with Menstrual Disorder](https://github.com/avniproject/sewa-rural/wiki/Objective-Driven-Reports#5-line-list-of-adolescent-with-menstrual-disorder)
 
-**6.** Line List of Sickle Cell Anemia Disease
+**6.** [Line List of Sickle Cell Anemia Disease](https://github.com/avniproject/sewa-rural/wiki/Objective-Driven-Reports#6-line-list-of-sickle-cell-anemia-disease)
 
-**7.** Line List of Chronic Sickness
+**7.** [Line List of Chronic Sickness](https://github.com/avniproject/sewa-rural/wiki/Objective-Driven-Reports#7-line-list-of-chronic-sickness)
 
 ## 1. Prevalence of Anemia with line listing
 
