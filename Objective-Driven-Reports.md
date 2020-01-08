@@ -108,9 +108,9 @@ By this filter the baseline year can be selected and based on baseline year all 
 
 #### Indicators and logic for Indicators: 
 
-|Indicator|Number Calculation|Percentage Calculation|
-|-------|------|------|
-||||
+|Column|Logic|
+|-------|------|
+|||
 
 #### Filter:
 
@@ -126,9 +126,9 @@ By this filter the baseline year can be selected and based on baseline year all 
 
 #### Indicators and logic for Indicators: 
 
-|Indicator|Number Calculation|Percentage Calculation|
-|-------|------|------|
-||||
+|Column|Logic|
+|-------|------|
+|||
 
 #### Filter:
 
@@ -143,9 +143,9 @@ By this filter the baseline year can be selected and based on baseline year all 
 
 #### Indicators and logic for Indicators: 
 
-|Indicator|Number Calculation|Percentage Calculation|
-|-------|------|------|
-||||
+|Column|Logic|
+|-------|------|
+|||
 
 #### Filter:
 
@@ -160,9 +160,9 @@ By this filter the baseline year can be selected and based on baseline year all 
 
 #### Indicators and logic for Indicators: 
 
-|Indicator|Number Calculation|Percentage Calculation|
-|-------|------|------|
-||||
+|Column|Logic|
+|-------|------|
+|||
 
 #### Filter:
 
