@@ -68,7 +68,14 @@ The report shows only the Adolescents that are currently in the program. Based o
 
 |Indicator|Number Calculation|Percentage Calculation|
 |-------|------|------|
-||||
+|Baseline Year|Year of Baseline (selected from Filter)|NA|
+|Baseline Status||NA|
+|Baseline Male/Female/Total|||
+|Baseline Line List|Line list of Adolescent for the particular Indicator|NA|
+|Transitioned to||NA|
+|Endline Year|This will show the year of End-line encounter|NA|
+|Endline Male/Female/Total|||
+|Endline Line List|Line list of Adolescent for the particular Indicator|NA|
 
 #### Filter:
 
@@ -89,7 +96,14 @@ By this filter the baseline year can be selected and based on baseline year all 
 
 |Indicator|Number Calculation|Percentage Calculation|
 |-------|------|------|
-||||
+|Baseline Year|Year of Baseline (selected from Filter)|NA|
+|Baseline Status||NA|
+|Baseline Male/Female/Total|||
+|Baseline Line List|Line list of Adolescent for the particular Indicator|NA|
+|Transitioned to||NA|
+|Endline Year|This will show the year of End-line encounter|NA|
+|Endline Male/Female/Total|||
+|Endline Line List|Line list of Adolescent for the particular Indicator|NA|
 
 #### Filter:
 
@@ -110,10 +124,17 @@ By this filter the baseline year can be selected and based on baseline year all 
 
 |Column|Logic|
 |-------|------|
-|||
+|Name||
+|Age||
+|Gender||
+|Address||
+|Addicted||
+||Hospital Visited|
+|Quitted||
 
 #### Filter:
 
+**Start date and End date:**
 
 **Note**:
 - Exit Cases/Void Cases - 
@@ -128,9 +149,21 @@ By this filter the baseline year can be selected and based on baseline year all 
 
 |Column|Logic|
 |-------|------|
-|||
+|Name||
+|Age||
+|Gender||
+|Address||
+|School Going||
+|Remain Absent in school||
+|Absent Days||
+|Disorder||
+|Encounter Date||
 
 #### Filter:
+
+**Start Date and End Date:**
+
+**Disorders:**
 
 **Note**:
 - Exit Cases/Void Cases - 
@@ -145,9 +178,18 @@ By this filter the baseline year can be selected and based on baseline year all 
 
 |Column|Logic|
 |-------|------|
-|||
+|Name||
+|Age||
+|Gender||
+|Address||
+|Counselling DOne||
+|Visited Hospital||
+|On Regular Treatment||
+|Undergone Crisis||
 
 #### Filter:
+
+**Start Date and End Date:**
 
 **Note**:
 - Exit Cases/Void Cases - 
@@ -162,9 +204,20 @@ By this filter the baseline year can be selected and based on baseline year all 
 
 |Column|Logic|
 |-------|------|
-|||
+|Name||
+|Age||
+|Gender||
+|Address||
+|Sickness||
+|School Going||
+|Hospital Visited||
+|Treatment||
+|Cured||
+|Reason||
 
 #### Filter:
+
+**Start Date and End Date**
 
 **Note**:
 - Exit Cases/Void Cases - 
