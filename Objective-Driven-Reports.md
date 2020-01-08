@@ -19,6 +19,12 @@ These reports are built to see the overall progress of Adolescents during the pr
 
 **4.** Line List for Prevalence of Substance Misuse
 
+**5.** Line list of Adolescent with Menstrual Disorder
+
+**6.** Line List of Sickle Cell Anemia Disease
+
+**7.** Line List of Chronic Sickness
+
 ## 1. Prevalence of Anemia with line listing
 
 #### Definition:
@@ -108,6 +114,57 @@ By this filter the baseline year can be selected and based on baseline year all 
 
 #### Filter:
 
+
+**Note**:
+- Exit Cases/Void Cases - 
+
+## Line list of Adolescent with Menstrual Disorder
+
+#### Definition:
+
+#### Metabase Report: [Line list of Adolescent with Menstrual Disorder](https://reporting.openchs.org/question/635)
+
+#### Indicators and logic for Indicators: 
+
+|Indicator|Number Calculation|Percentage Calculation|
+|-------|------|------|
+||||
+
+#### Filter:
+
+**Note**:
+- Exit Cases/Void Cases - 
+
+## Line List of Sickle Cell Anemia Disease
+
+#### Definition:
+
+#### Metabase Report: [Line List of Sickle Cell Anemia Disease](https://reporting.openchs.org/question/634)
+
+#### Indicators and logic for Indicators: 
+
+|Indicator|Number Calculation|Percentage Calculation|
+|-------|------|------|
+||||
+
+#### Filter:
+
+**Note**:
+- Exit Cases/Void Cases - 
+
+## Line List of Chronic Sickness
+
+#### Definition:
+
+#### Metabase Report: [Line List of Chronic Sickness](https://reporting.openchs.org/question/633)
+
+#### Indicators and logic for Indicators: 
+
+|Indicator|Number Calculation|Percentage Calculation|
+|-------|------|------|
+||||
+
+#### Filter:
 
 **Note**:
 - Exit Cases/Void Cases - 
