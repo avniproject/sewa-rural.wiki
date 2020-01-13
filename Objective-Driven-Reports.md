@@ -107,9 +107,9 @@ This report has the number of the school-going status of Adolescents in the syst
 |Baseline Status|Ststus of Adolescents `School going`/`Dropped Out`/`Data not captured`|NA|
 |Baseline Male/Female/Total|Number of `Male`/`Female`/`Total` adolescents that are going to school or have dropped out during baseline|(Total number of adolescents in `school going`/`dropped out` category in baseline)/ Total adolescent who have answered this question in Baseline * 100|
 |Baseline Line List|Line list of Adolescent for the particular Indicator|NA|
-|Transitioned to||NA|
+|Transitioned to|The status of Adolescent in Endline of different years (`School Going`/`Dropped Out`/`Data not captured`)|NA|
 |Endline Year|This will show the year of End-line encounter|NA|
-|Endline Male/Female/Total|(Total number of adolescents in `school going`/`dropped out`/`data not captured` category in end line)/ (Total adolescents who have answered this question in baseline) * 100|
+|Endline Male/Female/Total|Total number of adolescents in `school going`/`dropped out`/`data not captured` category in end line|(Total number of adolescents in `school going`/`dropped out`/`data not captured` category in end line)/(Total adolescents who have answered this question in baseline) * 100|
 |Endline Line List|Line list of Adolescent for the particular Indicator|NA|
 
 #### Filter:
