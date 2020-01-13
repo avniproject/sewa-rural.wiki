@@ -182,6 +182,8 @@ The report shows only the Adolescents that are currently in the program. Based o
 
 #### Definition:
 
+This report shows all adolescents with Sickle cell disease at any given point of time. If the date filter is applied then the list shows the Adolescents that were enrolled in that(selected) time period.
+
 #### Metabase Report: [Line List of Sickle Cell Anemia Disease](https://reporting.openchs.org/question/634)
 
 #### Indicators and logic for Indicators: 
@@ -208,6 +210,7 @@ The report shows only the Adolescents that are currently in the program. Based o
 ## 7. Line List of Sickle cell Trait
 
 #### Definition:
+
 
 #### Metabase Report: [Line List of Sickle cell Trait](https://reporting.openchs.org/question/636)
 
