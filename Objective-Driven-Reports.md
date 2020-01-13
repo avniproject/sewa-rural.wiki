@@ -93,6 +93,8 @@ The report shows only the Adolescents that are currently in the program. Based o
 
 #### Definition:
 
+This report has the number of the school-going status of Adolescents in the system during Baseline. and how many dropouts rejoin the school or how many school-going had dropped off eventually during the end line encounters.
+
 #### Metabase Report: [School Dropout Ratio with Line Listing](https://reporting.openchs.org/question/630)
 
 #### Indicators and logic for Indicators: 
@@ -100,8 +102,8 @@ The report shows only the Adolescents that are currently in the program. Based o
 |Indicator|Number Calculation|Percentage Calculation|
 |-------|------|------|
 |Baseline Year|Year of Baseline (selected from Filter)|NA|
-|Baseline Status||NA|
-|Baseline Male/Female/Total|||
+|Baseline Status|Ststus of Adolescents `School going`/`Dropped Out`/`Data not captured`|NA|
+|Baseline Male/Female/Total|Number of `Male`/`Female`/`Total` adolescents that are going to school or have dropped out during baseline|Total number of |
 |Baseline Line List|Line list of Adolescent for the particular Indicator|NA|
 |Transitioned to||NA|
 |Endline Year|This will show the year of End-line encounter|NA|
