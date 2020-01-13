@@ -62,7 +62,7 @@ The report shows only the Adolescents that are currently in the program. Based o
 
 #### Definition:
 
-
+This report shows the Menstrual hygiene practice among the adolescents during baseline and how that practice is changing over a period of time i.e. in the end line of the following years.
 
 #### Metabase Report: [Mentrual Hygiene Practices with Line List](https://reporting.openchs.org/question/627)
 
@@ -71,12 +71,12 @@ The report shows only the Adolescents that are currently in the program. Based o
 |Indicator|Number Calculation|Percentage Calculation|
 |-------|------|------|
 |Baseline Year|Year of Baseline (selected from Filter)|NA|
-|Baseline Status||NA|
-|Baseline Male/Female/Total|||
+|Baseline Status|The list of Absorbent used by Adolescents during Baseline (`Falalin`/`Kit Pad`/`Sanitary Pad`/`Old Cloth`)|NA|
+|Baseline|Number of Adolescents using (`Falanin`/`Kit Pad`/`Sanitary Pad`/`Old Cloth`) as absorbent during Baseline|(Number of using particular Absorbent)/(Sum of Adolescent using (`Falalin`/`Kit Pad`/`Sanitary Pad`/`Old Cloth`) as Absorbent)*100|
 |Baseline Line List|Line list of Adolescent for the particular Indicator|NA|
-|Transitioned to||NA|
+|Transitioned to|What Absorbents are used by Adolescents during various end lines. `Falalin`/`Kit Pad`/`Sanitary Pad`/`Old Cloth`/`data not captured`|NA|
 |Endline Year|This will show the year of End-line encounter|NA|
-|Endline Male/Female/Total|||
+|Endline|Number of Adolescents using (`Falanin`/`Kit Pad`/`Sanitary Pad`/`Old Cloth`) as absorbent during End line|(Number of using particular Absorbent)/(Sum of Adolescent using (`Falalin`/`Kit Pad`/`Sanitary Pad`/`Old Cloth`) as Absorbent)*100||
 |Endline Line List|Line list of Adolescent for the particular Indicator|NA|
 
 #### Filter:
@@ -87,6 +87,7 @@ By this filter the baseline year can be selected and based on baseline year all 
 
 **Note**:
 - Exit Cases/Void Cases - 
+The report shows only the Adolescents that are currently in the program. Based on the above example if the Baseline is done in 2019 and in 2020 the Adolescent is exited then s/he will not be counted in the report.
 
 ## 3. School Dropout Ratio with Line Listing
 
