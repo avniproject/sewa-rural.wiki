@@ -78,7 +78,7 @@ This report shows the Menstrual hygiene practice among the adolescents during ba
 |Baseline Line List|Line list of Adolescent for the particular Indicator|NA|
 |Transitioned to|What Absorbents are used by Adolescents during various end lines. `Falalin`/`Kit Pad`/`Sanitary Pad`/`Old Cloth`/`data not captured`|NA|
 |Endline Year|This will show the year of End-line encounter|NA|
-|Endline|Number of Adolescents using (`Falanin`/`Kit Pad`/`Sanitary Pad`/`Old Cloth`) as absorbent during End line|(Number of using particular Absorbent)/(Sum of Adolescent using (`Falalin`/`Kit Pad`/`Sanitary Pad`/`Old Cloth`) as Absorbent)*100||
+|Endline|Number of Adolescents using (`Falanin`/`Kit Pad`/`Sanitary Pad`/`Old Cloth`/`data not captured`) as absorbent during End line|(Number of using particular Absorbent)/(Sum of Adolescent using (`Falalin`/`Kit Pad`/`Sanitary Pad`/`Old Cloth`/`Data not captured`) as Absorbent)*100||
 |Endline Line List|Line list of Adolescent for the particular Indicator|NA|
 
 #### Filter:
@@ -105,11 +105,11 @@ This report has the number of the school-going status of Adolescents in the syst
 |-------|------|------|
 |Baseline Year|Year of Baseline (selected from Filter)|NA|
 |Baseline Status|Ststus of Adolescents `School going`/`Dropped Out`/`Data not captured`|NA|
-|Baseline Male/Female/Total|Number of `Male`/`Female`/`Total` adolescents that are going to school or have dropped out during baseline|Total number of |
+|Baseline Male/Female/Total|Number of `Male`/`Female`/`Total` adolescents that are going to school or have dropped out during baseline|(Total number of adolescents in `school going`/`dropped out` category in baseline)/ Total adolescent who have answered this question in Baseline * 100|
 |Baseline Line List|Line list of Adolescent for the particular Indicator|NA|
 |Transitioned to||NA|
 |Endline Year|This will show the year of End-line encounter|NA|
-|Endline Male/Female/Total|||
+|Endline Male/Female/Total|(Total number of adolescents in `school going`/`dropped out`/`data not captured` category in end line)/ (Total adolescents who have answered this question in baseline) * 100|
 |Endline Line List|Line list of Adolescent for the particular Indicator|NA|
 
 #### Filter:
@@ -120,6 +120,7 @@ By this filter the baseline year can be selected and based on baseline year all 
 
 **Note**:
 - Exit Cases/Void Cases - 
+The report shows only the Adolescents that are currently in the program. Based on the above example if the Baseline is done in 2019 and in 2020 the Adolescent is exited then s/he will not be counted in the report.
 
 ## 4. Line List for Prevalence of Substance Misuse
 
@@ -145,6 +146,7 @@ By this filter the baseline year can be selected and based on baseline year all 
 
 **Note**:
 - Exit Cases/Void Cases - 
+The report shows only the Adolescents that are currently in the program. Based on the above example if the Baseline is done in 2019 and in 2020 the Adolescent is exited then s/he will not be counted in the report.
 
 ## 5. Line list of Adolescent with Menstrual Disorder
 
@@ -174,6 +176,7 @@ By this filter the baseline year can be selected and based on baseline year all 
 
 **Note**:
 - Exit Cases/Void Cases - 
+The report shows only the Adolescents that are currently in the program. Based on the above example if the Baseline is done in 2019 and in 2020 the Adolescent is exited then s/he will not be counted in the report.
 
 ## 6. Line List of Sickle Cell Anemia Disease
 
@@ -200,6 +203,7 @@ By this filter the baseline year can be selected and based on baseline year all 
 
 **Note**:
 - Exit Cases/Void Cases - 
+The report shows only the Adolescents that are currently in the program. Based on the above example if the Baseline is done in 2019 and in 2020 the Adolescent is exited then s/he will not be counted in the report.
 
 ## 7. Line List of Sickle cell Trait
 
@@ -228,6 +232,7 @@ By this filter the baseline year can be selected and based on baseline year all 
 
 **Note**:
 - Exit Cases/Void Cases - 
+The report shows only the Adolescents that are currently in the program. Based on the above example if the Baseline is done in 2019 and in 2020 the Adolescent is exited then s/he will not be counted in the report.
 
 ## 8. Line List of Chronic Sickness
 
@@ -256,3 +261,4 @@ By this filter the baseline year can be selected and based on baseline year all 
 
 **Note**:
 - Exit Cases/Void Cases - 
+The report shows only the Adolescents that are currently in the program. Based on the above example if the Baseline is done in 2019 and in 2020 the Adolescent is exited then s/he will not be counted in the report.
