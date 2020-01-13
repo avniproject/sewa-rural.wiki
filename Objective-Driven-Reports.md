@@ -23,7 +23,9 @@ These reports are built to see the overall progress of Adolescents during the pr
 
 **6.** [Line List of Sickle Cell Anemia Disease](https://github.com/avniproject/sewa-rural/wiki/Objective-Driven-Reports#6-line-list-of-sickle-cell-anemia-disease)
 
-**7.** [Line List of Chronic Sickness](https://github.com/avniproject/sewa-rural/wiki/Objective-Driven-Reports#7-line-list-of-chronic-sickness)
+**7.** Line List of Sickle cell Trait 
+
+**8.** [Line List of Chronic Sickness](https://github.com/avniproject/sewa-rural/wiki/Objective-Driven-Reports#7-line-list-of-chronic-sickness)
 
 ## 1. Prevalence of Anemia with line listing
 
@@ -199,7 +201,35 @@ By this filter the baseline year can be selected and based on baseline year all 
 **Note**:
 - Exit Cases/Void Cases - 
 
-## 7. Line List of Chronic Sickness
+## 7. Line List of Sickle cell Trait
+
+#### Definition:
+
+#### Metabase Report: [Line List of Sickle cell Trait](https://reporting.openchs.org/question/636)
+
+#### Indicators and logic for Indicators: 
+
+|Column|Logic|
+|-------|------|
+|Name||
+|Age||
+|Gender||
+|Address||
+|Sickness||
+|School Going||
+|Hospital Visited||
+|Treatment||
+|Cured||
+|Reason||
+
+#### Filter:
+
+**Start Date and End Date**
+
+**Note**:
+- Exit Cases/Void Cases - 
+
+## 8. Line List of Chronic Sickness
 
 #### Definition:
 
