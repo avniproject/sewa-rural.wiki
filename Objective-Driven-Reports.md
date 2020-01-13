@@ -62,6 +62,8 @@ The report shows only the Adolescents that are currently in the program. Based o
 
 #### Definition:
 
+
+
 #### Metabase Report: [Mentrual Hygiene Practices with Line List](https://reporting.openchs.org/question/627)
 
 #### Indicators and logic for Indicators: 
