@@ -17,7 +17,7 @@ These reports are built to see the overall progress of Adolescents during the pr
 
 **3.** [School Dropout Ratio with Line Listing](https://github.com/avniproject/sewa-rural/wiki/Objective-Driven-Reports#3-school-dropout-ratio-with-line-listing)
 
-**4.** [Line List for Prevalence of Substance Misuse](https://github.com/avniproject/sewa-rural/wiki/Objective-Driven-Reports#4-line-list-for-prevalence-of-substance-misuse)
+**4.** [Prevalence of Substance Misuse With line listing](https://github.com/avniproject/sewa-rural/wiki/Objective-Driven-Reports#4-line-list-for-prevalence-of-substance-misuse)
 
 **5.** [Line list of Adolescent with Menstrual Disorder](https://github.com/avniproject/sewa-rural/wiki/Objective-Driven-Reports#5-line-list-of-adolescent-with-menstrual-disorder)
 
@@ -122,11 +122,11 @@ By this filter the baseline year can be selected and based on baseline year all 
 - Exit Cases/Void Cases - 
 The report shows only the Adolescents that are currently in the program. Based on the above example if the Baseline is done in 2019 and in 2020 the Adolescent is exited then s/he will not be counted in the report.
 
-## 4. Line List for Prevalence of Substance Misuse
+## 4. Prevalence of Substance Misuse With line listing
 
 #### Definition:
 
-#### Metabase Report: [Line List for Prevalence of Substance Misuse](https://reporting.openchs.org/question/632)
+#### Metabase Report: [Line List for Prevalence of Substance Misuse](https://reporting.openchs.org/question/641)
 
 #### Indicators and logic for Indicators: 
 
