@@ -130,19 +130,22 @@ The report shows only the Adolescents that are currently in the program. Based o
 
 #### Indicators and logic for Indicators: 
 
-|Column|Logic|
-|-------|------|
-|Name||
-|Age||
-|Gender||
-|Address||
-|Addicted||
-||Hospital Visited|
-|Quitted||
+|Indicator|Number Calculation|Percentage Calculation|
+|-------|------|------|
+|Baseline Year|Year of Baseline (selected from Filter)|NA|
+|Baseline Status||NA|
+|Baseline Male/Female/Total|||
+|Baseline Line List||NA|
+|Transitioned to||NA|
+|Endline Year||NA|
+|Endline Male/Female/Total|||
+|Endline Line List||NA|
 
 #### Filter:
 
-**Start date and End date:**
+Baseline Year:
+
+By this filter the baseline year can be selected and based on baseline year all the endline year will be shown in the report. for eg: 2019 is selected as the baseline year, then End-line year 1 will be 2020, End-line Year 2 will be 2021 and so on.
 
 **Note**:
 - Exit Cases/Void Cases - 
