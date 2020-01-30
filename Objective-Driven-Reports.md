@@ -168,7 +168,7 @@ The report shows only the Adolescents that are currently in the program. Based o
 
 #### Filter:
 
-**Start Date and End Date:**
+Baseline Year:
 
 **Disorders:**
 
@@ -229,7 +229,7 @@ The report shows only the Adolescents that are currently in the program. Based o
 
 #### Filter:
 
-Baseline Year:
+**Start Date and End Date:**
 
 **Note**:
 - Exit Cases/Void Cases - 
@@ -256,6 +256,8 @@ The report shows only the Adolescents that are currently in the program. Based o
 #### Filter:
 
 Baseline Year:
+
+By this filter the baseline year can be selected and based on baseline year all the endline year will be shown in the report. for eg: 2019 is selected as the baseline year, then End-line year 1 will be 2020, End-line Year 2 will be 2021 and so on.
 
 **Note**:
 - Exit Cases/Void Cases - 
