@@ -25,7 +25,7 @@ These reports are built to see the overall progress of Adolescents during the pr
 
 **7.** [Line list of Sickle Cell Trait](https://github.com/avniproject/sewa-rural/wiki/Objective-Driven-Reports#7-line-list-of-sickle-cell-trait)
 
-**8.** [Line List of Chronic Sickness](https://github.com/avniproject/sewa-rural/wiki/Objective-Driven-Reports#7-line-list-of-chronic-sickness)
+**8.** [Chronic Sickness Save With line listing](https://github.com/avniproject/sewa-rural/wiki/Objective-Driven-Reports#7-line-list-of-chronic-sickness)
 
 ## 1. Prevalence of Anemia with line listing
 
@@ -229,36 +229,33 @@ The report shows only the Adolescents that are currently in the program. Based o
 
 #### Filter:
 
-**Start Date and End Date**
+Baseline Year:
 
 **Note**:
 - Exit Cases/Void Cases - 
 The report shows only the Adolescents that are currently in the program. Based on the above example if the Baseline is done in 2019 and in 2020 the Adolescent is exited then s/he will not be counted in the report.
 
-## 8. Line List of Chronic Sickness
+## 8. Chronic Sickness With line listing
 
 #### Definition:
 
-#### Metabase Report: [Line List of Chronic Sickness](https://reporting.openchs.org/question/633)
+#### Metabase Report: [Chronic Sickness With line listing](https://reporting.openchs.org/question/644)
 
 #### Indicators and logic for Indicators: 
 
 |Column|Logic|
 |-------|------|
-|Name||
-|Age||
-|Gender||
-|Address||
-|Sickness||
-|School Going||
-|Hospital Visited||
-|Treatment||
-|Cured||
-|Reason||
+|Year||
+|Disease||
+|Male||
+|Female||
+|Other||
+|Total||
+|Line List||
 
 #### Filter:
 
-**Start Date and End Date**
+Baseline Year:
 
 **Note**:
 - Exit Cases/Void Cases - 
