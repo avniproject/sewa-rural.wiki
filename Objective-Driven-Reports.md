@@ -19,7 +19,7 @@ These reports are built to see the overall progress of Adolescents during the pr
 
 **4.** [Prevalence of Substance Misuse With line listing](https://github.com/avniproject/sewa-rural/wiki/Objective-Driven-Reports#4-prevalence-of-substance-misuse-with-line-listing)
 
-**5.** [Line list of Adolescent with Menstrual Disorder](https://github.com/avniproject/sewa-rural/wiki/Objective-Driven-Reports#5-line-list-of-adolescent-with-menstrual-disorder)
+**5.** [Adolescent with Menstrual Disorder With Line List](https://github.com/avniproject/sewa-rural/wiki/Objective-Driven-Reports#5-line-list-of-adolescent-with-menstrual-disorder)
 
 **6.** [Line List of Sickle Cell Anemia Disease](https://github.com/avniproject/sewa-rural/wiki/Objective-Driven-Reports#6-line-list-of-sickle-cell-anemia-disease)
 
@@ -151,25 +151,20 @@ By this filter the baseline year can be selected and based on baseline year all 
 - Exit Cases/Void Cases - 
 The report shows only the Adolescents that are currently in the program. Based on the above example if the Baseline is done in 2019 and in 2020 the Adolescent is exited then s/he will not be counted in the report.
 
-## 5. Line list of Adolescent with Menstrual Disorder
+## 5. Adolescents with Menstrual Disorder With Line List
 
 #### Definition:
 
-#### Metabase Report: [Line list of Adolescent with Menstrual Disorder](https://reporting.openchs.org/question/635)
+#### Metabase Report: [Adolescent with Menstrual Disorder With Line List](https://reporting.openchs.org/question/647)
 
 #### Indicators and logic for Indicators: 
 
 |Column|Logic|
 |-------|------|
-|Name||
-|Age||
-|Gender||
-|Address||
-|School Going||
-|Remain Absent in school||
-|Absent Days||
+|Year||
 |Disorder||
-|Encounter Date||
+|Total||
+|Line List||
 
 #### Filter:
 
