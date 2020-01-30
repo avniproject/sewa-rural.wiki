@@ -220,12 +220,7 @@ The report shows only the Adolescents that are currently in the program. Based o
 |Age||
 |Gender||
 |Address||
-|Sickness||
-|School Going||
-|Hospital Visited||
-|Treatment||
-|Cured||
-|Reason||
+|Sickle Cell Test|Trait|
 
 #### Filter:
 
