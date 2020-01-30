@@ -25,7 +25,7 @@ These reports are built to see the overall progress of Adolescents during the pr
 
 **7.** [Line list of Sickle Cell Trait](https://github.com/avniproject/sewa-rural/wiki/Objective-Driven-Reports#7-line-list-of-sickle-cell-trait)
 
-**8.** [Chronic Sickness Save With line listing](https://github.com/avniproject/sewa-rural/wiki/Objective-Driven-Reports#7-line-list-of-chronic-sickness)
+**8.** [Chronic Sickness Save With line listing](https://github.com/avniproject/sewa-rural/wiki/Objective-Driven-Reports#8-chronic-sickness-with-line-listing)
 
 ## 1. Prevalence of Anemia with line listing
 
