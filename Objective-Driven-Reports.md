@@ -19,7 +19,7 @@ These reports are built to see the overall progress of Adolescents during the pr
 
 **4.** [Prevalence of Substance Misuse With line listing](https://github.com/avniproject/sewa-rural/wiki/Objective-Driven-Reports#4-prevalence-of-substance-misuse-with-line-listing)
 
-**5.** [Adolescent with Menstrual Disorder With Line List](https://github.com/avniproject/sewa-rural/wiki/Objective-Driven-Reports#5-line-list-of-adolescent-with-menstrual-disorder)
+**5.** [Adolescent with Menstrual Disorder With Line List](https://github.com/avniproject/sewa-rural/wiki/Objective-Driven-Reports#5-adolescents-with-menstrual-disorder-with-line-list)
 
 **6.** [Line List of Sickle Cell Anemia Disease](https://github.com/avniproject/sewa-rural/wiki/Objective-Driven-Reports#6-line-list-of-sickle-cell-anemia-disease)
 
