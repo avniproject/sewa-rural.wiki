@@ -126,7 +126,7 @@ The report shows only the Adolescents that are currently in the program. Based o
 
 #### Definition:
 
-#### Metabase Report: [Line List for Prevalence of Substance Misuse](https://reporting.openchs.org/question/641)
+#### Metabase Report: [Prevalence of Substance Misuse with Line List](https://reporting.openchs.org/question/641)
 
 #### Indicators and logic for Indicators: 
 
