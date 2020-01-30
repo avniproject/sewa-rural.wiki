@@ -17,7 +17,7 @@ These reports are built to see the overall progress of Adolescents during the pr
 
 **3.** [School Dropout Ratio with Line Listing](https://github.com/avniproject/sewa-rural/wiki/Objective-Driven-Reports#3-school-dropout-ratio-with-line-listing)
 
-**4.** [Prevalence of Substance Misuse With line listing](https://github.com/avniproject/sewa-rural/wiki/Objective-Driven-Reports#4-line-list-for-prevalence-of-substance-misuse)
+**4.** [Prevalence of Substance Misuse With line listing](https://github.com/avniproject/sewa-rural/wiki/Objective-Driven-Reports#4-prevalence-of-substance-misuse-with-line-listing)
 
 **5.** [Line list of Adolescent with Menstrual Disorder](https://github.com/avniproject/sewa-rural/wiki/Objective-Driven-Reports#5-line-list-of-adolescent-with-menstrual-disorder)
 
