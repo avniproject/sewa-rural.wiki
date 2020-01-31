@@ -104,7 +104,7 @@ This report has the number of the school-going status of Adolescents in the syst
 |Indicator|Number Calculation|Percentage Calculation|
 |-------|------|------|
 |Baseline Year|Year of Baseline (selected from Filter)|NA|
-|Baseline Status|Ststus of Adolescents `School going`/`Dropped Out`/`Data not captured`|NA|
+|Baseline Status|Status of Adolescents in baseline `School going`/`Dropped Out`/`Data not captured`|NA|
 |Baseline Male/Female/Total|Number of `Male`/`Female`/`Total` adolescents that are going to school or have dropped out during baseline|(Total number of adolescents in `school going`/`dropped out` category in baseline)/ Total adolescent who have answered this question in Baseline * 100|
 |Baseline Line List|Line list of Adolescent for the particular Indicator|NA|
 |Transitioned to|The status of Adolescent in Endline of different years (`School Going`/`Dropped Out`/`Data not captured`)|NA|
@@ -126,6 +126,8 @@ The report shows only the Adolescents that are currently in the program. Based o
 
 #### Definition:
 
+
+
 #### Metabase Report: [Prevalence of Substance Misuse with Line List](https://reporting.openchs.org/question/641)
 
 #### Indicators and logic for Indicators: 
@@ -133,7 +135,7 @@ The report shows only the Adolescents that are currently in the program. Based o
 |Indicator|Number Calculation|Percentage Calculation|
 |-------|------|------|
 |Baseline Year|Year of Baseline (selected from Filter)|NA|
-|Baseline Status||NA|
+|Baseline Status|Status of Adolescents in baseline `Tobacco`/`Alcohol`/`Both`/`No Addiction`|NA|
 |Baseline Male/Female/Total|||
 |Baseline Line List||NA|
 |Transitioned to||NA|
