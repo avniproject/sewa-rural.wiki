@@ -188,18 +188,20 @@ This report shows all adolescents with Sickle cell disease at any given point of
 
 |Column|Logic|
 |-------|------|
-|Name||
-|Age||
-|Gender||
-|Address||
-|Counselling DOne||
-|Visited Hospital||
-|On Regular Treatment||
-|Undergone Crisis||
+|Name|Name of Adolescent|
+|Age|Age of Adolescent|
+|Gender|Gender of Adolescent|
+|Address|Addres of Adolescent|
+|Counselling Done|Whether counselling is done or not when sickle cell test was done|
+|Visited Hospital|Adolescent visited the hospital or not in recent followup visit|
+|On Regular Treatment|If Adolescent is on regular treatment (from recent followup visit)|
+|Undergone Crisis|If Adolescent has undergone any crisis (from recent followup visit)|
 
 #### Filter:
 
 **Start Date and End Date:**
+
+This filter is on the enrollment date. The line list will show the cases that are enrolled between given dates.
 
 **Note**:
 - Exit Cases/Void Cases - 
@@ -209,6 +211,7 @@ The report shows only the Adolescents that are currently in the program. Based o
 
 #### Definition:
 
+This list shows information about Adolescents who are identified with sickle cell trait. This shows only the cases that are enrolled in the selected time period (start date and end date).
 
 #### Metabase Report: [Line List of Sickle cell Trait](https://reporting.openchs.org/question/636)
 
@@ -216,15 +219,17 @@ The report shows only the Adolescents that are currently in the program. Based o
 
 |Column|Logic|
 |-------|------|
-|Name||
-|Age||
-|Gender||
-|Address||
-|Sickle Cell Test|Trait|
+|Name|Name of Adolescent|
+|Age|Age of Adolescent|
+|Gender|Gender of Adolescent|
+|Address|Address of Adolescent|
+|Sickle Cell Test|Trait (Sickle cell result)|
 
 #### Filter:
 
 **Start Date and End Date:**
+
+This filter is on the enrollment date. The line list will show the cases that are enrolled between given dates.
 
 **Note**:
 - Exit Cases/Void Cases - 
@@ -242,7 +247,7 @@ This report shows the number of Adolescents suffering from various chronic sickn
 
 |Column|Logic|
 |-------|------|
-|Year|Baseline year selected from th filter.|
+|Year|Baseline year selected from the filter.|
 |Disease|Name of Chronic sickness (Heart Problem, Kidney Disease, Sickle Cell Anemia, Epilepsy and other)|
 |Male|Number of Male Adolescents with respective chronic sickness|
 |Female|Number of Female Adolescents with respective chronic sickness|
