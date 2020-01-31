@@ -155,22 +155,24 @@ The report shows only the Adolescents that are currently in the program. Based o
 
 #### Definition:
 
+This report shows the number of Adolescents suffering from various menstrual disorders such as Lower abdominal, Backache, leg pain, Nausea and vomiting, Headache, Abdominal Vaginal discharge, Heavy bleeding, Irregular menses and Other. This report shows the numbers and with the number, there is a line list of those adolescents. And the number is calculated from baseline based on the baseline year selected. for eg: if Baseline year is 2019 selected then the number in this report will show the number of Adolescents with any of the above menstrual disorder identified in the baseline of the year 2019.
+
 #### Metabase Report: [Adolescent with Menstrual Disorder With Line List](https://reporting.openchs.org/question/647)
 
 #### Indicators and logic for Indicators: 
 
 |Column|Logic|
 |-------|------|
-|Year||
-|Disorder||
-|Total||
-|Line List||
+|Year|Baseline year (selected in the filter)|
+|Disorder|Name of disorder (Lower abdominal, Backache, leg pain, Nausea and vomiting, Headache, Abdominal Vaginal discharge, Heavy bleeding, Irregular menses and Other)|
+|Total|Total female adolescents suffering from any given menstrual disorder|
+|Line List|Link of line list of adolescents suffering from given disorder|
 
 #### Filter:
 
 Baseline Year:
 
-**Disorders:**
+By this filter the baseline year can be selected and based on baseline encounters filled in that year will be shown in the report. for eg: 2019 is selected as the baseline year then the numbers will be calculated form the cases where baseline is done in 2019.
 
 **Note**:
 - Exit Cases/Void Cases - 
@@ -259,7 +261,7 @@ This report shows the number of Adolescents suffering from various chronic sickn
 
 Baseline Year:
 
-By this filter the baseline year can be selected and based on baseline year all the endline year will be shown in the report. for eg: 2019 is selected as the baseline year, then End-line year 1 will be 2020, End-line Year 2 will be 2021 and so on.
+By this filter the baseline year can be selected and based on baseline encounters filled in that year will be shown in the report. for eg: 2019 is selected as the baseline year then the numbers will be calculated form the cases where the baseline is done in 2019.
 
 **Note**:
 - Exit Cases/Void Cases - 
