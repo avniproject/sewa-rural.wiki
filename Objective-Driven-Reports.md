@@ -126,7 +126,7 @@ The report shows only the Adolescents that are currently in the program. Based o
 
 #### Definition:
 
-
+This report has the number of adolescents with various addiction status in the system during the Baseline. and how the status is changing for adolescents eventually during the end line encounters.
 
 #### Metabase Report: [Prevalence of Substance Misuse with Line List](https://reporting.openchs.org/question/641)
 
@@ -136,12 +136,12 @@ The report shows only the Adolescents that are currently in the program. Based o
 |-------|------|------|
 |Baseline Year|Year of Baseline (selected from Filter)|NA|
 |Baseline Status|Status of Adolescents in baseline `Tobacco`/`Alcohol`/`Both`/`No Addiction`|NA|
-|Baseline Male/Female/Total|||
-|Baseline Line List||NA|
-|Transitioned to||NA|
-|Endline Year||NA|
-|Endline Male/Female/Total|||
-|Endline Line List||NA|
+|Baseline Male/Female/Total|Number of Male/Female/Total adolescents with any type of addiction|(Total number of adolescents with any addiction in the baseline)/ Total adolescent who have answered this question in Baseline * 100|
+|Baseline Line List|Line list of Adolescent for the particular Indicator|NA|
+|Transitioned to|The status of Adolescent in Endline of different years (`Tobacco`/`Alcohol`/`Both`/`No addiction`/'Data not captured')|NA|
+|Endline Year|This will show the year of End-line encounter|NA|
+|Endline Male/Female/Total|Total number of adolescents in `Tobacco`/`Alcohol`/`Both`/`No addiction`/'Data not captured` category in end line|(Total number of adolescents in `Tobacco`/`Alcohol`/`Both`/`No addiction`/'Data not captured` category in end line)/(Total adolescents who have answered this question in baseline) * 100|
+|Endline Line List|Line list of Adolescent for the particular Indicator|NA|
 
 #### Filter:
 
