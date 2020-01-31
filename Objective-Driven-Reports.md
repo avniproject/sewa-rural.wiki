@@ -234,19 +234,21 @@ The report shows only the Adolescents that are currently in the program. Based o
 
 #### Definition:
 
+This report shows the number of Adolescents suffering from various chronic sicknesses such as Heart Problem, Kidney Disease, Sickle Cell Anemia, Epilepsy or any other chronic sickness. This report shows the numbers and with the number, there is a line list of those adolescents. And the number is calculated from baseline based on the baseline year selected. for eg: if Baseline year is 2018 selected then the number in this report will show the number of Adolescents with any of the above chronic sicknesses identified in the baseline of the year 2019.
+
 #### Metabase Report: [Chronic Sickness With line listing](https://reporting.openchs.org/question/644)
 
 #### Indicators and logic for Indicators: 
 
 |Column|Logic|
 |-------|------|
-|Year||
-|Disease||
-|Male||
-|Female||
-|Other||
-|Total||
-|Line List||
+|Year|Baseline year selected from th filter.|
+|Disease|Name of Chronic sickness (Heart Problem, Kidney Disease, Sickle Cell Anemia, Epilepsy and other)|
+|Male|Number of Male Adolescents with respective chronic sickness|
+|Female|Number of Female Adolescents with respective chronic sickness|
+|Other|Number of Other gender Adolescents with respective chronic sickness|
+|Total|Number of Total (all genders) Adolescents with respective chronic sickness|
+|Line List|Link of line list of Adolescents|
 
 #### Filter:
 
