@@ -1,6 +1,6 @@
 # Reports - [Phase 2]
 
-**1.** [School Going Children](https://github.com/OpenCHS/sewa-rural/wiki#school-going-children)
+**1.** [School Going Children](https://github.com/OpenCHS/sewa-rural/wiki#1-school-going-children)
 
 **2.** [Exit Reason](https://github.com/OpenCHS/sewa-rural/wiki/Home/wiki#exit-reason)
 
